@@ -1,0 +1,35 @@
+Requirements:
+* Compiler with C++14 support (VS2019, GCC, Clang, etc.)
+* [CMake](https://cmake.org/)
+
+Dependencies:
+* [Boost](https://www.boost.org/) ≥ 1.68
+    * algorithm
+    * asio
+    * filesystem
+    * format
+    * iostreams
+    * program_options
+    * property_tree (optional)
+* [SDL2](https://www.libsdl.org/download-2.0.php)
+* [GLM](https://glm.g-truc.net/0.9.9/index.html)
+* [GLEW](http://glew.sourceforge.net/)
+* [OpenAL](https://github.com/kcat/openal-soft)
+* [MAD](https://www.underbit.com/products/mad/)
+
+### Windows
+
+* Install Visual Studio 2019
+* Install CMake
+* Install [vcpkg](https://github.com/microsoft/vcpkg)
+* Install dependencies: `./vcpkg install boost-algorithm boost-asio boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree glm sdl2 glew openal-soft libmad --triplet x64-windows`
+* Create a *build* directory inside the project directory and *cd* into it
+* Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
+
+### Ubuntu
+
+* Install Clang
+* Install CMake
+* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev`
+* Create a *build* directory inside the project directory and *cd* into it
+* Generate Makefiles: `cmake .. -DUSE_EXTERNAL_GLM=ON`
