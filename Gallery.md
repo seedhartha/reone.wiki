@@ -1,10 +1,8 @@
-Partial HUD implementation:
-![](https://images2.imgbox.com/2a/6a/uEaEz9Hg_o.jpg)
+![](https://images2.imgbox.com/f8/94/EzMEPkFp_o.jpg)
+![](https://images2.imgbox.com/50/da/ZLhHOXUg_o.jpg)
 
-TSL support, party members:
-![](https://images2.imgbox.com/ff/2a/8AgvqkGQ_o.jpg)
+## YouTube
 
-Endar Spire bridge, first person view:
-![](https://images2.imgbox.com/47/b4/2ejcvmxG_o.jpg)
+[Conversations showcase video](https://www.youtube.com/watch?v=KpCEHCHIufA)
 
 [Multiplayer showcase video](https://www.youtube.com/watch?v=qmHt9FeEw28)
