@@ -3,6 +3,4 @@
 
 ## YouTube
 
-[Conversations showcase video](https://www.youtube.com/watch?v=KpCEHCHIufA)
-
 [Multiplayer showcase video](https://www.youtube.com/watch?v=qmHt9FeEw28)
