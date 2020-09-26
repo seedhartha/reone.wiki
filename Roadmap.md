@@ -14,6 +14,7 @@ Done:
 * Pathfinding
 
 To do:
+* Object selection
 * Original user interface
   * Equipment screen
   * Character screen
