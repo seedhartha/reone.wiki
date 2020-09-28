@@ -14,13 +14,12 @@ Done:
 * Pathfinding
 
 To do:
-* Object selection
+* Party management
+* Combat
 * Original user interface
-  * Equipment screen
   * Character screen
   * Custom character generation
   * Options menu
-* Combat
 * Game saves
 * Movies
 * Minigames
