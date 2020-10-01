@@ -2,7 +2,7 @@
 
 ![](https://images2.imgbox.com/1d/89/VZU0mRI3_o.jpg)
 
-Source code is divided into layers, from the highest level on top (game logic) to the lowest level at the bottom (rendering, audio and networking subsystems). Each layer is represented by one or more namespaces, each namespace having access only to the layers below. _core_ namespace contains common utility functions, such as logging.
+Source code is divided into layers, from the highest level on top (game logic) to the lowest level at the bottom (rendering, audio, scripting and networking subsystems). Each layer is represented by one or more namespaces, each namespace having access only to the layers below. _core_ namespace contains common utility functions, such as logging.
 
 ## Knowledge database
 
