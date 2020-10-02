@@ -21,6 +21,7 @@ To do:
   * Custom character generation
   * Options menu
 * Game saves
+* Visual effects: emitters, shadows
 * Movies
 * Minigames
   * Swoop racing
