@@ -14,6 +14,7 @@ Done:
 * Pathfinding
 
 To do:
+* Refactor the action queue [_seedhartha_]
 * Party management
 * Combat
 * Original user interface
@@ -21,6 +22,7 @@ To do:
   * Custom character generation
   * Options menu
 * Game saves
+* Random name generation
 * Visual effects: emitters, shadows
 * Movies
 * Minigames
