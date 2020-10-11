@@ -22,6 +22,8 @@ Generally, unless you are implementing new visual effects or adding support for 
 
 ![](https://images2.imgbox.com/4c/61/3mUNoWaQ_o.jpg)
 
+Main game loop implements a typical _input_, _update_, _render_ pattern.
+
 ### Game Object Hierarchy
 
 ![](https://images2.imgbox.com/dd/f3/IhNzaCth_o.jpg)
