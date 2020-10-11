@@ -14,7 +14,7 @@ Done:
 * Pathfinding
 
 To do:
-* Refactor the action queue [_seedhartha_]
+* Camera angles in conversations [_seedhartha_]
 * Party management
 * Combat
 * Original user interface
