@@ -48,6 +48,8 @@ File formats:
 
 [NWScript Language Reference](https://nwnlexicon.com/index.php?title=Main_Page)
 
+[Animated Cameras](https://deadlystream.com/files/file/1610-jdnoas-anicam-beta-3/)
+
 Graphics:
 
 [Modern OpenGL](https://learnopengl.com/)
