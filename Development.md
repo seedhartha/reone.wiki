@@ -40,6 +40,10 @@ Rendering is done in multiple passes, those passes defined in the _WorldRenderPi
 
 ## Knowledge Database
 
+[Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
+
+[Modern OpenGL](https://learnopengl.com/)
+
 File formats:
 
 [Bioware Specification](https://nwn.wiki/pages/viewpage.action?pageId=327727)
@@ -50,9 +54,7 @@ File formats:
 
 [Animated Cameras](https://deadlystream.com/files/file/1610-jdnoas-anicam-beta-3/)
 
-Graphics:
-
-[Modern OpenGL](https://learnopengl.com/)
+[Combat Animation](https://deadlystream.com/topic/4505-analysis-of-the-combat-animations/)
 
 Similar projects to use as a reference:
 
