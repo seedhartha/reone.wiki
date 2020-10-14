@@ -14,13 +14,13 @@ Done:
 * Pathfinding
 
 To do:
-* Camera angles in conversations [_seedhartha_]
 * Party management
 * Combat
 * Original user interface
   * Character screen
   * Custom character generation
   * Options menu
+* Conversations: animated cameras, stunts
 * Game saves
 * Random name generation
 * Visual effects: emitters, shadows
