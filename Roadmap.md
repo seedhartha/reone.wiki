@@ -14,16 +14,19 @@ Done:
 * Pathfinding
 
 To do:
-* Party management
-* Combat
+* Party management [_seedhartha_]
+* Combat [_uwadmin12_]
+* Cheat codes
+* Role-playing system: classes, attributes, skills, feats, Force powers, etc.
 * Original user interface
   * Character screen
+  * Minimap
   * Custom character generation
   * Options menu
-* Conversations: animated cameras, stunts
 * Game saves
+* Conversations: computers, stunts, lip sync
 * Random name generation
-* Visual effects: emitters, shadows
+* Visual effects: emitters, shadows, bump mapping
 * Movies
 * Minigames
   * Swoop racing
