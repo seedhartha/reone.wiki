@@ -1,3 +1,18 @@
+## Milestones
+
+### Release 0.9.0
+
+- [ ] Party management: leader selection
+- [ ] Multiplayer
+
+### Release 0.10.0
+
+- [ ] Role-playing system: classes, attributes
+- [ ] Combat
+- [ ] Game saves
+
+## The Big Picture
+
 Done:
 * Resource management
 * Rendering subsystem based on OpenGL 3.3
@@ -14,8 +29,8 @@ Done:
 * Pathfinding
 
 To do:
-* Party management [_seedhartha_]
-* Combat [_uwadmin12_]
+* Party management
+* Combat
 * Cheat codes
 * Role-playing system: classes, attributes, skills, feats, Force powers, etc.
 * Original user interface
