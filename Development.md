@@ -1,34 +1,26 @@
 ## Project Architecture
 
-![](https://images2.imgbox.com/8e/87/Vn8JJKcm_o.jpg)
-
-### Modules
-
-_reone_ – main executable
-
-_reone-tools_ – tools executable
-
-_libmp_ – static library with the multiplayer game logic
-
-_libgame_ – static library with the singleplayer and common game logic
-
-_libsystem_ – static library with the engine subsystems
+![](https://images2.imgbox.com/88/eb/2lJrRPPk_o.jpg)
 
 ### Namespaces
 
-_audio_ contains the audio subsystem
+_game_ contains the singleplayer and shared game logic
 
-_gui_ contains the GUI subsystem
+_mp_ contains the multiplayer game logic
 
-_net_ contains the networking subsystem
-
-_render_ contains the rendering subsystem
-
-_resource_ contains the resource management subsystem
+_script_ contains the scripting subsystem
 
 _scene_ contains the scene management subsystem
 
-_script_ contains the scripting subsystem
+_gui_ contains the GUI subsystem
+
+_render_ contains the rendering subsystem
+
+_audio_ contains the audio subsystem
+
+_net_ contains the networking subsystem
+
+_resource_ contains the resource management subsystem
 
 ### Main Game Loop
 
