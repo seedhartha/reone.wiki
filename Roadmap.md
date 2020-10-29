@@ -2,14 +2,18 @@
 
 ### Release 0.9.0
 
-- [ ] Party management: leader selection
-- [ ] Multiplayer
+- [ ] Role-playing system: classes, abilities, skills
+- [ ] Character screen
+- [ ] Actions: unlock door
+- [x] Party management: leader selection
+- [x] Object activation adds actions to the action queue
+- [x] Change cursor based on the selected object
 
 ### Release 0.10.0
 
-- [ ] Role-playing system: classes, attributes
 - [ ] Combat
 - [ ] Game saves
+- [ ] Multiplayer
 
 ## The Big Picture
 
@@ -25,18 +29,23 @@ Done:
 * Networking subsystem
 * Module loading
 * Third-person controls
+* Party management
 * Conversations
 * Pathfinding
 
 To do:
-* Party management
 * Combat
 * Cheat codes
 * Role-playing system: classes, attributes, skills, feats, Force powers, etc.
 * Original user interface
+  * Party inventory
   * Character screen
-  * Minimap
+  * Skills / Feats / Force Powers
+  * Quests
+  * Map
+  * Messages
   * Custom character generation
+  * Minimap
   * Options menu
 * Game saves
 * Conversations: computers, stunts, lip sync
