@@ -5,6 +5,7 @@
 - [ ] Role-playing system: classes, abilities, skills
 - [ ] Character screen
 - [ ] Actions: unlock door
+- [ ] Game saves
 - [x] Party management: leader selection
 - [x] Object activation adds actions to the action queue
 - [x] Change cursor based on the selected object
@@ -12,7 +13,6 @@
 ### Release 0.10.0
 
 - [ ] Combat
-- [ ] Game saves
 - [ ] Multiplayer
 
 ## The Big Picture
@@ -20,7 +20,6 @@
 Done:
 * Resource management
 * Rendering subsystem based on OpenGL 3.3
-  * Text rendering
   * Skeletal animation
   * Dynamic lighting
 * GUI subsystem
@@ -34,9 +33,8 @@ Done:
 * Pathfinding
 
 To do:
-* Combat
-* Cheat codes
 * Role-playing system: classes, attributes, skills, feats, Force powers, etc.
+* Game saves
 * Original user interface
   * Party inventory
   * Character screen
@@ -47,10 +45,13 @@ To do:
   * Custom character generation
   * Minimap
   * Options menu
-* Game saves
-* Conversations: computers, stunts, lip sync
+* Combat
+* Multiplayer
 * Random name generation
+* Conversations: computers, stunts, lip sync
 * Visual effects: emitters, shadows, bump mapping
+* Debug facilities
+* Cheat codes
 * Movies
 * Minigames
   * Swoop racing
