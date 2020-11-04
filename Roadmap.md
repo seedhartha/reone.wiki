@@ -4,6 +4,7 @@
 
 - [ ] Role-playing system: classes, abilities, skills
 - [ ] Character screen
+- [ ] Party inventory GUI
 - [ ] Actions: unlock door
 - [ ] Game saves
 - [x] Party management: leader selection
