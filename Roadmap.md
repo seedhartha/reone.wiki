@@ -1,19 +1,9 @@
 ## Milestones
 
-### Release 0.9.0
-
-- [ ] Role-playing system: classes, abilities, skills
-- [ ] Character screen
-- [ ] Party inventory GUI
-- [ ] Actions: unlock door
-- [ ] Game saves
-- [x] Party management: leader selection
-- [x] Object activation adds actions to the action queue
-- [x] Change cursor based on the selected object
-
 ### Release 0.10.0
 
 - [ ] Combat
+- [ ] Game saves
 - [ ] Multiplayer
 
 ## The Big Picture
@@ -34,7 +24,7 @@ Done:
 * Pathfinding
 
 To do:
-* Role-playing system: classes, attributes, skills, feats, Force powers, etc.
+* Role-playing system: feats, Force powers, etc.
 * Game saves
 * Original user interface
   * Party inventory
