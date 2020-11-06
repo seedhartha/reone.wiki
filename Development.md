@@ -80,6 +80,10 @@ In header files, prefer forward declaration to includes.
 
 [Modern OpenGL](https://learnopengl.com/)
 
+[KotOR Game Mechanics](https://strategywiki.org/wiki/Star_Wars:_Knights_of_the_Old_Republic/Table_of_Contents)
+
+[Combat Animations](https://deadlystream.com/topic/4505-analysis-of-the-combat-animations/)
+
 File formats:
 
 [Bioware Specification](https://nwn.wiki/pages/viewpage.action?pageId=327727)
@@ -89,8 +93,6 @@ File formats:
 [NWScript Language Reference](https://nwnlexicon.com/index.php?title=Main_Page)
 
 [Animated Cameras](https://deadlystream.com/files/file/1610-jdnoas-anicam-beta-3/)
-
-[Combat Animation](https://deadlystream.com/topic/4505-analysis-of-the-combat-animations/)
 
 Similar projects to use as a reference:
 
