@@ -3,7 +3,8 @@
 ### Release 0.10.0
 
 - [ ] Combat
-- [ ] Game saves
+- [ ] Movies
+- [x] Game saves: save/load menu, current module
 
 ### Release 0.11.0
 
@@ -28,7 +29,7 @@ Done:
 
 To do:
 * Role-playing system: feats, Force powers, etc.
-* Game saves
+* Game saves: synchronizing game objects, variables, etc.
 * Original user interface
   * Party inventory
   * Character screen
