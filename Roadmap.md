@@ -3,8 +3,8 @@
 ### Release 0.10.0
 
 - [ ] Combat
-- [ ] Movies
 - [x] Game saves: save/load menu, current module
+- [x] Movies: video only
 
 ### Release 0.11.0
 
@@ -28,7 +28,7 @@ Done:
 * Pathfinding
 
 To do:
-* Role-playing system: feats, Force powers, etc.
+* Movies: audio, skipping
 * Game saves: synchronizing game objects, variables, etc.
 * Original user interface
   * Party inventory
@@ -41,13 +41,13 @@ To do:
   * Minimap
   * Options menu
 * Combat
+* Role-playing system: feats, Force powers, etc.
 * Multiplayer
 * Random name generation
 * Conversations: computers, stunts, lip sync
 * Visual effects: emitters, shadows, bump mapping
 * Debug facilities
 * Cheat codes
-* Movies
 * Minigames
   * Swoop racing
   * Turrets
