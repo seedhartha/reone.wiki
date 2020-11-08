@@ -4,6 +4,9 @@
 
 - [ ] Combat
 - [ ] Game saves
+
+### Release 0.11.0
+
 - [ ] Multiplayer
 
 ## The Big Picture
