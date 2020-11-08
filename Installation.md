@@ -16,13 +16,14 @@ Dependencies:
 * [GLEW](http://glew.sourceforge.net/)
 * [OpenAL](https://github.com/kcat/openal-soft)
 * [MAD](https://www.underbit.com/products/mad/)
+* [FFmpeg](https://ffmpeg.org/download.html#releases)
 
 ### Windows
 
 * Install Visual Studio 2019
 * Install CMake
 * Install [vcpkg](https://github.com/microsoft/vcpkg)
-* Install dependencies: `./vcpkg install boost-algorithm boost-asio boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree glm sdl2 glew openal-soft libmad --triplet x64-windows`
+* Install dependencies: `./vcpkg install boost-algorithm boost-asio boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree glm sdl2 glew openal-soft libmad ffmpeg --triplet x64-windows`
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
@@ -30,6 +31,6 @@ Dependencies:
 
 * Install Clang
 * Install CMake
-* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev`
+* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswscale-dev`
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake .. -DUSE_EXTERNAL_GLM=ON`
