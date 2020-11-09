@@ -4,6 +4,7 @@
 
 - [ ] Combat
 - [ ] Environmental sounds
+- [ ] Debug facilities
 - [x] Game saves: save/load menu, current module
 - [x] Movies
 
@@ -32,6 +33,7 @@ Done:
 
 To do:
 * Environmental sounds
+* Debug facilities
 * Original user interface
   * Party inventory
   * Character screen
@@ -51,7 +53,6 @@ To do:
 * Stores
 * Item modification
 * Visual effects: emitters, shadows, bump mapping
-* Debug facilities
 * Cheat codes
 * Minigames
   * Swoop racing
