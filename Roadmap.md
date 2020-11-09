@@ -19,7 +19,7 @@ Done:
 * Rendering subsystem based on OpenGL 3.3
   * Skeletal animation
   * Dynamic lighting
-* Audio subsystem
+* Audio subsystem: music, sounds, voice
 * GUI subsystem
 * Scripting subsystem
 * Networking subsystem
@@ -32,7 +32,6 @@ Done:
 * Game saves
 
 To do:
-* Environmental sounds
 * Debug facilities
 * Original user interface
   * Party inventory
