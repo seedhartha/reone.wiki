@@ -3,10 +3,10 @@
 ### Release 0.10.0
 
 - [ ] Combat
-- [ ] Environmental sounds
 - [ ] Debug facilities
-- [x] Game saves: save/load menu, current module
+- [x] Environmental sounds
 - [x] Movies
+- [x] Game saves: save/load menu, current module
 
 ### Release 0.11.0
 
