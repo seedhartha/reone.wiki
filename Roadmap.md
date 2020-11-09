@@ -4,7 +4,6 @@
 
 - [ ] Combat
 - [ ] Environmental sounds
-- [ ] Map
 - [x] Game saves: save/load menu, current module
 - [x] Movies
 
