@@ -35,12 +35,12 @@ To do:
 * Original user interface
   * Party inventory
   * Character screen
-  * Skills / Feats / Force Powers
   * Quests
   * Map
+  * Minimap
+  * Skills / Feats / Force Powers
   * Messages
   * Custom character generation
-  * Minimap
   * Options menu
 * Combat
 * Game saves: synchronizing game objects, variables, etc.
@@ -48,6 +48,8 @@ To do:
 * Multiplayer
 * Random name generation
 * Conversations: computers, stunts, lip sync
+* Stores
+* Item modification
 * Visual effects: emitters, shadows, bump mapping
 * Debug facilities
 * Cheat codes
