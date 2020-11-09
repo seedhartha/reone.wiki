@@ -48,11 +48,11 @@ To do:
 * Game saves: synchronizing game objects, variables, etc.
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
-* Random name generation
 * Conversations: computers, stunts, lip sync
+* Visual effects: emitters, shadows, bump mapping
 * Stores
 * Item modification
-* Visual effects: emitters, shadows, bump mapping
+* Random name generation
 * Cheat codes
 * Minigames
   * Swoop racing
