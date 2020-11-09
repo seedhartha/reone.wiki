@@ -3,8 +3,10 @@
 ### Release 0.10.0
 
 - [ ] Combat
+- [ ] Environmental sounds
+- [ ] Map
 - [x] Game saves: save/load menu, current module
-- [x] Movies: video only
+- [x] Movies
 
 ### Release 0.11.0
 
@@ -21,15 +23,16 @@ Done:
 * Audio subsystem
 * Scripting subsystem
 * Networking subsystem
+* Movies
 * Module loading
 * Third-person controls
 * Party management
 * Conversations
 * Pathfinding
+* Game saves
 
 To do:
-* Movies: audio, skipping
-* Game saves: synchronizing game objects, variables, etc.
+* Environmental sounds
 * Original user interface
   * Party inventory
   * Character screen
@@ -41,6 +44,7 @@ To do:
   * Minimap
   * Options menu
 * Combat
+* Game saves: synchronizing game objects, variables, etc.
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
 * Random name generation
