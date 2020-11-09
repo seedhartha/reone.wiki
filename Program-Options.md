@@ -6,7 +6,8 @@ height | window height | 600
 fullscreen | enable fullscreen | 0
 soundvol | sound volume in percents | 85
 musicvol | music volume in percents | 85
+movievol | movie volume in percents | 85
 serve | start multiplayer game | N/A
 join | join multiplayer game at specified IP address | 127.0.0.1
 port | multiplayer port number | 2003
-debug | debug level (0-3) | 0
+debug | debug log level (0-3) | 0
