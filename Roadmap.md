@@ -19,8 +19,8 @@ Done:
 * Rendering subsystem based on OpenGL 3.3
   * Skeletal animation
   * Dynamic lighting
-* GUI subsystem
 * Audio subsystem
+* GUI subsystem
 * Scripting subsystem
 * Networking subsystem
 * Movies
