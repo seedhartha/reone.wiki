@@ -48,7 +48,7 @@ To do:
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
 * Conversations: computers, stunts, lip sync
-* Visual effects: emitters, shadows, bump mapping
+* Visual effects: emitters, animated textures, shadows, bump mapping
 * Stores
 * Item modification
 * Random name generation
