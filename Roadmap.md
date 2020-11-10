@@ -3,7 +3,6 @@
 ### Release 0.10.0
 
 - [ ] Combat
-- [ ] Debug facilities
 - [x] Environmental sounds
 - [x] Movies
 - [x] Game saves: save/load menu, current module
@@ -32,7 +31,7 @@ Done:
 * Game saves
 
 To do:
-* Debug facilities
+* Combat
 * Original user interface
   * Party inventory
   * Character screen
@@ -43,7 +42,6 @@ To do:
   * Messages
   * Custom character generation
   * Options menu
-* Combat
 * Game saves: synchronizing game objects, variables, etc.
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
@@ -52,6 +50,7 @@ To do:
 * Stores
 * Item modification
 * Random name generation
+* Debug facilities
 * Cheat codes
 * Minigames
   * Swoop racing
