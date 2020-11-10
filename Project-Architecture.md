@@ -12,6 +12,8 @@ _scene_ contains the scene management subsystem
 
 _gui_ contains the GUI subsystem
 
+_video_ contains the video subsystem
+
 _render_ contains the rendering subsystem
 
 _audio_ contains the audio subsystem
@@ -19,6 +21,8 @@ _audio_ contains the audio subsystem
 _net_ contains the networking subsystem
 
 _resource_ contains the resource management subsystem
+
+_common_ contains common utility classes and functions
 
 ## Main Game Loop
 
