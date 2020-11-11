@@ -3,6 +3,8 @@
 
 ## YouTube
 
+[Version 0.10 demonstration](https://www.youtube.com/watch?v=jglf1osTWAE)
+
 [Dynamic lighting showcase](https://www.youtube.com/watch?v=lZKumRRqk0A)
 
 [Multiplayer showcase](https://www.youtube.com/watch?v=qmHt9FeEw28)
