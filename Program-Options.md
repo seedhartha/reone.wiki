@@ -1,6 +1,7 @@
 Name | Description | Default
 --- | --- | ---
 game | path to game directory | N/A
+module | name of a module to load | N/A
 width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
