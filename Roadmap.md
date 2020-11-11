@@ -4,6 +4,11 @@
 
 - [ ] Combat
 - [ ] Map
+- [ ] Minimap
+- [ ] Static cameras
+
+### Release 0.12.0
+
 - [ ] Multiplayer
 
 ## The Big Picture
