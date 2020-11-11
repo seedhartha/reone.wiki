@@ -1,6 +1,6 @@
 reone multiplayer implements a client-server pattern. Most of the game logic, including scripts, is managed on the server side. Clients communicate with the server, sending their local state changes and receiving the global state.
 
-Note: multiplayer is scheduled for version 0.11.0 and is not currently available.
+Note: multiplayer is scheduled for version 0.12.0 and is not currently available.
 
 ## Setup
 
