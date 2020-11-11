@@ -1,14 +1,9 @@
 ## Milestones
 
-### Release 0.10.0
-
-- [ ] Combat
-- [x] Environmental sounds
-- [x] Movies
-- [x] Game saves: save/load menu, current module
-
 ### Release 0.11.0
 
+- [ ] Combat
+- [ ] Map
 - [ ] Multiplayer
 
 ## The Big Picture
