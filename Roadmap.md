@@ -3,8 +3,6 @@
 ### Release 0.11.0
 
 - [ ] Combat
-- [ ] Map
-- [ ] Minimap
 - [x] Static cameras
 
 ### Release 0.12.0
