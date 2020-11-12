@@ -5,7 +5,7 @@
 - [ ] Combat
 - [ ] Map
 - [ ] Minimap
-- [ ] Static cameras
+- [x] Static cameras
 
 ### Release 0.12.0
 
