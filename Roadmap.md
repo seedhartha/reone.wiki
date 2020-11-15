@@ -4,6 +4,8 @@
 
 - [ ] Combat
 - [x] Static cameras
+- [x] Positional sounds
+- [x] Contextual actions
 
 ### Release 0.12.0
 
