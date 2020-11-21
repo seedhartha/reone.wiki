@@ -1,13 +1,14 @@
 ## Milestones
 
-### Release 0.11.0
-
-- [ ] Combat
-- [x] Static cameras
-- [x] Positional sounds
-- [x] Contextual actions
-
 ### Release 0.12.0
+
+- [ ] Video streaming
+- [ ] Effects
+- [ ] Combat: damage calculation, death
+- [ ] Map
+- [ ] Minimap
+
+### Release 0.13.0
 
 - [ ] Multiplayer
 
@@ -18,6 +19,7 @@ Done:
 * Rendering subsystem based on OpenGL 3.3
   * Skeletal animation
   * Dynamic lighting
+  * Dynamic shadows
 * Audio subsystem: music, voice-over, environmental sounds
 * GUI subsystem
 * Scripting subsystem
@@ -42,6 +44,7 @@ To do:
   * Messages
   * Custom character generation
   * Options menu
+* Video streaming
 * Game saves: synchronizing game objects, variables, etc.
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
