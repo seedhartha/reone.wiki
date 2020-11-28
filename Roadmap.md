@@ -2,11 +2,11 @@
 
 ### Release 0.12.0
 
-- [ ] Video streaming
 - [ ] Effects
 - [ ] Combat: damage calculation, death
-- [ ] Map
-- [ ] Minimap
+- [x] Video streaming
+- [x] Map
+- [x] Minimap
 
 ### Release 0.13.0
 
@@ -33,23 +33,20 @@ Done:
 * Game saves
 
 To do:
-* Combat
+* Combat: damage calculation, death
 * Original user interface
   * Party inventory
   * Character screen
   * Quests
-  * Map
-  * Minimap
   * Skills / Feats / Force Powers
   * Messages
   * Custom character generation
   * Options menu
-* Video streaming
 * Game saves: synchronizing game objects, variables, etc.
 * Role-playing system: feats, Force powers, etc.
 * Multiplayer
 * Conversations: computers, stunts, lip sync
-* Visual effects: emitters, animated textures, shadows, bump mapping
+* Visual effects: emitters, animated textures, bump mapping
 * Stores
 * Item modification
 * Random name generation
