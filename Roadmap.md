@@ -1,61 +1,53 @@
-## Preface
+Recreating a game engine as complex as KotORs is a challenging task, especially so for a small number of individual contributors. Until a dedicated team of developers is formed around the project, it is important to set realistic goals, limiting the scope of the project.
 
-Recreating a game engine as complex as KotORs is a challenging task to say the least. It is especially so for a single person or a couple of individuals working on enthusiasm alone. That's why it is important to set realistic goals, limiting the scope of the project and dropping features as necessary.
+Currently, the end goal, aka version 1.0, is to enable the engine to run KotOR and TSL from beginning to end, having identical experience to the original games.
 
-The end goal, aka version 1.0, is being able to play KotOR and TSL from beginning to end without any compromise. However, until the project gains momentum, and it may never do, shortcuts need to be taken.
-
-My plan, being the project lead, is to focus on features most integral to the gameplay, releasing version after version, while simultaneously improving the code quality and writing documentation for future developers.
+The intermediate goal is to implement the most fundamental engine subsystems and game mechanics, which would make the game playable, but not fully featured or bug free.
 
 ## Milestones
 
-### Release 0.12.0
+### Release 0.12
 
-- [ ] Effects
-- [ ] Combat: damage calculation, death
+- [ ] Combat: damage, death
+- [ ] Combat: body bags
+- [ ] Saves: synchronizing variables, game objects, etc.
+- [ ] GUI: random name generation
 - [x] Video streaming
-- [x] Map
-- [x] Minimap
+- [x] GUI: map
+- [x] GUI: minimap
 
-## The Big Picture
+### Release 0.13
 
-Done:
-* Resource management
-* Rendering subsystem based on OpenGL 3.3
-  * Skeletal animation
-  * Dynamic lighting
-  * Dynamic shadows
-* Audio subsystem: music, voice-over, environmental sounds
-* GUI subsystem
-* Scripting subsystem
-* Networking subsystem
-* Movies
-* Module loading
-* Third-person controls
-* Party management
-* Conversations
-* Pathfinding
-* Game saves
+- [ ] GUI: character
+- [ ] GUI: skills / feats / Force Powers
+- [ ] GUI: level up
+- [ ] GUI: custom character generation
 
-To do:
-* Combat: damage calculation, death
-* Original user interface
-  * Party inventory
-  * Character screen
-  * Quests
-  * Skills / Feats / Force Powers
-  * Messages
-  * Custom character generation
-  * Options menu
-* Game saves: synchronizing game objects, variables, etc.
-* Role-playing system: feats, Force powers, etc.
-* Conversations: computers, stunts, lip sync
-* Visual effects: emitters, animated textures, bump mapping
-* Stores
-* Item modification
-* Random name generation
-* Debug facilities
-* Cheat codes
-* Minigames
-  * Swoop racing
-  * Turrets
-  * Pazaak
+### Release 0.xx
+
+- [ ] GUI: party inventory
+- [ ] GUI: quests
+- [ ] GUI: messages
+- [ ] GUI: options
+- [ ] Conversations: custom animations
+- [ ] Conversations: computers
+- [ ] Conversations: stunts
+- [ ] Graphics: animated textures
+- [ ] Graphics: emitters
+- [ ] Combat: feats
+- [ ] Combat: Force Powers
+- [ ] Combat: grenades
+
+### Release 1.0
+
+- [ ] Stores
+- [ ] Mines
+- [ ] Workbenches
+- [ ] Lab stations (TSL)
+- [ ] Conversations: lip sync
+- [ ] Graphics: bump mapping
+- [ ] Minigames: swoop racing
+- [ ] Minigames: Pazaak
+- [ ] Minigames: turrets
+- [ ] Cheat codes
+- [ ] Debug facilities
