@@ -6,24 +6,54 @@ _reone_ is the main executable
 
 _reone-tools_ is the tools executable
 
-_libgame_ contains the singleplayer and shared game logic
-
 _libmp_ contains the multiplayer game logic
 
-_libscript_ contains the scripting subsystem
+_libnet_ contains the networking subsystem
+
+_libgame_ contains the singleplayer and shared game logic
+
+_libvideo_ contains the video subsystem
 
 _libscene_ contains the scene management subsystem
 
 _libgui_ contains the GUI subsystem
 
-_libvideo_ contains the video subsystem
+_libaudio_ contains the audio subsystem
 
 _librender_ contains the rendering subsystem
 
-_libaudio_ contains the audio subsystem
-
-_libnet_ contains the networking subsystem
+_libscript_ contains the scripting subsystem
 
 _libresource_ contains the resource management subsystem
 
 _libcommon_ contains common utility classes and functions
+
+## Threading Model
+
+Currently, reone only uses two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
+
+In the future, game logic execution could be delegated to the thread pool.
+
+## Game Loop
+
+![](https://images2.imgbox.com/f7/e9/qTaexA1u_o.jpg)
+
+Main game loop follows a typical "handle input, update, render" pattern. User input handling should be exclusive to the _handle_ phase, and game logic execution - to the _update_ phase.
+
+`Game` class is the entry point to the game logic. It delegates work to the `Module` and `GUI` classes and serves as a service locator.
+
+## Game Objects
+
+Game objects are static and dynamic entities that form the game world. All game objects inherit from either the `Object` class or the `SpatialObject` class. Their relations are as follows:
+
+* `Module`, `Area` and `Item` inherit from the `Object`
+* `Creature`, `Placeable`, `Door`, `Sound`, `Waypoint` and `Trigger` inherit from the `SpatialObject`
+* `Module` contains a single `Area`
+* `Area` contains multiple `SpatialObject`s
+* `SpatialObject` contains multiple `Item`s
+
+## Graphics
+
+reone uses a scene graph to handle the draw order and dynamic lighting. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+
+Rendering is done in multiple passes, those passes defined by `*RenderPipeline` classes.
