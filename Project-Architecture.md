@@ -1,28 +1,32 @@
+## Components
+
 ![](https://images2.imgbox.com/a7/5a/zS5qj7cS_o.jpg)
 
-## Namespaces
+_reone_ is the main executable
 
-_game_ contains the singleplayer and shared game logic
+_reone-tools_ is the tools executable
 
-_mp_ contains the multiplayer game logic
+_libgame_ contains the singleplayer and shared game logic
 
-_script_ contains the scripting subsystem
+_libmp_ contains the multiplayer game logic
 
-_scene_ contains the scene management subsystem
+_libscript_ contains the scripting subsystem
 
-_gui_ contains the GUI subsystem
+_libscene_ contains the scene management subsystem
 
-_video_ contains the video subsystem
+_libgui_ contains the GUI subsystem
 
-_render_ contains the rendering subsystem
+_libvideo_ contains the video subsystem
 
-_audio_ contains the audio subsystem
+_librender_ contains the rendering subsystem
 
-_net_ contains the networking subsystem
+_libaudio_ contains the audio subsystem
 
-_resource_ contains the resource management subsystem
+_libnet_ contains the networking subsystem
 
-_common_ contains common utility classes and functions
+_libresource_ contains the resource management subsystem
+
+_libcommon_ contains common utility classes and functions
 
 ## Main Game Loop
 
