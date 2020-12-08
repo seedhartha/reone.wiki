@@ -18,6 +18,6 @@ Convert a 2DA/GFF file to JSON:
 
 Use DeNCS to disassemble compiled NWScript files.
 
-Use MDLops and NeverBlender to convert models to ASCII and import them in Blender.
+Use MDLops and NeverBlender to convert models to ASCII and import them into Blender.
 
 Use xoreostex2tga from the xoreos project to convert TPC images to TGA.
