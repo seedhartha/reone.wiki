@@ -2,7 +2,7 @@ Recreating a game engine as complex as KotORs is a challenging task, especially 
 
 Currently, the end goal, aka version 1.0, is to enable the engine to run KotOR and TSL from beginning to end, having identical experience to the original games.
 
-The intermediate goal is to implement the most fundamental engine subsystems and game mechanics, which would make the game playable, while not being fully featured or bug free.
+The intermediate goal is to implement the most fundamental engine subsystems and game mechanics, which would make the games playable, despite not being full-featured or bug-free.
 
 ## Milestones
 
