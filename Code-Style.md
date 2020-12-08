@@ -2,13 +2,17 @@
 
 Add a copyright notice to the beginning of each file.
 
-Prefer to separate class/function declarations from their definitions.
+Use `#pragma once` instead of include guards.
 
-Group class members by their access in the following order: `public`, `protected`, `private`. 
+Prefer to separate class/function declarations from their definitions.
 
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, commands, getters, setters.
 
-Prefer to use `using namespace` in source files, never use it in header files.
+Prefer to use `using namespace` in source files, never use them in header files.
+
+Prefer smart pointers to raw pointers.
+
+Prefer unit testing to manual testing.
 
 ## Naming
 
@@ -33,7 +37,8 @@ Do not pad class/struct member names to make columns.
 ### Pointers and References
 
 ```cpp
-void *foo(int &baz);
+void *foo;
+int &bar;
 ```
 
 ### Conditional Statements
@@ -64,20 +69,16 @@ switch (foo) {
 ### Class Declaration
 
 ```cpp
-class Foo {
-public:
-    void foo();
-};
-```
-
-### Forward Declaration
-
-```cpp
 namespace foo {
 
 class Foo;
 
-}
+class Bar {
+public:
+    void foo();
+};
+
+} // namespace foo
 ```
 
 ## Includes
