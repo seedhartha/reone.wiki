@@ -42,6 +42,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Conversations: stunts
 - [ ] Graphics: animated textures
 - [ ] Graphics: emitters
+- [ ] Combat: pause
 - [ ] Combat: sounds
 - [ ] Combat: feats
 - [ ] Combat: Force Powers
