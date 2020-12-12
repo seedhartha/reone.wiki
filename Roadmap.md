@@ -6,33 +6,29 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.12
-
-- [x] Video streaming
-- [x] GUI: map
-- [x] GUI: minimap
-- [x] Combat: damage, death
-- [x] Looting
-
 ### Release 0.13
 
+- [ ] Levelling up (minus feats and Force Powers)
+- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] GUI: character
-- [ ] GUI: skills / feats / Force Powers
-- [ ] GUI: level up
+- [ ] GUI: skills
+- [ ] GUI: random name generation
 
 ### Release 0.xx
 
+- [ ] Game pause
 - [ ] Body bags
+- [ ] Feats
+- [ ] Force Powers
 - [ ] Stores
 - [ ] Mines
 - [ ] Workbenches
 - [ ] Lab stations (TSL)
-- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Forms (TSL)
 - [ ] GUI: sounds
 - [ ] GUI: party inventory
 - [ ] GUI: map waypoints
 - [ ] GUI: custom character generation
-- [ ] GUI: random name generation
 - [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
@@ -42,10 +38,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Conversations: stunts
 - [ ] Graphics: animated textures
 - [ ] Graphics: emitters
-- [ ] Combat: pause
 - [ ] Combat: sounds
-- [ ] Combat: feats
-- [ ] Combat: Force Powers
 - [ ] Combat: grenades
 
 ### Release 1.0
