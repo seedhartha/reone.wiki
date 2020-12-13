@@ -8,11 +8,23 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.13
 
+- [ ] Scripting: Action*
+- [ ] Scripting: PlayAnimation
+- [ ] Random name generation
+- [ ] Custom character generation (minus feats)
 - [ ] Levelling up (minus feats and Force Powers)
-- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] GUI: character
 - [ ] GUI: skills
-- [ ] GUI: random name generation
+- [ ] GUI: party inventory
+- [ ] Conversations: custom animations
+
+### Release 0.14
+
+- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Scripting: game object events
+- [ ] Combat: animation variety
+- [ ] Combat: sounds
+- [ ] GUI: sounds
 
 ### Release 0.xx
 
@@ -25,20 +37,15 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Workbenches
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
-- [ ] GUI: sounds
-- [ ] GUI: party inventory
 - [ ] GUI: map waypoints
-- [ ] GUI: custom character generation
 - [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
-- [ ] Conversations: custom animations
 - [ ] Conversations: one-liners
 - [ ] Conversations: computers
 - [ ] Conversations: stunts
 - [ ] Graphics: animated textures
 - [ ] Graphics: emitters
-- [ ] Combat: sounds
 - [ ] Combat: grenades
 
 ### Release 1.0
