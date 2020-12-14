@@ -34,6 +34,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Mines
+- [ ] Stealth
 - [ ] Workbenches
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
