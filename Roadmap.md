@@ -10,6 +10,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [ ] Scripting: Action*
 - [ ] Scripting: PlayAnimation
+- [ ] Scripting: game object events
 - [ ] Random name generation
 - [ ] Custom character generation (minus feats)
 - [ ] Levelling up (minus feats and Force Powers)
@@ -21,7 +22,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.14
 
 - [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Scripting: game object events
 - [ ] Combat: animation variety
 - [ ] Combat: sounds
 - [ ] GUI: sounds
