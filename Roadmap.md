@@ -34,10 +34,11 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Mines
-- [ ] Stealth
 - [ ] Workbenches
+- [ ] Stealth
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
+- [ ] Cheat codes
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
 - [ ] GUI: messages
@@ -57,5 +58,4 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: swoop racing
 - [ ] Minigames: Pazaak
 - [ ] Minigames: turrets
-- [ ] Cheat codes
 - [ ] Debug facilities
