@@ -21,6 +21,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.14
 
+- [ ] Collision detection: getting around game objects
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Combat: animation variety
 - [ ] Combat: sounds
