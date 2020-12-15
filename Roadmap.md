@@ -8,7 +8,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.13
 
-- [ ] Scripting: Action*
+- [x] Scripting: Action*
 - [ ] Scripting: PlayAnimation
 - [ ] Scripting: game object events
 - [ ] Random name generation
