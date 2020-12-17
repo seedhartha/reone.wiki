@@ -35,6 +35,15 @@ Dependencies:
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake .. -DUSE_EXTERNAL_GLM=ON`
 
+### MacOS
+
+* Install Clang or GCC
+* Install CMake
+* Install Xcode Developer tools and Homebrew
+* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg`
+* Create a *build* directory inside the project directory and cd into it
+* Generate Makefiles: `cmake .. -DUSE_EXTERNAL_GLM=ON`
+
 ### openSUSE
 
 Build from source or install [this](https://build.opensuse.org/request/show/845271) package.
