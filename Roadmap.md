@@ -13,13 +13,13 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Scripting: CutsceneAttack
 - [ ] Scripting: CreateObject
 - [ ] Scripting: game object events
+- [ ] Conversations: custom animations
 - [ ] Random name generation
 - [ ] Custom character generation (minus feats)
 - [ ] Levelling up (minus feats and Force Powers)
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
-- [ ] Conversations: custom animations
 
 ### Release 0.14
 
