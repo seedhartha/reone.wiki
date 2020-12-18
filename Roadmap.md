@@ -10,6 +10,8 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [x] Scripting: Action*
 - [x] Scripting: PlayAnimation
+- [ ] Scripting: CutsceneAttack
+- [ ] Scripting: CreateObject
 - [ ] Scripting: game object events
 - [ ] Random name generation
 - [ ] Custom character generation (minus feats)
