@@ -83,7 +83,7 @@ public:
 
 ## Comments
 
-Use Javadoc-style comments for classes, functions and variables.
+Use Javadoc-style comments for class, function and variable declarations.
 
 ```cpp
 /**
