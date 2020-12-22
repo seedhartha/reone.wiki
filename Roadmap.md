@@ -2,7 +2,7 @@ Recreating a game engine as complex as KotORs is a challenging task, especially 
 
 Currently, the end goal, aka version 1.0, is to enable the engine to run KotOR and TSL from beginning to end, with identical experience to the original games.
 
-The intermediate goal is to implement only the main engine subsystems and game mechanics, which would make the games playable, but not full-featured or bug-free.
+The intermediate goal is to implement only the main engine subsystems and game mechanics, which would make the first game playable, but not full-featured or bug-free.
 
 ## Milestones
 
@@ -10,27 +10,27 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [x] Scripting: Action*
 - [x] Scripting: PlayAnimation
-- [ ] Scripting: CutsceneAttack
-- [ ] Scripting: CreateObject
-- [ ] Scripting: game object events
-- [ ] Conversations: custom animations
-- [ ] Random name generation
+- [x] Scripting: CutsceneAttack
+- [x] Scripting: CreateObject
+- [x] Scripting: time routines
+- [x] Random name generation
 - [ ] Custom character generation (minus feats)
 - [ ] Levelling up (minus feats and Force Powers)
+
+### Release 0.14
+
+- [ ] Conversations: custom animations
+- [ ] Collision detection: obstacle avoidance
+- [ ] Combat: animation variety
+- [ ] Combat: sounds
+- [ ] GUI: sounds
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
 
-### Release 0.14
-
-- [ ] Collision detection: getting around game objects
-- [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Combat: animation variety
-- [ ] Combat: sounds
-- [ ] GUI: sounds
-
 ### Release 0.xx
 
+- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Game pause
 - [ ] Body bags
 - [ ] Feats
