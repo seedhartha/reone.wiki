@@ -95,9 +95,11 @@ Use Javadoc-style comments for class, function and variable declarations.
 int square(int x);
 ```
 
-Use C++-style comments for implementation notes.
+Use C++-style comments for code folding and implementation notes.
 
 ```cpp
+// Test methods
+
 void testSquare() {
     // Arrange
     int x = 2;
@@ -108,6 +110,8 @@ void testSquare() {
     // Assert
     assert(x == 4);
 }
+
+// END Test methods
 ```
 
 ## Includes
