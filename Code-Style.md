@@ -81,6 +81,35 @@ public:
 } // namespace foo
 ```
 
+## Comments
+
+Use Javadoc-style comments for classes, functions and variables.
+
+```cpp
+/**
+ * Calculates the square of a number.
+ *
+ * @param x number to calculate the square of 
+ * @return square of a number
+ */
+int square(int x);
+```
+
+Use C++-style comments for implementation notes.
+
+```cpp
+void testSquare() {
+    // Arrange
+    int x = 2;
+
+    // Act
+    int xx = square(x);
+
+    // Assert
+    assert(x == 4);
+}
+```
+
 ## Includes
 
 Group and arrange includes in the following order:
