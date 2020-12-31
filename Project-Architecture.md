@@ -1,4 +1,12 @@
-## Components
+Table of contents:
+
+1. [Components](#components)
+2. [Threading Model](#threading-model)
+3. [Game Loop](#game-loop)
+4. [Game Objects](#game-objects)
+5. [Graphics](#graphics)
+
+## Components <a name="components"></a>
 
 ![](https://images2.imgbox.com/a7/5a/zS5qj7cS_o.jpg)
 
@@ -28,13 +36,13 @@ _libresource_ contains the resource management subsystem
 
 _libcommon_ contains common utility classes and functions
 
-## Threading Model
+## Threading Model <a name="threading-model"></a>
 
 Currently, reone only uses two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
 
 In the future, game logic execution could be delegated to the thread pool.
 
-## Game Loop
+## Game Loop <a name="game-loop"></a>
 
 ![](https://images2.imgbox.com/f7/e9/qTaexA1u_o.jpg)
 
@@ -42,7 +50,7 @@ Main game loop follows a typical "handle input, update, render" pattern. User in
 
 `Game` class is the entry point to the game logic. It delegates work to the `Module` and `GUI` classes and serves as a service locator.
 
-## Game Objects
+## Game Objects <a name="game-objects"></a>
 
 Game objects are static and dynamic entities that form the game world. All game objects inherit from either the `Object` class or the `SpatialObject` class. Their relations are as follows:
 
@@ -52,7 +60,7 @@ Game objects are static and dynamic entities that form the game world. All game 
 * `Area` contains multiple `SpatialObject`s
 * `SpatialObject` contains multiple `Item`s
 
-## Graphics
+## Graphics <a name="graphics"></a>
 
 reone uses a scene graph to handle the draw order and dynamic lighting. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
 
