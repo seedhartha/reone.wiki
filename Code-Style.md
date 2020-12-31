@@ -1,4 +1,12 @@
-## General
+Table of contents:
+
+1. [General](#general)
+2. [Naming](#naming)
+3. [Formatting](#formatting)
+4. [Comments](#comments)
+5. [Includes](#includes)
+
+## General <a name="general"></a>
 
 Add a copyright notice to the beginning of each file.
 
@@ -14,7 +22,7 @@ Prefer smart pointers to raw pointers.
 
 Prefer unit testing to manual testing.
 
-## Naming
+## Naming <a name="naming"></a>
 
 Use Pascal case for class names, e.g. `FooBar`.
 
@@ -26,7 +34,7 @@ Prefix constants with a letter "k", e.g. `kFooBar`.
 
 Prefix global variables with a letter "g", e.g. `g_fooBar`.
 
-## Formatting
+## Formatting <a name="formatting"></a>
 
 ### Indentation
 
@@ -81,7 +89,7 @@ public:
 } // namespace foo
 ```
 
-## Comments
+## Comments <a name="comments"></a>
 
 Use Javadoc-style comments for class, function and variable declarations.
 
@@ -114,7 +122,7 @@ void testSquare() {
 // END Test methods
 ```
 
-## Includes
+## Includes <a name="includes"></a>
 
 Group and arrange includes in the following order:
 
