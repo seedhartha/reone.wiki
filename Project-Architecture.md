@@ -32,9 +32,15 @@ Table of contents:
 
 Currently, reone only uses two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
 
-In the future, game logic execution could be delegated to the thread pool.
+In the future, game logic execution should be delegated to the thread pool.
 
 ## Design Patterns <a name="design-patterns"></a>
+
+`types.h` files define constants and enums that are used universally and do not belong to a particular class.
+
+Plurals name classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
+
+File format handling is encapsulated in `*File` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
@@ -56,12 +62,22 @@ Game objects are static and dynamic entities that shape the game world. All game
 
 ## Resource Management <a name="resource-management"></a>
 
+Resource management is encapsulated inside the `Resources` class. It has a prioritized list of resource providers internally, that it queries for resources by ResRef and type.
+
 ## Scripting <a name="scripting"></a>
+
+NCS scripts are loaded by `NcsFile`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
+
+Scripts access the game logic through engine routines, which are defined by the `Routines` class per game. These routines mirror the functions found in `nwscript.nss` files.
 
 ## Rendering <a name="rendering"></a>
 
-## Scene Management <a name="scene-management"></a>
+reone provides a custom rendering engine based on SDL 2 and OpenGL 3.3, making a heavy use of shaders.
 
-reone uses a scene graph to handle the draw order and dynamic lighting. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+Shaders are defined by the `Shaders` class. Prior to rendering a particular model, a corresponding shader must be activated, together with a set of local and global uniforms, that are used to parametrize shaders.
 
 Rendering is done in multiple passes, those passes defined by `*RenderPipeline` classes.
+
+## Scene Management <a name="scene-management"></a>
+
+Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
