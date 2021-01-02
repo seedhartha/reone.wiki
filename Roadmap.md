@@ -16,21 +16,24 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Random name generation
 - [ ] Custom character generation (minus feats)
 - [ ] Levelling up (minus feats and Force Powers)
+- [ ] Conversations: custom animations
+- [ ] Conversations: stunts
 
 ### Release 0.14
 
-- [ ] Conversations: custom animations
 - [ ] Collision detection: obstacle avoidance
+- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Combat: animation variety
 - [ ] Combat: sounds
 - [ ] GUI: sounds
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
+- [ ] Graphics: animated textures
+- [ ] Graphics: emitters
 
 ### Release 0.xx
 
-- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Game pause
 - [ ] Body bags
 - [ ] Feats
@@ -48,9 +51,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: options
 - [ ] Conversations: one-liners
 - [ ] Conversations: computers
-- [ ] Conversations: stunts
-- [ ] Graphics: animated textures
-- [ ] Graphics: emitters
 - [ ] Combat: grenades
 
 ### Release 1.0
