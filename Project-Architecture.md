@@ -30,15 +30,15 @@ Table of contents:
 
 ## Threading Model <a name="threading-model"></a>
 
-Currently, reone only uses two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
+Currently, reone uses only two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
 
 In the future, game logic execution should be delegated to the thread pool.
 
 ## Design Patterns <a name="design-patterns"></a>
 
-`types.h` files define constants and enums that are used universally and do not belong to a particular class.
+`types.h` files contain constants and enums that are used globally and do not belong to a particular class.
 
-Plurals name classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
+Plurals denote classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
 
 File format handling is encapsulated in `*File` classes.
 
@@ -46,23 +46,17 @@ File format handling is encapsulated in `*File` classes.
 
 ![](https://images2.imgbox.com/f7/e9/qTaexA1u_o.jpg)
 
-Main game loop follows a typical "handle input, update, render" pattern. User input handling should be exclusive to the _handle_ phase, and game logic execution - to the _update_ phase.
-
-`Game` class is the entry point to the game logic. It delegates work to the `Module` and `GUI` classes and serves as a service locator.
+Main game loop follows a typical "handle input, update, render" pattern. User input is handled exclusively during the _handle_ phase, and game logic execution - during the _update_ phase.
 
 ## Game Objects <a name="game-objects"></a>
 
-Game objects are static and dynamic entities that shape the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them. This is how game objects are related to each other:
+![](https://images2.imgbox.com/8b/e7/5kQr9zeS_o.jpg)
 
-* `Module`, `Area` and `Item` inherit from the `Object`
-* `Creature`, `Placeable`, `Door`, `Sound`, `Waypoint`, `Trigger` and `PlaceableCamera` inherit from the `SpatialObject`
-* `Module` contains a single `Area`
-* `Area` contains multiple `SpatialObject`s
-* `SpatialObject` contains multiple `Item`s
+Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
 ## Resource Management <a name="resource-management"></a>
 
-Resource management is encapsulated inside the `Resources` class. It has a prioritized list of resource providers internally, that it queries for resources by ResRef and type.
+Resource management is encapsulated in the `Resources` class. Internally it has a prioritized list of resource providers, that it queries for resources by ResRef and type.
 
 Getter functions in `Resources` return either raw data or generic structures, such as `TwoDaTable` and `GffStruct`, that need to be processed by a higher level entity.
 
@@ -70,7 +64,7 @@ Getter functions in `Resources` return either raw data or generic structures, su
 
 NCS scripts are loaded by `NcsFile`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
 
-Scripts access the game logic through engine routines, which are defined by the `Routines` class per game. These routines mirror the functions found in `nwscript.nss` files.
+Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror the functions found in `nwscript.nss` files.
 
 ## Rendering <a name="rendering"></a>
 
