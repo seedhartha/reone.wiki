@@ -12,7 +12,7 @@ Add a copyright notice to the beginning of each file.
 
 Use `#pragma once` instead of include guards.
 
-Use classes for objects having both state and behavior, structs otherwise.
+Use classes to define objects with both state and behavior, structs to group related properties together, and global functions otherwise.
 
 Prefer to separate class/function declarations from their definitions.
 
