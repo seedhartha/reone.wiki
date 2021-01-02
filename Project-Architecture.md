@@ -64,6 +64,8 @@ Game objects are static and dynamic entities that shape the game world. All game
 
 Resource management is encapsulated inside the `Resources` class. It has a prioritized list of resource providers internally, that it queries for resources by ResRef and type.
 
+Getter functions in `Resources` return either raw data or generic structures, such as `TwoDaTable` and `GffStruct`, that need to be processed by a higher level entity.
+
 ## Scripting <a name="scripting"></a>
 
 NCS scripts are loaded by `NcsFile`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
