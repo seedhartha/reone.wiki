@@ -12,6 +12,8 @@ Add a copyright notice to the beginning of each file.
 
 Use `#pragma once` instead of include guards.
 
+Use classes for objects having both state and behavior, structs otherwise.
+
 Prefer to separate class/function declarations from their definitions.
 
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, commands, getters, setters.
