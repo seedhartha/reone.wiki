@@ -14,51 +14,55 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Scripting: CreateObject
 - [x] Scripting: time routines
 - [x] Random name generation
-- [ ] Custom character generation (minus feats)
-- [ ] Levelling up (minus feats and Force Powers)
+- [x] Custom character generation (minus feats)
+- [x] Levelling up (minus feats and Force Powers)
 - [ ] Conversations: custom animations
 - [ ] Conversations: stunts
 
 ### Release 0.14
 
-- [ ] Collision detection: obstacle avoidance
-- [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Combat: animation variety
-- [ ] Combat: sounds
-- [ ] GUI: sounds
-- [ ] GUI: character
-- [ ] GUI: skills
-- [ ] GUI: party inventory
 - [ ] Graphics: animated textures
 - [ ] Graphics: emitters
+- [ ] Graphics: omnidirectional shadow maps
+- [ ] Combat: animation variety
+- [ ] Combat: sounds
+- [ ] Saving throws
+- [ ] GUI: character
+- [ ] GUI: skills
+- [ ] GUI: sounds
+- [ ] PR: release commentary on YouTube
+- [ ] PR: gallery update
 
 ### Release 0.xx
 
+- [ ] Collision detection: obstacle avoidance
+- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Game pause
-- [ ] Body bags
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Mines
 - [ ] Workbenches
-- [ ] Stealth
-- [ ] Lab stations (TSL)
-- [ ] Forms (TSL)
-- [ ] Cheat codes
-- [ ] GUI: map waypoints
-- [ ] GUI: quests
-- [ ] GUI: messages
-- [ ] GUI: options
+- [ ] Body bags
+- [ ] Combat: grenades
 - [ ] Conversations: one-liners
 - [ ] Conversations: computers
-- [ ] Combat: grenades
+- [ ] GUI: party inventory
+- [ ] GUI: quests
+- [ ] GUI: map waypoints
+- [ ] GUI: messages
+- [ ] GUI: options
+- [ ] Cheat codes
 
 ### Release 1.0
 
-- [ ] Conversations: lip sync
-- [ ] GUI: map "fog of war"
-- [ ] Graphics: bump mapping
+- [ ] Stealth
 - [ ] Minigames: swoop racing
-- [ ] Minigames: Pazaak
 - [ ] Minigames: turrets
+- [ ] Minigames: Pazaak
+- [ ] Lab stations (TSL)
+- [ ] Forms (TSL)
+- [ ] GUI: map "fog of war"
+- [ ] Conversations: lip sync
+- [ ] Graphics: bump mapping
 - [ ] Debug facilities
