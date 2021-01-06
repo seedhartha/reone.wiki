@@ -16,8 +16,8 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Random name generation
 - [x] Custom character generation (minus feats)
 - [x] Levelling up (minus feats and Force Powers)
+- [x] Conversations: stunts
 - [ ] Conversations: custom animations
-- [ ] Conversations: stunts
 
 ### Release 0.14
 
