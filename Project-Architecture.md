@@ -1,14 +1,15 @@
 Table of contents:
 
 1. [Components](#components)
-2. [Threading Model](#threading-model)
-3. [Design Patterns](#design-patterns)
-4. [Game Loop](#game-loop)
-5. [Game Objects](#game-objects)
-6. [Resource Management](#resource-management)
-7. [Scripting](#scripting)
-8. [Rendering](#rendering)
-9. [Scene Management](#scene-management)
+2. [Design Patterns](#design-patterns)
+3. [Game Loop](#game-loop)
+4. [Game Objects](#game-objects)
+5. [Resource Management](#resource-management)
+6. [Scripting](#scripting)
+7. [Graphics](#graphics)
+    1. [Models](#models)
+    2. [Scene Management](#scene-management)
+8. [Threading Model](#threading-model)
 
 ## Components <a name="components"></a>
 
@@ -27,12 +28,6 @@ Table of contents:
 - _libscript_ contains the scripting subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
-
-## Threading Model <a name="threading-model"></a>
-
-Currently, reone uses only two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
-
-In the future, game logic execution should be delegated to the thread pool.
 
 ## Design Patterns <a name="design-patterns"></a>
 
@@ -66,14 +61,26 @@ NCS scripts are loaded by `NcsFile`s into `ScriptProgram`s and are executed by `
 
 Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror the functions found in `nwscript.nss` files.
 
-## Rendering <a name="rendering"></a>
+## Graphics <a name="graphics"></a>
 
-reone provides a custom rendering engine based on SDL 2 and OpenGL 3.3, making a heavy use of shaders.
+reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Rendering is shader-based and multi-pass.
 
-Shaders are defined by the `Shaders` class. Prior to rendering a particular model, a corresponding shader must be activated, together with a set of local and global uniforms, that are used to parametrize shaders.
+Prior to rendering a particular model, a corresponding shader must be activated, together with a set of local and global uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
 
-Rendering is done in multiple passes, those passes defined by `*RenderPipeline` classes.
+Rendering passes are defined by `*RenderPipeline` classes.
 
-## Scene Management <a name="scene-management"></a>
+### Models <a name="models"></a>
+
+![](https://images2.imgbox.com/42/d1/RSeLGzn6_o.jpg)
+
+Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
+
+### Scene Management <a name="scene-management"></a>
 
 Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+
+## Threading Model <a name="threading-model"></a>
+
+Currently, reone uses only two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
+
+In the future, game logic execution should be delegated to the thread pool.
