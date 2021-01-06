@@ -6,63 +6,59 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.13
-
-- [x] Scripting: Action*
-- [x] Scripting: PlayAnimation
-- [x] Scripting: CutsceneAttack
-- [x] Scripting: CreateObject
-- [x] Scripting: time routines
-- [x] Random name generation
-- [x] Custom character generation (minus feats)
-- [x] Levelling up (minus feats and Force Powers)
-- [x] Conversations: stunts
-- [ ] Conversations: custom animations
-
 ### Release 0.14
 
-- [ ] Graphics: animated textures
-- [ ] Graphics: emitters
-- [ ] Graphics: omnidirectional shadow maps
+- [x] Collision detection: obstacle avoidance
 - [ ] Combat: animation variety
 - [ ] Combat: sounds
-- [ ] Saving throws
+- [ ] Conversation: one-liners
+- [ ] Conversation: computers
 - [ ] GUI: character
 - [ ] GUI: skills
+- [ ] GUI: party inventory
 - [ ] GUI: sounds
-- [ ] PR: release commentary on YouTube
+- [ ] Game pause
+- [ ] Game saves: synchronizing variables, game objects, etc.
+
+### Release 0.15
+
+- [ ] Encounters
+- [ ] GUI: quests
+- [ ] GUI: map waypoints
+- [ ] Graphics: emitters
+- [ ] Graphics: lightsaber animation
 - [ ] PR: gallery update
+- [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
-- [ ] Collision detection: obstacle avoidance
-- [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Game pause
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
-- [ ] Mines
-- [ ] Workbenches
 - [ ] Body bags
 - [ ] Combat: grenades
-- [ ] Conversations: one-liners
-- [ ] Conversations: computers
-- [ ] GUI: party inventory
-- [ ] GUI: quests
-- [ ] GUI: map waypoints
 - [ ] GUI: messages
 - [ ] GUI: options
-- [ ] Cheat codes
 
 ### Release 1.0
 
+- [ ] Workbenches
+- [ ] Mines
 - [ ] Stealth
-- [ ] Minigames: swoop racing
-- [ ] Minigames: turrets
-- [ ] Minigames: Pazaak
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
 - [ ] GUI: map "fog of war"
-- [ ] Conversations: lip sync
+- [ ] Minigames: swoop racing
+- [ ] Minigames: turrets
+- [ ] Minigames: Pazaak
+- [ ] Graphics: animated textures
 - [ ] Graphics: bump mapping
-- [ ] Debug facilities
+- [ ] Graphics: lip sync
+- [ ] Graphics: danglymesh
+- [ ] Graphics: grass
+- [ ] Graphics: lens flares
+
+## Post 1.0 ideas
+
+- Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
+- Custom games support (requires de-hardcoding)
