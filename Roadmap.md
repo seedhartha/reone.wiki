@@ -9,7 +9,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.14
 
 - [x] Collision detection: obstacle avoidance
-- [ ] Combat: animation variety
+- [x] Combat: animation variety
 - [ ] Combat: sounds
 - [ ] Conversation: one-liners
 - [ ] Conversation: computers
@@ -19,6 +19,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: sounds
 - [ ] Game pause
 - [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] PR: gallery update
 
 ### Release 0.15
 
@@ -27,7 +28,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: map waypoints
 - [ ] Graphics: emitters
 - [ ] Graphics: lightsaber animation
-- [ ] PR: gallery update
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
