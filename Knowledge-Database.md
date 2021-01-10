@@ -8,6 +8,7 @@ General:
 File formats:
 
 - [Bioware Specification](https://nwn.wiki/pages/viewpage.action?pageId=327727)
+- [ASCII MDL File](https://nwn.wiki/display/NWN1/MDL+Ascii)
 - [NCS File](http://www.nynaeve.net/Skywing/nwn2/Documentation/ncs.html)
 - [NWScript Language Reference](https://nwnlexicon.com/index.php?title=Main_Page)
 - [Animated Cameras](https://deadlystream.com/files/file/1610-jdnoas-anicam-beta-3/)
