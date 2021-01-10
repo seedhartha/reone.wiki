@@ -9,25 +9,26 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.14
 
 - [x] Collision detection: obstacle avoidance
+- [x] Graphics: fountain-type emitters
+- [ ] Graphics: explosion-type emitters
 - [x] Combat: animation variety
 - [ ] Combat: sounds
-- [ ] Conversation: one-liners
-- [ ] Conversation: computers
+- [ ] Combat: projectiles
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
 - [ ] GUI: sounds
-- [ ] Game pause
-- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] PR: gallery update
 
 ### Release 0.15
 
+- [ ] Game pause
 - [ ] Encounters
+- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Conversation: one-liners
+- [ ] Conversation: computers
 - [ ] GUI: quests
 - [ ] GUI: map waypoints
-- [ ] Graphics: emitters
-- [ ] Graphics: lightsaber animation
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
@@ -36,6 +37,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Body bags
+- [ ] Graphics: lightsaber animation
 - [ ] Combat: grenades
 - [ ] GUI: messages
 - [ ] GUI: options
@@ -51,6 +53,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
+- [ ] Graphics: single-type emitters
 - [ ] Graphics: animated textures
 - [ ] Graphics: bump mapping
 - [ ] Graphics: lip sync
