@@ -1,13 +1,27 @@
 Table of contents:
 
-1. [Combat Animations](#combat-animations)
-    1. [Generic](#generic)
-    2. [Melee](#melee)
-    3. [Melee Duel](#melee-duel)
-    4. [Ranged](#ranged)
-    5. [Feats](#feats)
+1. [Character Generation](#chargen)
+    1. [Attributes](#cg-attributes)
+2. [Combat](#combat)
+    1. [Formulas](#combat-formulas)
+    2. [Animations](#combat-animations)
+        1. [Generic](#ca-generic)
+        2. [Melee](#ca-melee)
+        3. [Cinematic Melee](#ca-cinematic-melee)
+        4. [Blasters](#ca-blasters)
+        5. [Feats](#ca-feats)
 
-# Combat Animations <a name="combat-animations"></a>
+# Character Generation <a name="chargen"></a>
+
+## Attributes <a name="cg-attributes"></a>
+
+Recommended abilities, class skills and saving throws are defined per class in 2DA tables referenced by _classes.2da_. 
+
+# Combat <a name="combat"></a>
+
+## Formulas <a name="combat-formulas"></a>
+
+## Animations <a name="combat-animations"></a>
 
 Animation names consist of four characters:
 
@@ -41,7 +55,7 @@ Animation types:
 |p|parrying an attack|
 |d|taking damage|
 
-## Generic <a name="generic"></a>
+### Generic <a name="ca-generic"></a>
 
 - g?w?
 - g?r?
@@ -49,7 +63,7 @@ Animation types:
 - g?g?
 - g?d?
 
-## Melee <a name="melee"></a>
+### Melee <a name="ca-melee"></a>
 
 These animations are used when combatants are fighting each other, but only attacker is wielding a melee weapon.
 
@@ -57,7 +71,7 @@ These animations are used when combatants are fighting each other, but only atta
 - m?g?
 - m?d?
 
-## Melee Duel <a name="melee-duel"></a>
+### Cinematic Melee <a name="ca-cinematic-melee"></a>
 
 These animations are used when both combatants are wielding a melee weapon.
 
@@ -65,11 +79,11 @@ These animations are used when both combatants are wielding a melee weapon.
 - c?p?
 - c?d?
 
-## Ranged <a name="ranged"><a/>
+### Blasters <a name="ca-blasters"><a/>
 
 - b?a?
 
-## Feats <a name="feats"></a>
+### Feats <a name="ca-feats"></a>
 
 These animations are used when attacker is using a feat. Animation variant depends on the feat being used:
 
