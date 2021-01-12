@@ -9,8 +9,12 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.14
 
 - [x] Collision detection: obstacle avoidance
+- [ ] Sound sets
+- [x] Graphics: shadow filtering
 - [x] Graphics: fountain-type emitters
+- [ ] Graphics: single-type emitters
 - [ ] Graphics: explosion-type emitters
+- [x] Graphics: bump mapping
 - [x] Combat: animation variety
 - [ ] Combat: sounds
 - [ ] Combat: projectiles
@@ -38,6 +42,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Stores
 - [ ] Body bags
 - [ ] Graphics: lightsaber animation
+- [ ] Graphics: animated textures
 - [ ] Combat: grenades
 - [ ] GUI: messages
 - [ ] GUI: options
@@ -53,9 +58,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
-- [ ] Graphics: single-type emitters
-- [ ] Graphics: animated textures
-- [ ] Graphics: bump mapping
 - [ ] Graphics: lip sync
 - [ ] Graphics: danglymesh
 - [ ] Graphics: grass
@@ -65,3 +67,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 - Custom games support (requires de-hardcoding)
+
+## Technical Debt
+
+- Integrate libs3tc into librender
