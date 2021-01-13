@@ -10,14 +10,12 @@ Extract an ERF/RIM file to a destination directory:
 
 `reone-tools --extract FILE_PATH --dest DEST_DIR`
 
-Convert a 2DA/GFF file to JSON:
+Convert a 2DA/GFF file to JSON or a TPC texture to TGA:
 
-`reone-tools --convert FILE_PATH --dest DEST_DIR`
+`reone-tools --convert FILE_PATH`
 
 ## Other Resources
 
 Use DeNCS to disassemble compiled NWScript files.
 
 Use MDLops and NeverBlender to convert models to ASCII and import them into Blender.
-
-Use xoreostex2tga from the xoreos project to convert TPC images to TGA.
