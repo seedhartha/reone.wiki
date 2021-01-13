@@ -9,41 +9,40 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.14
 
 - [x] Collision detection: obstacle avoidance
-- [ ] Sound sets
+- [x] Graphics: emitters
+- [x] Graphics: normal maps
+- [x] Graphics: bump maps
 - [x] Graphics: shadow filtering
-- [x] Graphics: fountain-type emitters
-- [ ] Graphics: single-type emitters
-- [ ] Graphics: explosion-type emitters
-- [x] Graphics: bump mapping
+- [ ] Graphics: animated textures
 - [x] Combat: animation variety
-- [ ] Combat: sounds
 - [ ] Combat: projectiles
-- [ ] GUI: character
-- [ ] GUI: skills
-- [ ] GUI: party inventory
-- [ ] GUI: sounds
 - [ ] PR: gallery update
 
 ### Release 0.15
 
 - [ ] Game pause
-- [ ] Encounters
-- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Sound sets
+- [ ] Combat: sounds
 - [ ] Conversation: one-liners
 - [ ] Conversation: computers
-- [ ] GUI: quests
-- [ ] GUI: map waypoints
+- [ ] GUI: sounds
+- [ ] GUI: character
+- [ ] GUI: skills
+- [ ] GUI: party inventory
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
+- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Encounters
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Body bags
-- [ ] Graphics: lightsaber animation
-- [ ] Graphics: animated textures
 - [ ] Combat: grenades
+- [ ] Graphics: lightsaber animation
+- [ ] GUI: map waypoints
+- [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
 
