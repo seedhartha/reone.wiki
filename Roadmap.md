@@ -13,7 +13,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: normal maps
 - [x] Graphics: bump maps
 - [x] Graphics: shadow filtering
-- [ ] Graphics: animated textures
+- [x] Graphics: animated textures
 - [x] Combat: animation variety
 - [ ] Combat: projectiles
 - [ ] PR: gallery update
