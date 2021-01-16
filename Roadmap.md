@@ -34,21 +34,22 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.xx
 
 - [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Body bags
 - [ ] Encounters
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
-- [ ] Body bags
+- [ ] Workbenches
 - [ ] Combat: grenades
 - [ ] Graphics: lightsaber animation
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
+- [ ] Graphics: lip sync
 
 ### Release 1.0
 
-- [ ] Workbenches
 - [ ] Mines
 - [ ] Stealth
 - [ ] Lab stations (TSL)
@@ -57,7 +58,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
-- [ ] Graphics: lip sync
 - [ ] Graphics: danglymesh
 - [ ] Graphics: grass
 - [ ] Graphics: lens flares
