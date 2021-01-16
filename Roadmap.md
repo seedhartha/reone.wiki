@@ -42,11 +42,11 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Workbenches
 - [ ] Combat: grenades
 - [ ] Graphics: lightsaber animation
+- [ ] Graphics: lip sync
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
-- [ ] Graphics: lip sync
 
 ### Release 1.0
 
