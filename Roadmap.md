@@ -15,7 +15,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: shadow filtering
 - [x] Graphics: animated textures
 - [x] Combat: animation variety
-- [ ] Combat: projectiles
+- [x] Combat: projectiles
 - [ ] PR: gallery update
 
 ### Release 0.15
