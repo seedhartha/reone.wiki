@@ -69,4 +69,5 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Technical Debt
 
+- Replace deprecated FFmpeg calls with alternatives
 - Integrate libs3tc into librender
