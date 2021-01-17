@@ -19,20 +19,23 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: party inventory
 - [ ] PR: release commentary on YouTube
 
-### Release 0.xx
+## Release 0.16
 
-- [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Body bags
 - [ ] Encounters
+- [ ] GUI: map waypoints
+- [ ] GUI: quests
+- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Graphics: lightsaber animation
+- [ ] Graphics: lip sync
+
+### Release 0.xx
+
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Workbenches
 - [ ] Combat: grenades
-- [ ] Graphics: lightsaber animation
-- [ ] Graphics: lip sync
-- [ ] GUI: map waypoints
-- [ ] GUI: quests
 - [ ] GUI: messages
 - [ ] GUI: options
 
