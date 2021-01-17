@@ -19,7 +19,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: party inventory
 - [ ] PR: release commentary on YouTube
 
-## Release 0.16
+### Release 0.16
 
 - [ ] Body bags
 - [ ] Encounters
