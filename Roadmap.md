@@ -17,7 +17,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
-- [ ] PR: release commentary on YouTube
 
 ### Release 0.16
 
@@ -28,6 +27,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Graphics: lightsaber animation
 - [ ] Graphics: lip sync
+- [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
