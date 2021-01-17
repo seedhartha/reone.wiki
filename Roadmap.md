@@ -6,18 +6,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.14
-
-- [x] Collision detection: obstacle avoidance
-- [x] Graphics: emitters
-- [x] Graphics: normal maps
-- [x] Graphics: bump maps
-- [x] Graphics: shadow filtering
-- [x] Graphics: animated textures
-- [x] Combat: animation variety
-- [x] Combat: projectiles
-- [x] PR: gallery update
-
 ### Release 0.15
 
 - [ ] Game pause
