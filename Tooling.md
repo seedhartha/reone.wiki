@@ -16,7 +16,7 @@ Convert a 2DA/GFF file to JSON or a TPC texture to TGA:
 
 Generate a JSON file describing a game module:
 
-`reone-tools --modprobe MODULE_NAME --game GAME_DIR --dest DEST_DIR`
+`reone-tools --game GAME_DIR --modprobe MODULE_NAME --dest DEST_DIR`
 
 ## Other Resources
 
