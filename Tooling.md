@@ -4,7 +4,7 @@ reone provides a separate executable containing a number of tools for inspection
 
 Extract a BIF file to a destination directory:
 
-`reone-tools --key KEY_PATH --extract BIF_PATH --dest DEST_DIR`
+`reone-tools --game GAME_DIR --extract BIF_PATH --dest DEST_DIR`
 
 Extract an ERF/RIM file to a destination directory:
 
@@ -13,6 +13,10 @@ Extract an ERF/RIM file to a destination directory:
 Convert a 2DA/GFF file to JSON or a TPC texture to TGA:
 
 `reone-tools --convert FILE_PATH`
+
+Generate a JSON file describing a game module:
+
+`reone-tools --modprobe MODULE_NAME --game GAME_DIR --dest DEST_DIR`
 
 ## Other Resources
 
