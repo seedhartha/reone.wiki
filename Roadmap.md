@@ -17,13 +17,13 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
+- [ ] GUI: map waypoints
+- [ ] GUI: quests
 
 ### Release 0.16
 
 - [ ] Body bags
 - [ ] Encounters
-- [ ] GUI: map waypoints
-- [ ] GUI: quests
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Graphics: lightsaber animation
 - [ ] Graphics: lip sync
@@ -35,20 +35,20 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Workbenches
+- [ ] Mines
+- [ ] Stealth
 - [ ] Combat: grenades
 - [ ] GUI: messages
 - [ ] GUI: options
 
 ### Release 1.0
 
-- [ ] Mines
-- [ ] Stealth
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
-- [ ] GUI: map "fog of war"
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
+- [ ] GUI: map "fog of war"
 - [ ] Graphics: danglymesh
 - [ ] Graphics: grass
 - [ ] Graphics: lens flares
