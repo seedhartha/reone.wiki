@@ -11,14 +11,14 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Game pause
 - [x] Sound sets
 - [ ] Combat: sounds
-- [ ] Conversation: one-liners
-- [ ] Conversation: computers
 - [ ] GUI: sounds
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
+- [ ] Conversation: one-liners
+- [ ] Conversation: computers
 - [ ] Graphics: lightsaber animation
 
 ### Release 0.16
