@@ -52,7 +52,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Graphics: danglymesh
 - [ ] Graphics: grass
 - [ ] Graphics: lens flares
-- [ ] Graphics: room mesh merging
+- [ ] Performance: room mesh merging
 
 ## Post 1.0 ideas
 
