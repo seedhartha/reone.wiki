@@ -19,13 +19,14 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: party inventory
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
+- [ ] Graphics: lightsaber animation
 
 ### Release 0.16
 
+- [ ] Combat: grenades
 - [ ] Body bags
 - [ ] Encounters
 - [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Graphics: lightsaber animation
 - [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
 
@@ -37,7 +38,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Workbenches
 - [ ] Mines
 - [ ] Stealth
-- [ ] Combat: grenades
 - [ ] GUI: messages
 - [ ] GUI: options
 
