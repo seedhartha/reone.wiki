@@ -51,7 +51,7 @@ Game objects are entities that fill the game world. All game objects inherit fro
 
 ### Blueprints
 
-Game objects are typically instantiated from blueprints (aka templates). `*Blueprint` classes encapsulate parsing of blueprint files, e.g. UTC and UTP, and initializing game objects from them.
+Game objects are typically instantiated from blueprints (aka templates). `*Blueprint` classes encapsulate parsing of blueprint files, e.g. UTC and UTP, and initialize the game objects.
 
 ## Resource Management <a name="resource-management"></a>
 
