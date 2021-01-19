@@ -9,7 +9,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.15
 
 - [ ] Game pause
-- [ ] Sound sets
+- [x] Sound sets
 - [ ] Combat: sounds
 - [ ] Conversation: one-liners
 - [ ] Conversation: computers
