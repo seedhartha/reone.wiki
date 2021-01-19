@@ -49,6 +49,10 @@ Main game loop follows a typical "handle input, update, render" pattern. User in
 
 Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
+### Blueprints
+
+Game objects are typically instantiated from blueprints (aka templates). `*Blueprint` classes encapsulate parsing of blueprint files, e.g. UTC and UTP, and initializing game objects from them.
+
 ## Resource Management <a name="resource-management"></a>
 
 Resource management is encapsulated in the `Resources` class. Internally it has a prioritized list of resource providers, that it queries for resources by ResRef and type.
