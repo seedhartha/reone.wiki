@@ -40,6 +40,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Combat: grenades
 - [ ] GUI: messages
 - [ ] GUI: options
+- [ ] Graphics: room mesh merging
 
 ### Release 1.0
 
