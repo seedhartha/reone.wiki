@@ -11,7 +11,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Game pause
 - [x] Sound sets
 - [ ] Combat: sounds
-- [ ] GUI: sounds
+- [x] GUI: sounds
 - [ ] GUI: character
 - [ ] GUI: skills
 - [ ] GUI: party inventory
