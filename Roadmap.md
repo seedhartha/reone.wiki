@@ -19,7 +19,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: quests
 - [ ] Conversation: one-liners
 - [ ] Conversation: computers
-- [ ] Graphics: lightsaber animation
+- [x] Graphics: lightsaber animation
 
 ### Release 0.16
 
