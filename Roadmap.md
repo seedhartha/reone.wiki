@@ -18,7 +18,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: map waypoints
 - [ ] GUI: quests
 - [x] Conversation: one-liners
-- [ ] Conversation: computers
+- [x] Conversation: computers
 - [x] Graphics: lightsaber animation
 
 ### Release 0.16
