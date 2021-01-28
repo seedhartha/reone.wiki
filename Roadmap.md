@@ -22,7 +22,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-- [ ] GUI: quests
+- [ ] GUI: journal
 - [ ] Body bags
 - [ ] Encounters
 - [ ] Combat: grenades
