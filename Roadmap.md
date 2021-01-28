@@ -16,16 +16,16 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: skills
 - [ ] GUI: party inventory
 - [ ] GUI: map waypoints
-- [ ] GUI: quests
 - [x] Conversation: one-liners
 - [x] Conversation: computers
 - [x] Graphics: lightsaber animation
 
 ### Release 0.16
 
-- [ ] Combat: grenades
+- [ ] GUI: quests
 - [ ] Body bags
 - [ ] Encounters
+- [ ] Combat: grenades
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
