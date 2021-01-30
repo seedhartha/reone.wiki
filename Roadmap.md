@@ -16,6 +16,10 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
 
+By this point, the Endar Spire should be completable with no major issues. 
+
+***
+
 ### Release 0.xx
 
 - [ ] Combat: grenades
