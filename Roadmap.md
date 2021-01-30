@@ -15,7 +15,7 @@ By that point, the Endar Spire should be completable with no major issues.
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
-- [ ] Game saves: synchronizing variables, game objects, etc.
+- [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
