@@ -8,7 +8,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-By this point, the Endar Spire should be completable with no major issues. 
+By that point, the Endar Spire should be completable with no major issues. 
 
 - [ ] GUI: party inventory
 - [ ] GUI: journal
