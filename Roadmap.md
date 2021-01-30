@@ -26,13 +26,13 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: journal
 - [ ] Body bags
 - [ ] Encounters
-- [ ] Combat: grenades
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
+- [ ] Combat: grenades
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Stores
