@@ -13,13 +13,13 @@ By that point, the Endar Spire should be completable with no major issues.
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] Body bags
-- [ ] Encounters
 - [ ] Game saves: synchronizing variables, game objects, etc.
 - [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
+- [ ] Encounters
 - [ ] Combat: grenades
 - [ ] Feats
 - [ ] Force Powers
