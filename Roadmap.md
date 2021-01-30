@@ -10,7 +10,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 By that point, the Endar Spire should be completable with no major issues. 
 
-- [ ] More accurate combat computations
+- [ ] More accurate combat calculations
 - [ ] Body bags
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
