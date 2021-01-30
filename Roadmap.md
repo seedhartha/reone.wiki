@@ -6,20 +6,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.15
-
-- [x] Game pause
-- [x] Sound sets
-- [x] Mouse look
-- [x] Combat: sounds
-- [x] GUI: sounds
-- [x] GUI: character
-- [x] GUI: skills
-- [x] GUI: map waypoints
-- [x] Conversation: one-liners
-- [x] Conversation: computers
-- [x] Graphics: lightsaber animation
-
 ### Release 0.16
 
 - [ ] GUI: party inventory
