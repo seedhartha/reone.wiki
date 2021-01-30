@@ -20,6 +20,6 @@ Generate a JSON file describing a game module:
 
 ## Other Resources
 
-Use DeNCS to disassemble compiled NWScript files.
+Use DeNCS to decompile NCS files.
 
-Use MDLops and NeverBlender to convert models to ASCII and import them into Blender.
+Use MDLops and KotORBlender to convert models to ASCII and import them into Blender.
