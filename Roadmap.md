@@ -8,7 +8,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-By that point, the Endar Spire should be completable with no major issues. 
+By that point, the Endar Spire should be completable. 
 
 - [ ] More accurate combat calculations
 - [ ] Body bags
@@ -19,6 +19,8 @@ By that point, the Endar Spire should be completable with no major issues.
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
+
+By that point, the main quest of the first game should be completable, minus minigames.
 
 - [ ] Encounters
 - [ ] Feats
