@@ -14,7 +14,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] GUI: sounds
 - [ ] GUI: character
 - [ ] GUI: skills
-- [ ] GUI: party inventory
 - [ ] GUI: map waypoints
 - [x] Conversation: one-liners
 - [x] Conversation: computers
@@ -22,6 +21,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
+- [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] Body bags
 - [ ] Encounters
