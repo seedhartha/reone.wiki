@@ -14,7 +14,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Combat: sounds
 - [x] GUI: sounds
 - [x] GUI: character
-- [ ] GUI: skills
+- [x] GUI: skills
 - [ ] GUI: map waypoints
 - [x] Conversation: one-liners
 - [x] Conversation: computers
