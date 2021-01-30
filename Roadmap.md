@@ -10,18 +10,18 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 By that point, the Endar Spire should be completable with no major issues. 
 
+- [ ] Body bags
+- [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
-- [ ] Body bags
 - [ ] Game saves: synchronizing variables, game objects, etc.
-- [ ] Graphics: lip sync
 - [ ] PR: release commentary on YouTube
 
 ### Release 0.xx
 
 - [ ] Encounters
-- [ ] Combat: grenades
 - [ ] Feats
+- [ ] Combat: grenades
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Workbenches
@@ -29,6 +29,7 @@ By that point, the Endar Spire should be completable with no major issues.
 - [ ] Stealth
 - [ ] GUI: messages
 - [ ] GUI: options
+- [ ] Graphics: lip sync
 
 ### Release 1.0
 
