@@ -10,6 +10,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [x] Game pause
 - [x] Sound sets
+- [x] Mouse look
 - [ ] Combat: sounds
 - [x] GUI: sounds
 - [x] GUI: character
