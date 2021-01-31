@@ -50,6 +50,7 @@ By that point, the main quest of the first game should be completable, minus min
 
 ## Post 1.0 ideas
 
+- Loading vanilla saved games
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 - Custom games support (requires de-hardcoding)
 
