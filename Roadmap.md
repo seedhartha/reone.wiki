@@ -8,21 +8,17 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-By that point, the Endar Spire should be completable. 
-
 - [ ] More accurate combat calculations
 - [ ] Body bags
+- [ ] Encounters
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
-- [ ] PR: release commentary on YouTube
+- [ ] Graphics: lip sync
 
 ### Release 0.xx
 
-By that point, the main quest of the first game should be completable, minus minigames.
-
-- [ ] Encounters
 - [ ] Feats
 - [ ] Combat: grenades
 - [ ] Force Powers
@@ -32,7 +28,6 @@ By that point, the main quest of the first game should be completable, minus min
 - [ ] Stealth
 - [ ] GUI: messages
 - [ ] GUI: options
-- [ ] Graphics: lip sync
 
 ### Release 1.0
 
