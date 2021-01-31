@@ -41,7 +41,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Graphics: grass
 - [ ] Graphics: lens flares
 - [ ] Performance: room mesh merging
-- [ ] Performance: room occlusion query
 
 ## Post 1.0 ideas
 
