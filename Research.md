@@ -10,6 +10,8 @@ Table of contents:
         3. [Cinematic Melee](#ca-cinematic-melee)
         4. [Blasters](#ca-blasters)
         5. [Feats](#ca-feats)
+3. [SWTORs](#swtor)
+    1. [Animation Format](#tor-anim-format)
 
 # Character Generation <a name="chargen"></a>
 
@@ -97,3 +99,6 @@ These animations are used when attacker is using a feat. Animation variant depen
 - f?p?
 - f?d?
 
+# SWTOR <a name="swtor"></a>
+
+## Animation Format <a name="tor-anim-format"></a>
