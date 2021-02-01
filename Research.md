@@ -116,7 +116,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 5. Unknown data region with uint32 values, presumably number of keyframes per bone
 6. Unknown data region with uint32 values, presumably keyframes (48-bit quaternion + optional 32-bit translation)
 7. Marker from the file header
-8. Unknown data region with float values
+8. Unknown data region with float values, presumably keyframe times
 9. Number of bones
 10. Four uint32 values, presumably offsets
 11. uint32 indices, from 0 to (numBones - 1)
