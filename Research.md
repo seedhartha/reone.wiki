@@ -105,6 +105,16 @@ These animations are used when attacker is using a feat. Animation variant depen
 
 SWTOR animations are stored in JBA files, one animation per file.
 
+File layout:
+
+1. File Header
+2. Unknown data region
+3. Four uint32 values, presumably offsets
+4. uint32 indices, from 0 to (numBones - 1)
+5. uint32 offsets, count equals to numBones
+6. Null-terminated bone names, count equals to numBones.
+7. Padding (?)
+
 ### File Header
 
 |Offset (h)|Type|Description|Values|
@@ -125,13 +135,4 @@ SWTOR animations are stored in JBA files, one animation per file.
 |30|uint32|Unknown|00h,1Dh|
 |34|uint8|Unknown bitmask|00h,80h|
 |35|uint8|Unknown|N/A|
-
-Data region starts at E0h, containing floats, unless it is blank.
-
-File ends with a list of null-terminated bone names.
-
-Prior to that, there is a data region with uint32 offsets, in ascending order, values starting at 00h.
-
-Prior to that, there is a data region with uint32 numbers, in ascending order, values starting at 0.
-
-Prior to that, there are four uint32 values, presumably offsets, in random order.
+|36|uint8[170]|Padding|0|
