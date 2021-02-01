@@ -12,6 +12,8 @@ Table of contents:
         5. [Feats](#ca-feats)
 3. [SWTOR](#swtor)
     1. [Animation Format](#swtor-anim-format)
+        1. [File Layout](#swtor-af-file-layout)
+        2. [File Header](#swtor-af-file-header)
 
 # Character Generation <a name="chargen"></a>
 
@@ -105,7 +107,7 @@ These animations are used when attacker is using a feat. Animation variant depen
 
 SWTOR animations are stored in JBA files, one animation per file.
 
-File layout:
+### File Layout <a name="swtor-af-file-layout"></a>
 
 1. File Header
 2. Unknown data region
@@ -115,7 +117,7 @@ File layout:
 6. Null-terminated bone names, count equals to numBones
 7. Padding (?)
 
-### File Header
+### File Header <a name="swtor-af-file-header"></a>
 
 |Offset (h)|Type|Description|Values|
 |-|-|-|-|
