@@ -111,7 +111,8 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 1. File Header
 2. Padding (?)
-3. Unknown data region at E0h, 48 bytes per bone
+3. Unknown data region with floats at E0h, 48 bytes per bone
+4. Unknown data region with uint32 values, 20 bytes per bone
 4. Four uint32 values, presumably offsets
 5. uint32 indices, from 0 to (numBones - 1)
 6. uint32 offsets, count equals to numBones
