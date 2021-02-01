@@ -131,7 +131,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |0C|uint32|Unknown|1,2|
 |10|uint8[8]|Unknown|0|
 |18|uint32|Number of bones|N/A|
-|1C|uint8[4]|Unknown|0|
+|1C|uint32|Unknown|0|
 |20|uint32|Unknown|0FFFFFFFh|
 |24|uint32[2]|Unknown|0|
 |2C|uint32[3]|Unknown|N/A|
