@@ -104,3 +104,8 @@ These animations are used when attacker is using a feat. Animation variant depen
 ## Animation Format <a name="tor-anim-format"></a>
 
 SWTOR animations are stored in JBA files, one animation per file.
+
+|Offset (h)|Type|Description|
+|-|-|-|
+|0|uint32|Magic number - always 0|
+|4|float|Animation length (?)|
