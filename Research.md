@@ -126,6 +126,6 @@ SWTOR animations are stored in JBA files, one animation per file.
 |34|uint8|Unknown bitmask|00h,80h|
 |35|uint8|Unknown|N/A|
 
-Data region starts at E0h, unless it is blank.
+Data region starts at E0h, containing floats, unless it is blank.
 
 File ends with a list of null-terminated bone names.
