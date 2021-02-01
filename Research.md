@@ -115,12 +115,15 @@ SWTOR animations are stored in JBA files, one animation per file.
 4. Padding, 96 bytes
 5. uint32 value equal to the number of bones
 5. Unknown data region with uint32 values
-6. uint32 value equal to the number of bones
-7. Four uint32 values, presumably offsets
-8. uint32 indices, from 0 to (numBones - 1)
-9. uint32 offsets, count equals to numBones
-10. Null-terminated bone names, count equals to numBones
-11. Padding (?)
+6. Unknown data region with float values
+7. Marker from the file header
+8. Unknown data region with float values
+9. uint32 value equal to the number of bones
+10. Four uint32 values, presumably offsets
+11. uint32 indices, from 0 to (numBones - 1)
+12. uint32 offsets, count equals to numBones
+13. Null-terminated bone names, count equals to numBones
+14. Padding (?)
 
 ### File Header <a name="swtor-af-file-header"></a>
 
@@ -128,8 +131,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|
 |00|uint32|Magic number|0|
 |04|float|Animation length (?)|N/A|
-|08|uint16|Unknown|0|
-|0A|uint16|Unknown bitmask|4170h,41F0h|
+|08|uint32|Marker (?)|41700000h,41F00000h|
 |0C|uint32|Unknown|1,2|
 |10|uint32[2]|Unknown|0|
 |18|uint32|Number of bones|N/A|
