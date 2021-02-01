@@ -11,7 +11,7 @@ Table of contents:
         4. [Blasters](#ca-blasters)
         5. [Feats](#ca-feats)
 3. [SWTOR](#swtor)
-    1. [Animation Format](#tor-anim-format)
+    1. [Animation Format](#swtor-anim-format)
 
 # Character Generation <a name="chargen"></a>
 
@@ -101,7 +101,7 @@ These animations are used when attacker is using a feat. Animation variant depen
 
 # SWTOR <a name="swtor"></a>
 
-## Animation Format <a name="tor-anim-format"></a>
+## Animation Format <a name="swtor-anim-format"></a>
 
 SWTOR animations are stored in JBA files, one animation per file.
 
