@@ -105,7 +105,10 @@ These animations are used when attacker is using a feat. Animation variant depen
 
 SWTOR animations are stored in JBA files, one animation per file.
 
-|Offset (h)|Type|Description|
+|Offset (h)|Type|Description|Values|
 |-|-|-|
-|0|uint32|Magic number - always 0|
-|4|float|Animation length (?)|
+|00|uint32|Magic number|0|
+|04|float|Animation length (?)||
+|08|uint16|Unknown|0|
+|0A|uint8|Unknown|F0h,70h|
+|0B|uint8|Unknown|1,2|
