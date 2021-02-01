@@ -10,7 +10,7 @@ Table of contents:
         3. [Cinematic Melee](#ca-cinematic-melee)
         4. [Blasters](#ca-blasters)
         5. [Feats](#ca-feats)
-3. [SWTORs](#swtor)
+3. [SWTOR](#swtor)
     1. [Animation Format](#tor-anim-format)
 
 # Character Generation <a name="chargen"></a>
