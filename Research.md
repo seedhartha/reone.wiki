@@ -110,7 +110,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 ### File Layout <a name="swtor-af-file-layout"></a>
 
 1. File Header
-2. Padding (?)
+2. Padding, 168 bytes
 3. Unknown data region with floats at E0h, 48 bytes per bone
 4. uint32 value equal to the number of bones
 5. Unknown data region with uint32 values
