@@ -112,7 +112,7 @@ File layout:
 3. Four uint32 values, presumably offsets
 4. uint32 indices, from 0 to (numBones - 1)
 5. uint32 offsets, count equals to numBones
-6. Null-terminated bone names, count equals to numBones.
+6. Null-terminated bone names, count equals to numBones
 7. Padding (?)
 
 ### File Header
