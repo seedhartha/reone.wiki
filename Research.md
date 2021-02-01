@@ -102,3 +102,5 @@ These animations are used when attacker is using a feat. Animation variant depen
 # SWTOR <a name="swtor"></a>
 
 ## Animation Format <a name="tor-anim-format"></a>
+
+SWTOR animations are stored in JBA files, one animation per file.
