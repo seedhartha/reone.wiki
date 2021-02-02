@@ -26,7 +26,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|-|
 |00|uint32|1|Magic number (?)|0|
 |04|float|1|Animation length (?)|N/A|
-|08|uint32|1|Marker (?)|41700000h,41F00000h|
+|08|uint32|1|Marker (?)|41700000h, 41F00000h|
 |0C|uint32|1|Number of nodes|1,2|
 |10|uint32|2|Unknown|0|
 |18|uint32|1|Number of bones|N/A|
@@ -48,7 +48,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|1|Marker from the File Header|41700000h,41F00000h|
+|00|uint32|1|Marker from the File Header|41700000h, 41F00000h|
 |04|uint32|12|Unknown|N/A|
 |30|uint32|1|Number of keyframes|N/A|
 |34|uint32|1|Unknown|0|
