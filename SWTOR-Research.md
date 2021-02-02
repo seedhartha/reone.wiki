@@ -83,6 +83,7 @@ Correlation of number of bones and number of keyframes with the size of the keyf
 |Number of bones|Number of keyframes|Section size|
 |-|-|-|
 |22|2|416|
+|43|33|13904|
 
 Correlation of number of keyframes with the size of the data section at 3Ch into the Keyframe Header:
 
