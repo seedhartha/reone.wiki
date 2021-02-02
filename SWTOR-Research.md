@@ -66,7 +66,7 @@ Presumably, since keyframes are compressed, we do not know the data size in adva
 |00|uint32|1|Number of bones|N/A|
 |04|uint32|4|Unknown|N/A|
 |14|uint32|number of bones|Bone indices|0-N|
-|N/A|uint32|number of bones|Bone offsets|N/A|
+|N/A|uint32|number of bones|Offsets into the names array|N/A|
 |N/A|char|N/A|Null-terminated bone names|N/A|
 
 ## Notes <a name="af-notes"></a>
