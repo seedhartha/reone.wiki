@@ -3,8 +3,9 @@ Table of contents:
 1. [Animation Format](#anim-format)
     1. [File Layout](#af-file-layout)
     2. [File Header](#af-file-header)
-    3. [Bone Header](#af-bone-header)
-    4. [Notes](#af-notes)
+    3. [Keyframe Header](#af-keyframe-header)
+    4. [Bone Header](#af-bone-header)
+    5. [Notes](#af-notes)
 
 # Animation Format <a name="anim-format"></a>
 
@@ -43,8 +44,20 @@ SWTOR animations are stored in JBA files, one animation per file.
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
-|04|uint32|Number of bones * 4|Number of keyframes (?)|N/A|
+|04|uint32|4 * number of bones|Number of keyframes (?)|N/A|
 |N/A|uint16|Unknown|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+
+## Keyframe Header <a name="af-keyframe-header"></a>
+
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00|uint32|1|Marker from the File Header|41700000h,41F00000h|
+|04|uint32|12|Unknown|N/A|
+|30|uint32|1|Number of keyframes|N/A|
+|34|uint32|1|Unknown|0|
+|38|uint32|1|Number of keyframes|N/A|
+|3C|uint8|4|Unknown|N/A|
+|40|uint8|10 * number of keyframes|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
@@ -52,8 +65,8 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
 |04|uint32|4|Unknown|N/A|
-|14|uint32|Equal to number of bones|Bone indices|0-N|
-|N/A|uint32|Equal to number of bones|Bone offsets|N/A|
+|14|uint32|number of bones|Bone indices|0-N|
+|N/A|uint32|number of bones|Bone offsets|N/A|
 |N/A|char|N/A|Null-terminated bone names|N/A|
 
 ## Notes <a name="af-notes"></a>
