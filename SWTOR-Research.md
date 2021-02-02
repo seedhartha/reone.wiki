@@ -14,7 +14,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 1. File Header
 2. Padding (?)
-3. Position and orientation ranges (?)
+3. 80h: position and orientation ranges, 48 bytes per bone, aligned to a 128-byte boundary
 4. Node Data structures
 5. Marker from the File Header
 6. Three float values
@@ -63,7 +63,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Notes <a name="af-notes"></a>
 
-Supposed correlation of Number of bones and size of the first data section:
+Correlation of Number of bones and size of the first data section:
 
 |Number of bones|End of section (h)|Section size|
 |-|-|-|
@@ -71,3 +71,4 @@ Supposed correlation of Number of bones and size of the first data section:
 |43|900|2176 (45*48+16)|
 |44|900|2176 (45*48+16)|
 |47|980|2304 (48*48)|
+|57|B80|2816 (58*48+32)|
