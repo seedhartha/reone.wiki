@@ -18,10 +18,9 @@ SWTOR animations are stored in JBA files, one animation per file.
 4. Marker from the File Header
 5. Unknown data region, 48 bytes
 6. Number of keyframes, 0, number of keyframes
-7. Padding (?)
-8. Unknown data region
-9. Bone Header
-10. Padding (?)
+7. Unknown data region
+8. Bone Header
+9. Padding (?)
 
 ## File Header <a name="af-file-header"></a>
 
