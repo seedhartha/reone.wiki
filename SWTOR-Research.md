@@ -37,7 +37,8 @@ SWTOR animations are stored in JBA files, one animation per file.
 |1C|uint32|1|Unknown|0|
 |20|uint32|1|Unknown|0FFFFFFFh|
 |24|uint32|2|Unknown|0|
-|2C|uint32|3|Unknown|N/A|
+|2C|uint32|1|Bitmask (?)|N/A|
+|30|uint32|3|Unknown|N/A|
 |38|uint8|168|Padding (?)|0|
 
 ## Node Data <a name="af-node-data"></a>
