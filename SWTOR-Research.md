@@ -65,7 +65,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 Supposed correlation of Number of bones and size of the first data section:
 
-|Number of bones|Start of section (h)|End of section (h)|Section size|
+|Number of bones|End of section (h)|Section size|
 |-|-|-|-|
 |40|80|800|1920 (40*48)|
 |43|80|900|2176 (43*48+112) |
