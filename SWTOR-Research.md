@@ -45,7 +45,7 @@ Data section at offset 80h contains exactly 12 float values per bone. Presumably
 
 ## Node Data <a name="af-node-data"></a>
 
-Keyframe Layout section contains four integer values per bone, where, presumably, the second value represents a number of orientation poses and the fourth value represents a number of translation poses (optional).
+Keyframe Layout section contains four integer values per bone, where, presumably, the second value represents a number of orientation poses and the fourth value represents a number of translation poses (optional). This is untested.
 
 Keyframes are aligned to a 128-byte boundary.
 
