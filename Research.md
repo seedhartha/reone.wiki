@@ -1,4 +1,4 @@
 Subpages:
 
-- [[Combat|Research: Combat]]
-- [[SWTOR|Research: SWTOR]]
+- [[Combat|Research. Combat]]
+- [[SWTOR|Research. SWTOR]]
