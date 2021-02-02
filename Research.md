@@ -1,7 +1,5 @@
 Table of contents:
 
-1. [Character Generation](#chargen)
-    1. [Attributes](#cg-attributes)
 2. [Combat](#combat)
     1. [Formulas](#combat-formulas)
     2. [Animations](#combat-animations)
@@ -14,12 +12,6 @@ Table of contents:
     1. [Animation Format](#swtor-anim-format)
         1. [File Layout](#swtor-af-file-layout)
         2. [File Header](#swtor-af-file-header)
-
-# Character Generation <a name="chargen"></a>
-
-## Attributes <a name="cg-attributes"></a>
-
-Recommended abilities, class skills and saving throws are defined per class in 2DA tables referenced by _classes.2da_. 
 
 # Combat <a name="combat"></a>
 
