@@ -40,6 +40,8 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Node Data <a name="af-node-data"></a>
 
+Presumably, since keyframes are compressed, we do not know the data size in advance. We do know, however, that the data size is never larger than (10 * number of bones * number of keyframes). We also know that keyframe data of the last node ends with the anchor value found in the File Header, while keyframe data of other nodes is aligned at 128-byte boundary.
+
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
