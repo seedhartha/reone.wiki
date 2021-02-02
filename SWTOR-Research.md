@@ -67,4 +67,5 @@ Supposed correlation of Number of bones, Bitmask1 and size of the first data sec
 
 |Number of bones|Bitmask|Start of section (h)|End of section (h)|Section size|
 |-|-|-|-|-|
-|47|0000 1001 0000 0000|80|900|2176|
+|47|0000 0111 1000 0000|80|980|2304 (48*48)|
+|47|0000 1001 0000 0000|80|980|2304 (48*48)|
