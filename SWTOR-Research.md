@@ -80,4 +80,11 @@ Correlation of number of bones to the size of the data section at 80h:
 
 Correlation of number of keyframes to the size of the data section at 3Ch into the Keyframe Header:
 
-
+|Number of keyframes|Section size|
+|-|-|
+|2|24 (2*10+4)|
+|3|36 (3*10+6)|
+|21|216 (21*10+6)|
+|26|264 (26*10+4)|
+|28|284 (28*10+4)|
+|41|416 (41*10+6)|
