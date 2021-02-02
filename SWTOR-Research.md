@@ -63,12 +63,13 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Notes <a name="af-notes"></a>
 
-Supposed correlation of Bitmask1 and size of section at E0h:
+Supposed correlation of Number of bones, Bitmask1 and size of section at E0h:
 
-|Bitmask|Number of bones|Size|
+|Number of bones|Bitmask|Section size|
 |-|-|-|
-|0000 0110 1000 0000|43|48 * NB + 16|
-|0000 0111 1000 0000|47|48 * (NB - 1)|
-|0010 0101 1000 0000|47|48 * (NB - 1)|
-|0011 0010 1000 0000|47|48 * (NB - 1)|
-|0011 1111 1000 0000|47|48 * (NB - 1)|
+|43|0000 0110 1000 0000|48 * NB + 16|
+|47|0000 0111 1000 0000|48 * (NB - 1)|
+|47|0010 0101 1000 0000|48 * (NB - 1)|
+|47|0000 1001 0000 0000|48 * (NB - 1)|
+|47|0011 0010 1000 0000|48 * (NB - 1)|
+|47|0011 1111 1000 0000|48 * (NB - 1)|
