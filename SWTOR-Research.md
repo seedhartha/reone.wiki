@@ -15,7 +15,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 ## File Layout <a name="af-file-layout"></a>
 
 1. File Header
-2. 80h: bone constraints (?), 48 bytes per bone, aligned to a 128-byte boundary
+2. 80h: bone constraints, 48 bytes per bone, aligned to a 128-byte boundary
 3. Node Data, one per node
 4. Anchor value found in the File Header
 5. Keyframe Header
@@ -38,6 +38,10 @@ SWTOR animations are stored in JBA files, one animation per file.
 |24|uint32|2|Unknown|0|
 |2C|uint32|1|Bitmask1 (?)|N/A|
 |30|uint32|3|Unknown|N/A|
+
+## Bone constraints
+
+Data section at offset 80h contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation, maximum rotation, where rotation is a unit quaternion without the real part.
 
 ## Node Data <a name="af-node-data"></a>
 
