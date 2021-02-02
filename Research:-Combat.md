@@ -1,14 +1,11 @@
 Table of contents:
 
-1. [Formulas](#formulas)
-2. [Animations](#animations)
+1. [Animations](#animations)
     1. [Generic](#anim-generic)
     2. [Melee](#anim-melee)
     3. [Cinematic Melee](#anim-cinematic-melee)
     4. [Blasters](#anim-blasters)
     5. [Feats](#anim-feats)
-
-# Formulas <a name="formulas"></a>
 
 # Animations <a name="animations"></a>
 
