@@ -72,3 +72,4 @@ Correlation of Number of bones and size of the first data section:
 |44|900|2176 (45*48+16)|
 |47|980|2304 (48*48)|
 |57|B80|2816 (58*48+32)|
+|102|1400|4992 (104*48)|
