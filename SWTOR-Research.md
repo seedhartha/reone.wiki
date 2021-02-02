@@ -89,15 +89,6 @@ Correlation of number of bones with the size of the data section at 80h:
 |57|B80|2816 (58*48+32)|
 |102|1400|4992 (104*48)|
 
-Correlation of number of bones and number of keyframes with the size of the keyframes data section in Node Data:
-
-|Number of bones|Number of keyframes|Section size|
-|-|-|-|
-|22|2|416|
-|43|3|1360|
-|43|33|13904|
-|102|30|30364|
-
 Correlation of number of keyframes with the size of the data section at 3Ch into the Keyframe Header:
 
 |Number of keyframes|Section size|
