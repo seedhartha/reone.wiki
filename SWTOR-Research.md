@@ -48,7 +48,7 @@ Data section at offset 80h contains exactly 12 float values per bone. Presumably
 
 Keyframes layout section contains four numbers per bone, where, presumably, the second number represents orientation and the fourth number represents translation.
 
-Keyframes of the last node end with the anchor value found in the File Header. Keyframes of other nodes are aligned to a 128-byte boundary.
+Keyframes are aligned to a 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
