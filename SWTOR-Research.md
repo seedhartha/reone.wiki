@@ -26,7 +26,8 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|-|
 |00|uint32|1|Magic number (?)|0|
 |04|float|1|Animation length (?)|N/A|
-|08|uint32|1|Marker (?)|41700000h, 41F00000h|
+|08|uint16|1|Unknown|0|
+|0A|uint16|1|Anchor value|41700000h, 41F00000h|
 |0C|uint32|1|Number of nodes|1,2|
 |10|uint32|2|Unknown|0|
 |18|uint32|1|Number of bones|N/A|
@@ -42,18 +43,18 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
 |04|uint32|4 * number of bones|Number of keyframes (?)|N/A|
-|N/A|uint16|Unknown|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+|N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+|N/A|uint16|Anchor value|41700000h, 41F00000h|
 
 ## Keyframe Header <a name="af-keyframe-header"></a>
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|1|Marker from the File Header|41700000h, 41F00000h|
-|04|uint32|12|Unknown|N/A|
-|30|uint32|1|Number of keyframes|N/A|
-|34|uint32|1|Unknown|0|
-|38|uint32|1|Number of keyframes|N/A|
-|3C|uint8|Unknown|Unknown|N/A|
+|00|uint32|12|Unknown|N/A|
+|26|uint32|1|Number of keyframes|N/A|
+|30|uint32|1|Unknown|0|
+|34|uint32|1|Number of keyframes|N/A|
+|38|uint8|Unknown|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
@@ -85,7 +86,7 @@ Correlation of number of bones and number of keyframes with the size of the keyf
 |22|2|416|
 |43|33|13904|
 
-Correlation of number of keyframes with the size of the data section at 3Ch into the Keyframe Header:
+Correlation of number of keyframes with the size of the data section at 38h into the Keyframe Header:
 
 |Number of keyframes|Section size|
 |-|-|
