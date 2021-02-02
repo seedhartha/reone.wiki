@@ -31,24 +31,24 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## File Header <a name="af-file-header"></a>
 
-|Offset (h)|Type|Description|Values|
-|-|-|-|-|
-|00|uint32|Magic number (?)|0|
-|04|float|Animation length (?)|N/A|
-|08|uint32|Marker (?)|41700000h,41F00000h|
-|0C|uint32|Number of nodes|1,2|
-|10|uint32[2]|Unknown|0|
-|18|uint32|Number of bones|N/A|
-|1C|uint32|Unknown|0|
-|20|uint32|Unknown|0FFFFFFFh|
-|24|uint32[2]|Unknown|0|
-|2C|uint32[3]|Unknown|N/A|
-|38|uint8[168]|Padding (?)|0|
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00|uint32|1|Magic number (?)|0|
+|04|float|1|Animation length (?)|N/A|
+|08|uint32|1|Marker (?)|41700000h,41F00000h|
+|0C|uint32|1|Number of nodes|1,2|
+|10|uint32|2|Unknown|0|
+|18|uint32|1|Number of bones|N/A|
+|1C|uint32|1|Unknown|0|
+|20|uint32|1|Unknown|0FFFFFFFh|
+|24|uint32|2|Unknown|0|
+|2C|uint32|3|Unknown|N/A|
+|38|uint8|168|Padding (?)|0|
 
 ## Node Data <a name="af-node-data"></a>
 
-|Offset (h)|Type|Description|Values|
-|-|-|-|-|
-|00h|uint32|Number of bones|N/A|
-|04h|uint32[]|Number of keyframes per bone|N/A|
-|N/A|uint16[]|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00h|uint32|1|Number of bones|N/A|
+|04h|uint32|Unknown|Number of keyframes per bone|N/A|
+|N/A|uint16|Unknown|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
