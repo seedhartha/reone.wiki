@@ -51,10 +51,10 @@ SWTOR animations are stored in JBA files, one animation per file.
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|12|Unknown|N/A|
-|26|uint32|1|Number of keyframes|N/A|
-|30|uint32|1|Unknown|0|
-|34|uint32|1|Number of keyframes|N/A|
-|38|uint8|Unknown|Unknown|N/A|
+|30|uint32|1|Number of keyframes|N/A|
+|34|uint32|1|Unknown|0|
+|38|uint32|1|Number of keyframes|N/A|
+|3C|uint8|Unknown|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
