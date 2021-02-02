@@ -86,5 +86,6 @@ Correlation of number of keyframes to the size of the data section at 3Ch into t
 |3|36 (3*10+6)|
 |21|216 (21*10+6)|
 |26|264 (26*10+4)|
+|33|336 (33*10+6)|
 |28|284 (28*10+4)|
 |41|416 (41*10+6)|
