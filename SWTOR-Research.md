@@ -46,7 +46,7 @@ Data section at offset 80h contains exactly 12 float values per bone. Presumably
 
 ## Node Data <a name="af-node-data"></a>
 
-Presumably, since keyframes are compressed, we do not know the data size in advance. We do know, however, that the data size is never larger than (10 * number of bones * number of keyframes). We also know that keyframes of the last node end with the anchor value found in the File Header.
+Keyframes of the last node end with the anchor value found in the File Header. Keyframes of other nodes are aligned to a 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
