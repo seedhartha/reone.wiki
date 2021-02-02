@@ -4,6 +4,7 @@ Table of contents:
     1. [File Layout](#af-file-layout)
     2. [File Header](#af-file-header)
     3. [Bone Header](#af-bone-header)
+    4. [Notes](#af-notes)
 
 # Animation Format <a name="anim-format"></a>
 
@@ -37,7 +38,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |1C|uint32|1|Unknown|0|
 |20|uint32|1|Unknown|0FFFFFFFh|
 |24|uint32|2|Unknown|0|
-|2C|uint32|1|Bitmask (?)|N/A|
+|2C|uint32|1|Bitmask1 (?)|N/A|
 |30|uint32|3|Unknown|N/A|
 |38|uint8|168|Padding (?)|0|
 
@@ -59,3 +60,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |N/A|uint32|Equal to number of bones|Bone offsets|N/A|
 |N/A|char|N/A|Null-terminated bone names|N/A|
 |N/A|uint8|Unknown|Padding|0
+
+## Notes
+
+If Bitmask1 = 0000 0110 1000 0000, region at E0h has additional 16 bytes (?).
