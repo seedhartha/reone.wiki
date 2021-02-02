@@ -63,6 +63,10 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Notes <a name="af-notes"></a>
 
-If Bitmask1 = 0000 0110 1000 0000, region at E0h has additional 16 bytes (?).
+Supposed correlation of Bitmask1 and size of section at E0h:
 
-If Bitmask1 = 0000 0111 1000 0000, region at E0h has 48 bytes less (?).
+|Bitmask|Size|
+|-|-|
+|0000 0110 1000 0000|48 * NB + 16|
+|0000 0101 0001 0100|48 * (NB - 1)|
+|0000 0111 1000 0000|48 * (NB - 1)| 
