@@ -122,7 +122,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 11. Number of keyframes
 12. Padding, 4 bytes
 13. Number of keyframes
-14. Padding (?)
+14. Padding, 156 bytes
 15. Unknown data region with float values, presumably keyframe timestamps
 16. Number of bones
 17. Four uint32 values, presumably offsets
