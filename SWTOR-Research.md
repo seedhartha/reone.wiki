@@ -46,12 +46,14 @@ Data section at offset 80h contains exactly 12 float values per bone. Presumably
 
 ## Node Data <a name="af-node-data"></a>
 
+Presumably, "keyframes layout" section contains four numbers per bone, where the second number represents orientation and the fourth number represents translation.
+
 Keyframes of the last node end with the anchor value found in the File Header. Keyframes of other nodes are aligned to a 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
-|04|uint32|4 * number of bones|Number of keyframes|N/A|
+|04|uint32|4 * number of bones|Keyframes layout|N/A|
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
 ## Keyframe Header <a name="af-keyframe-header"></a>
