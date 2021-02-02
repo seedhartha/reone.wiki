@@ -3,9 +3,10 @@ Table of contents:
 1. [Animation Format](#anim-format)
     1. [File Layout](#af-file-layout)
     2. [File Header](#af-file-header)
-    3. [Keyframe Header](#af-keyframe-header)
-    4. [Bone Header](#af-bone-header)
-    5. [Notes](#af-notes)
+    3. [Node Data](#af-node-data)
+    4. [Keyframe Header](#af-keyframe-header)
+    5. [Bone Header](#af-bone-header)
+    6. [Notes](#af-notes)
 
 # Animation Format <a name="anim-format"></a>
 
