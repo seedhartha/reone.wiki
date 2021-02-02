@@ -115,20 +115,21 @@ SWTOR animations are stored in JBA files, one animation per file.
 4. Number of bones
 5. Unknown data region with uint32 values, presumably number of keyframes per bone
 6. Unknown data region with uint32 values, presumably keyframes (48-bit quaternion + optional 32-bit translation)
-7. Marker from the file header
-8. Three float values
-9. Padding, 36 bytes
-10. Number of keyframes
-11. Padding, 4 bytes
-12. Number of keyframes
-13. Padding (?)
-14. Unknown data region with float values, presumably keyframe timestamps
-15. Number of bones
-16. Four uint32 values, presumably offsets
-17. uint32 bone indices (0-based)
-18. uint32 bone offsets
-19. Null-terminated bone names
-20. Padding (?)
+7. Unknown data region with bitmasks (00h,80h), presumably indicates translations in keyframes
+8. Marker from the file header
+9. Three float values
+10. Padding, 36 bytes
+11. Number of keyframes
+12. Padding, 4 bytes
+13. Number of keyframes
+14. Padding (?)
+15. Unknown data region with float values, presumably keyframe timestamps
+16. Number of bones
+17. Four uint32 values, presumably offsets
+18. uint32 bone indices (0-based)
+19. uint32 bone offsets
+20. Null-terminated bone names
+21. Padding (?)
 
 ### File Header <a name="swtor-af-file-header"></a>
 
