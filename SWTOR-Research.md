@@ -44,7 +44,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |00|uint32|1|Number of bones|N/A|
 |04|uint32|4 * number of bones|Number of keyframes|N/A|
 |N/A|uint16|N/A|Keyframes, anchor-delimited (48-bit quaternion + optional 32-bit translation)|N/A|
-|N/A|uint16|Anchor value|4170h, 41F0h|
+|N/A|uint16|1|Anchor value|4170h, 41F0h|
 
 ## Keyframe Header <a name="af-keyframe-header"></a>
 
