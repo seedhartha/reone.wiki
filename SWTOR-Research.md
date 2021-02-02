@@ -70,7 +70,9 @@ Keyframes are aligned to a 128-byte boundary.
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
-|04|uint32|4|Unknown|N/A|
+|04|uint32|1|Unknown|N/A|
+|08|uint32|1|Unknown|00000014h|
+|0c|uint32|2|Unknown|N/A|
 |14|uint32|number of bones|Bone indices|0-N|
 |N/A|uint32|number of bones|Offsets into the names array|N/A|
 |N/A|char|N/A|Null-terminated bone names|N/A|
