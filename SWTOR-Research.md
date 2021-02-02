@@ -41,7 +41,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Bone Constraints <a name="af-bone-constraints"></a>
 
-Data section at offset 80h contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation, maximum rotation, where rotation is a unit quaternion without a real part.
+Data section at offset 80h contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation, maximum rotation, where rotation is a unit quaternion with a real part being omitted.
 
 ## Node Data <a name="af-node-data"></a>
 
