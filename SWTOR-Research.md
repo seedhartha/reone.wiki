@@ -91,7 +91,7 @@ This section is aligned at 128-byte boundary.
 
 ## Notes <a name="af-notes"></a>
 
-Correlation of number of keyframes with the size of the data section at 40h into the Keyframe Header:
+Correlation of number of keyframes with the size of the data section at 44h into the Keyframe Header:
 
 |Number of keyframes|Section size|
 |-|-|
