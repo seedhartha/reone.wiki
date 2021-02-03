@@ -18,10 +18,9 @@ SWTOR animations are stored in JBA files, one animation per file.
 1. File Header
 2. 80h: bone constraints, 48 bytes per bone, aligned to a 128-byte boundary
 3. Node Data, one per node
-4. FPS from the File Header
-5. Keyframe Header
-6. Bone Header
-7. Padding (?)
+4. Keyframe Header
+5. Bone Header
+6. Padding (?)
 
 ## File Header <a name="af-file-header"></a>
 
@@ -59,11 +58,12 @@ Keyframes are aligned to a 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|12|Unknown|N/A|
-|30|uint32|1|Number of keyframes|N/A|
-|34|uint32|1|Unknown|0|
-|38|uint32|1|Number of keyframes|N/A|
-|3C|uint8|Unknown|Unknown|N/A|
+|00|float|1|FPS|15.0/30.0|
+|04|uint32|12|Unknown|N/A|
+|34|uint32|1|Number of keyframes|N/A|
+|38|uint32|1|Unknown|0|
+|3C|uint32|1|Number of keyframes|N/A|
+|40|uint8|Unknown|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
@@ -79,7 +79,7 @@ Keyframes are aligned to a 128-byte boundary.
 
 ## Notes <a name="af-notes"></a>
 
-Correlation of number of keyframes with the size of the data section at 3Ch into the Keyframe Header:
+Correlation of number of keyframes with the size of the data section at 40h into the Keyframe Header:
 
 |Number of keyframes|Section size|
 |-|-|
