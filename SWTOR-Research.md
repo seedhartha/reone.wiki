@@ -75,7 +75,8 @@ This section is aligned at 128-byte boundary.
 |38|uint32|1|Number of keyframes|N/A|
 |3C|uint32|1|Unknown|0|
 |40|uint32|1|Number of keyframes|N/A|
-|44|uint8|Unknown|Unknown|N/A|
+|44|uint32|1|Unknown|0|
+|48|uint16|Unknown|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
@@ -91,14 +92,14 @@ This section is aligned at 128-byte boundary.
 
 ## Notes <a name="af-notes"></a>
 
-Correlation of number of keyframes with the size of the data section at 44h into the Keyframe Header:
+Correlation of number of keyframes with the size of the data section at 48h into the Keyframe Header:
 
 |Number of keyframes|Section size|
 |-|-|
-|2|24 (2*10+4)|
-|3|36 (3*10+6)|
-|21|216 (21*10+6)|
-|26|264 (26*10+4)|
-|33|336 (33*10+6)|
-|28|284 (28*10+4)|
-|41|416 (41*10+6)|
+|2|24 (2*10)|
+|3|36 (3*10+2)|
+|21|216 (21*10+2)|
+|26|264 (26*10)|
+|33|336 (33*10+2)|
+|28|284 (28*10)|
+|41|416 (41*10+2)|
