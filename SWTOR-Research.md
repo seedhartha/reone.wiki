@@ -58,14 +58,14 @@ Keyframe Layout field contains four integer values per bone, where the first val
 
 Keyframes are stored according to this layout:
 
-> Bone 0: keyframe 0 orientation
-> Bone 0: keyframe 1 orientation
-> Bone 0: keyframe 0 translation (optional)
-> Bone 0: keyframe 1 translation (optional)
-> Bone 1: keyframe 0 orientation
-> Bone 1: keyframe 1 orientation
-> Bone 1: keyframe 0 translation (optional)
-> Bone 1: keyframe 1 translation (optional)
+- Bone 0: keyframe 0 orientation
+- Bone 0: keyframe 1 orientation
+- Bone 0: keyframe 0 translation (optional)
+- Bone 0: keyframe 1 translation (optional)
+- Bone 1: keyframe 0 orientation
+- Bone 1: keyframe 1 orientation
+- Bone 1: keyframe 0 translation (optional)
+- Bone 1: keyframe 1 translation (optional)
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
