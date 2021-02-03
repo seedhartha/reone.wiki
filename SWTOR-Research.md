@@ -3,11 +3,12 @@ Table of contents:
 1. [Animation Format](#anim-format)
     1. [File Layout](#af-file-layout)
     2. [File Header](#af-file-header)
-    3. [Bone Constraints](#af-bone-constraints)
-    4. [Node Data](#af-node-data)
-    5. [Keyframe Header](#af-keyframe-header)
-    6. [Bone Header](#af-bone-header)
-    7. [Notes](#af-notes)
+    3. [Node Header](#af-node-header)
+    4. [Bone Constraints](#af-bone-constraints)
+    5. [Node Data](#af-node-data)
+    6. [Keyframe Header](#af-keyframe-header)
+    7. [Bone Header](#af-bone-header)
+    8. [Notes](#af-notes)
 
 # Animation Format <a name="anim-format"></a>
 
@@ -18,10 +19,11 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 ## File Layout <a name="af-file-layout"></a>
 
 1. File Header
-2. Bone Constraints
-3. Node Data, one per node
-4. Keyframe Header
-5. Bone Header
+2. Node Header, one per node
+3. Bone Constraints
+4. Node Data, one per node
+5. Keyframe Header
+6. Bone Header
 
 ## File Header <a name="af-file-header"></a>
 
@@ -36,12 +38,17 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |1C|uint32|1|Unknown|0|
 |20|uint32|1|Unknown|0FFFFFFFh|
 |24|uint32|2|Unknown|0|
-|2C|uint32|1|Bitmask1 (?)|N/A|
-|30|uint32|3|Unknown|N/A|
+
+## Node Header <a name="af-node-header"></a>
+
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00|uint32|1|Unknown|N/A|
+|04|uint32|1|Unknown|N/A|
 
 ## Bone Constraints <a name="af-bone-constraints"></a>
 
-This section always starts at 80h. It contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation and maximum rotation, where rotation is a unit quaternion minus the W component.
+This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation and maximum rotation, where rotation is a unit quaternion minus the W component.
 
 ## Node Data <a name="af-node-data"></a>
 
