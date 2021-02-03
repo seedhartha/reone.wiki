@@ -54,7 +54,18 @@ This section is aligned at 128-byte boundary. It contains exactly 12 float value
 
 This section is aligned at 128-byte boundary.
 
-Keyframe Layout field contains four integer values per bone, where, presumably, the first value represents a number of orientation poses and the third value represents a number of translation poses (optional). This is untested.
+Keyframe Layout field contains four integer values per bone, where the first value represents a number of orientation poses and the third value represents a number of translation poses (optional).
+
+Keyframes are stored according to this layout:
+
+> Bone 0: keyframe 0 orientation
+> Bone 0: keyframe 1 orientation
+> Bone 0: keyframe 0 translation (optional)
+> Bone 0: keyframe 1 translation (optional)
+> Bone 1: keyframe 0 orientation
+> Bone 1: keyframe 1 orientation
+> Bone 1: keyframe 0 translation (optional)
+> Bone 1: keyframe 1 translation (optional)
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
