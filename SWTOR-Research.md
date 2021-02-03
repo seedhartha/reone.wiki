@@ -13,14 +13,15 @@ Table of contents:
 
 SWTOR animations are stored in JBA files, one animation per file.
 
+Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
+
 ## File Layout <a name="af-file-layout"></a>
 
 1. File Header
-2. 80h: bone constraints, 48 bytes per bone, aligned to a 128-byte boundary
+2. Bone Constraints
 3. Node Data, one per node
 4. Keyframe Header
 5. Bone Header
-6. Padding (?)
 
 ## File Header <a name="af-file-header"></a>
 
@@ -40,11 +41,13 @@ SWTOR animations are stored in JBA files, one animation per file.
 
 ## Bone Constraints <a name="af-bone-constraints"></a>
 
-Data section at offset 80h contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation and maximum rotation, where rotation is a unit quaternion without the W component.
+This section always starts at 80h. It contains exactly 12 float values per bone. Presumably, these are bone constraints, i.e. minimum position, maximum position, minimum rotation and maximum rotation, where rotation is a unit quaternion minus the W component.
 
 ## Node Data <a name="af-node-data"></a>
 
-Keyframe Layout section contains four integer values per bone, where, presumably, the second value represents a number of orientation poses and the fourth value represents a number of translation poses (optional). This is untested.
+This section is aligned at 128-byte boundary.
+
+Keyframe Layout field contains four integer values per bone, where, presumably, the second value represents a number of orientation poses and the fourth value represents a number of translation poses (optional). This is untested.
 
 Keyframes are aligned to a 128-byte boundary.
 
@@ -55,6 +58,8 @@ Keyframes are aligned to a 128-byte boundary.
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
 ## Keyframe Header <a name="af-keyframe-header"></a>
+
+This section is aligned at 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
