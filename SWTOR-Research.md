@@ -49,8 +49,6 @@ This section is aligned at 128-byte boundary.
 
 Keyframe Layout field contains four integer values per bone, where, presumably, the second value represents a number of orientation poses and the fourth value represents a number of translation poses (optional). This is untested.
 
-Keyframes are aligned to a 128-byte boundary.
-
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
