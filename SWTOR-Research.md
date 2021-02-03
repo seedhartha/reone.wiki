@@ -8,7 +8,6 @@ Table of contents:
     5. [Node Data](#af-node-data)
     6. [Keyframe Header](#af-keyframe-header)
     7. [Bone Header](#af-bone-header)
-    8. [Notes](#af-notes)
 
 # Animation Format <a name="anim-format"></a>
 
@@ -67,6 +66,8 @@ Keyframe Layout field contains four integer values per bone, where, presumably, 
 
 This section is aligned at 128-byte boundary.
 
+Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there are 2 additional bytes at the end.
+
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
@@ -76,7 +77,8 @@ This section is aligned at 128-byte boundary.
 |3C|uint32|1|Unknown|0|
 |40|uint32|1|Number of keyframes|N/A|
 |44|uint32|1|Unknown|0|
-|48|uint16|Unknown|Unknown|N/A|
+|48|uint16|3 * number of keyframes|Unknown|N/A|
+|N/A|float|number of keyframes|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
@@ -89,17 +91,3 @@ This section is aligned at 128-byte boundary.
 |14|uint32|number of bones|Bone indices|0-N|
 |N/A|uint32|number of bones|Offsets into the names array|N/A|
 |N/A|char|N/A|Null-terminated bone names|N/A|
-
-## Notes <a name="af-notes"></a>
-
-Correlation of number of keyframes with the size of the data section at 48h into the Keyframe Header:
-
-|Number of keyframes|Section size|
-|-|-|
-|2|24 (2*10)|
-|3|36 (3*10+2)|
-|21|216 (21*10+2)|
-|26|264 (26*10)|
-|33|336 (33*10+2)|
-|28|284 (28*10)|
-|41|416 (41*10+2)|
