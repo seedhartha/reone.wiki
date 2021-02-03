@@ -45,7 +45,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Unknown offset|N/A|
-|04|uint32|1|Size of node data in bytes|N/A|
+|04|uint32|1|Size of the Node Data structure|N/A|
 
 ## Bone Constraints <a name="af-bone-constraints"></a>
 
