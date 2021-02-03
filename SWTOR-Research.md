@@ -58,12 +58,13 @@ Keyframes are aligned to a 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|float|1|FPS|15.0/30.0|
-|04|uint32|12|Unknown|N/A|
-|34|uint32|1|Number of keyframes|N/A|
-|38|uint32|1|Unknown|0|
-|3C|uint32|1|Number of keyframes|N/A|
-|40|uint8|Unknown|Unknown|N/A|
+|00|uint32|1|Unknown|0|
+|04|float|1|FPS|15.0/30.0|
+|08|uint32|12|Unknown|N/A|
+|38|uint32|1|Number of keyframes|N/A|
+|3C|uint32|1|Unknown|0|
+|40|uint32|1|Number of keyframes|N/A|
+|44|uint8|Unknown|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
