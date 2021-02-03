@@ -18,7 +18,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 1. File Header
 2. 80h: bone constraints, 48 bytes per bone, aligned to a 128-byte boundary
 3. Node Data, one per node
-4. Anchor value found in the File Header
+4. FPS from the File Header
 5. Keyframe Header
 6. Bone Header
 7. Padding (?)
@@ -29,7 +29,7 @@ SWTOR animations are stored in JBA files, one animation per file.
 |-|-|-|-|-|
 |00|uint32|1|Magic number (?)|0|
 |04|float|1|Animation length|N/A|
-|08|uint32|1|Anchor value|00004170h, 000041F0h|
+|08|float|1|FPS|15,30|
 |0C|uint32|1|Number of nodes|1,2|
 |10|uint32|2|Unknown|0|
 |18|uint32|1|Number of bones|N/A|
