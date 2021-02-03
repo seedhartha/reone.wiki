@@ -78,7 +78,7 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |40|uint32|1|Number of keyframes|N/A|
 |44|uint32|1|Unknown|0|
 |48|uint16|3 * number of keyframes|Unknown|N/A|
-|N/A|float|number of keyframes|Unknown|N/A|
+|N/A|uint32|number of keyframes|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
