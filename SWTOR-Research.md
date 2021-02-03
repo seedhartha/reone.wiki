@@ -82,6 +82,8 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 
 ## Bone Header <a name="af-bone-header"></a>
 
+When two animations target the same skeleton, they have identical values at 04h, 08h and 0Ch. 
+
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
