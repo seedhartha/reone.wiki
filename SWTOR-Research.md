@@ -20,7 +20,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 1. File Header
 2. Node Header, one per node
-3. Padding (?), 4 byte per node
+3. Padding (?), 4 bytes per node
 4. Bone Constraints
 5. Node Data, one per node
 6. Keyframe Header
