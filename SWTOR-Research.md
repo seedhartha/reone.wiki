@@ -30,7 +30,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |00|uint32|1|Magic number (?)|0|
 |04|float|1|Animation length|N/A|
 |08|float|1|FPS|15.0,30.0|
-|0C|uint32|1|Number of nodes|1,2|
+|0C|uint32|1|Number of nodes|1,2,20|
 |10|uint32|2|Unknown|0|
 |18|uint32|1|Number of bones|N/A|
 |1C|uint32|1|Unknown|0|
