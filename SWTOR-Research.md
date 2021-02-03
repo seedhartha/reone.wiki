@@ -71,7 +71,7 @@ This section is aligned at 128-byte boundary.
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
 |04|float|1|FPS|15.0/30.0|
-|08|uint32|12|Unknown|N/A|
+|08|float|12|Unknown|N/A|
 |38|uint32|1|Number of keyframes|N/A|
 |3C|uint32|1|Unknown|0|
 |40|uint32|1|Number of keyframes|N/A|
