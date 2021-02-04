@@ -68,6 +68,7 @@ Keyframes are stored according to this layout:
 - Bone 1: keyframe 1 translation (optional)
 
 Orientation encoding: 16-16-16, i.e. XXXX YYYY ZZZZ
+
 Translation encoding: 11-11-10, i.e. XXXY YYZZ
 
 |Offset (h)|Type|Count|Description|Values|
