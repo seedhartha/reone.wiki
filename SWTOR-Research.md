@@ -84,7 +84,7 @@ This section is aligned at 128-byte boundary.
 
 Data section at 48h is 4-byte aligned, i.e. if number of timestamps is odd, there are 2 additional bytes at the end.
 
-Number of timestamps equals sum of number of keyframes for all nodes, minus 2.
+Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
