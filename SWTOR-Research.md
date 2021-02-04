@@ -6,7 +6,7 @@ Table of contents:
     3. [Node Header](#af-node-header)
     4. [Bone Constraints](#af-bone-constraints)
     5. [Node Data](#af-node-data)
-    6. [Keyframe Header](#af-keyframe-header)
+    6. [Timestamp Header](#af-timestamp-header)
     7. [Bone Header](#af-bone-header)
 
 # Animation Format <a name="anim-format"></a>
@@ -22,7 +22,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 3. Padding (?), 4 bytes per node
 4. Bone Constraints
 5. Node Data, one per node
-6. Keyframe Header
+6. Timestamp Header
 7. Bone Header
 
 ## File Header <a name="af-file-header"></a>
@@ -43,7 +43,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|1|Unknown count|N/A|
+|00|uint32|1|Index into the timestamps array (?)|N/A|
 |04|uint32|1|Size of the Node Data structure|N/A|
 
 ## Bone Constraints <a name="af-bone-constraints"></a>
@@ -74,23 +74,25 @@ Keyframes are stored according to this layout:
 |08|uint32|4 * number of bones|Keyframe Layout|N/A|
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
-## Keyframe Header <a name="af-keyframe-header"></a>
+## Timestamp Header <a name="af-timestamp-header"></a>
 
 This section is aligned at 128-byte boundary.
 
-Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there are 2 additional bytes at the end.
+Data section at 48h is 4-byte aligned, i.e. if number of timestamps is odd, there are 2 additional bytes at the end.
+
+Number of timestamps equals a sum of number of keyframes of all nodes minus 2.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
 |04|float|1|FPS|15.0/30.0|
 |08|float|12|Unknown|N/A|
-|38|uint32|1|Number of keyframes|N/A|
+|38|uint32|1|Number of timestamps|N/A|
 |3C|uint32|1|Unknown|0|
-|40|uint32|1|Number of keyframes|N/A|
+|40|uint32|1|Number of timestamps|N/A|
 |44|uint32|1|Unknown|0|
-|48|uint16|3 * number of keyframes|Unknown|N/A|
-|N/A|uint32|number of keyframes|Unknown|N/A|
+|48|uint16|3 * number of timestamps|Unknown|N/A|
+|N/A|uint32|number of timestamps|Unknown|N/A|
 
 ## Bone Header <a name="af-bone-header"></a>
 
