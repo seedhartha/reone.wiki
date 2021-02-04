@@ -96,7 +96,7 @@ Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 |40|uint32|1|Number of timestamps|N/A|
 |44|uint32|1|Unknown|0|
 |48|uint16|3 * number of timestamps|Unknown|N/A|
-|N/A|uint32|number of timestamps|Unknown|N/A|
+|N/A|uint16|2 * number of timestamps|Unknown|N/A|
 
 ## Bones <a name="af-bones"></a>
 
