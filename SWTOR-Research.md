@@ -19,7 +19,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 1. File Header
 2. Part Header, one per part
-3. Padding (?), 4 bytes per node
+3. Padding (?), 4 bytes per part
 4. Bone Data
 5. Part Data, one per part
 6. Timestamps
