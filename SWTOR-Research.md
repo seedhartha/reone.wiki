@@ -29,7 +29,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|1|Magic number (?)|0|
+|00|uint32|1|Run-time initialized value|0|
 |04|float|1|Animation length|N/A|
 |08|float|1|FPS|15.0,30.0|
 |0C|uint32|1|Number of parts|1-20|
