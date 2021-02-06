@@ -92,9 +92,9 @@ Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 |04|float|1|FPS|15.0/30.0|
 |08|float|12|Unknown|N/A|
 |38|uint32|1|Number of timestamps|N/A|
-|3C|uint32|1|Unknown|0|
+|3C|uint32|1|Run-time initialized value|0|
 |40|uint32|1|Number of timestamps|N/A|
-|44|uint32|1|Unknown|0|
+|44|uint32|1|Run-time initialized value|0|
 |48|uint16|3 * number of timestamps|Unknown|N/A|
 |N/A|uint16|2 * number of timestamps|Unknown|N/A|
 
