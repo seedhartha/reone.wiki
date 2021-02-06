@@ -90,8 +90,8 @@ Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
 |04|float|1|FPS|15.0/30.0|
-|08|float|3|Position maximum|N/A|
-|14|float|3|Position minimum|N/A|
+|08|float|3|Translation maximum|N/A|
+|14|float|3|Translation minimum|N/A|
 |20|float|3|Orientation maximum|N/A|
 |2C|float|3|Orientation minimum|N/A|
 |38|uint32|1|Number of timestamps|N/A|
