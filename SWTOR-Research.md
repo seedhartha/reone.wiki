@@ -36,7 +36,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |10|uint32|2|Run-time initialized values|0|
 |18|uint32|1|Number of bones|N/A|
 |1C|uint32|1|Unknown|0|
-|20|uint32|1|Run-time initialized value|0FFFFFFFh|
+|20|uint32|1|Pointer to keyframes (run-time initialized)|0FFFFFFFh|
 |24|uint32|1|Unknown|0|
 
 ## Part Header <a name="af-part-header"></a>
