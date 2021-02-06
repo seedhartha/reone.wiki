@@ -48,7 +48,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 ## Bone Data<a name="af-bone-data"></a>
 
-This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone. I think these are bone constraints, i.e. minimum position, maximum position, minimum rotation and maximum rotation, but this is unproven.
+This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone.
 
 ## Part Data <a name="af-part-data"></a>
 
@@ -90,7 +90,10 @@ Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
 |04|float|1|FPS|15.0/30.0|
-|08|float|12|Unknown|N/A|
+|08|float|3|Position maximum|N/A|
+|14|float|3|Position minimum|N/A|
+|20|float|3|Orientation maximum|N/A|
+|2C|float|3|Orientation minimum|N/A|
 |38|uint32|1|Number of timestamps|N/A|
 |3C|uint32|1|Run-time initialized value|0|
 |40|uint32|1|Number of timestamps|N/A|
