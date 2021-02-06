@@ -82,9 +82,7 @@ Translation encoding: 11-11-10, i.e. XXXYYYZZ
 
 This section is aligned at 128-byte boundary.
 
-Data section at 48h is 4-byte aligned, i.e. if number of timestamps is odd, there are 2 additional bytes at the end.
-
-Number of timestamps equals sum of number of keyframes of all parts, minus 2.
+Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there are 2 additional bytes at the end.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
@@ -94,12 +92,12 @@ Number of timestamps equals sum of number of keyframes of all parts, minus 2.
 |14|float|3|Translation minimum|N/A|
 |20|float|3|Orientation maximum|N/A|
 |2C|float|3|Orientation minimum|N/A|
-|38|uint32|1|Number of timestamps|N/A|
+|38|uint32|1|Number of keyframes |N/A|
 |3C|uint32|1|Run-time initialized value|0|
-|40|uint32|1|Number of timestamps|N/A|
+|40|uint32|1|Number of keyframes |N/A|
 |44|uint32|1|Run-time initialized value|0|
-|48|uint16|3 * number of timestamps|Unknown|N/A|
-|N/A|uint16|2 * number of timestamps|Unknown|N/A|
+|48|uint16|3 * number of keyframes|Compressed orientations|N/A|
+|N/A|uint16|2 * number of keyframes|Compressed translations|N/A|
 
 ## Bones <a name="af-bones"></a>
 
