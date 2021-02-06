@@ -93,9 +93,9 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |20|float|3|Orientation maximum (run-time initialized?)|N/A|
 |2C|float|3|Orientation minimum (run-time initialized?)|N/A|
 |38|uint32|1|Number of keyframes |N/A|
-|3C|uint32|1|Run-time initialized value|0|
+|3C|uint32|1|Pointer to orientation poses (run-time initialized)|0|
 |40|uint32|1|Number of keyframes |N/A|
-|44|uint32|1|Run-time initialized value|0|
+|44|uint32|1|Pointer to translation poses (run-time initialized)|0|
 |48|uint16|3 * number of keyframes|Compressed orientations (run-time initialized?)|N/A|
 |N/A|uint16|2 * number of keyframes|Compressed translations|N/A|
 
