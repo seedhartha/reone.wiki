@@ -6,7 +6,7 @@ Table of contents:
     3. [Part Header](#af-part-header)
     4. [Bone Data](#af-bone-data)
     5. [Part Data](#af-part-data)
-    6. [Timestamps](#af-timestamps)
+    6. [Keyframes](#af-keyframes)
     7. [Bones](#af-bones)
 
 # Animation Format <a name="anim-format"></a>
@@ -22,7 +22,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 3. Run-time initialized values, 4 bytes per part
 4. Bone Data
 5. Part Data, one per part
-6. Timestamps
+6. Keyframes
 7. Bones
 
 ## File Header <a name="af-file-header"></a>
@@ -78,7 +78,7 @@ Translation encoding: 11-11-10, i.e. XXXYYYZZ
 |08|uint32|4 * number of bones|Keyframe layout|N/A|
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
-## Timestamps <a name="af-timestamps"></a>
+## Keyframes <a name="af-keyframes"></a>
 
 This section is aligned at 128-byte boundary.
 
