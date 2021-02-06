@@ -97,7 +97,7 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |40|uint32|1|Number of keyframes |N/A|
 |44|uint32|1|Pointer to translation poses (run-time initialized)|0|
 |48|uint16|3 * number of keyframes|Compressed orientations (run-time initialized?)|N/A|
-|N/A|uint16|2 * number of keyframes|Compressed translations|N/A|
+|N/A|uint32|Number of keyframes|Compressed translations|N/A|
 
 ## Bones <a name="af-bones"></a>
 
