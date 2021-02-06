@@ -90,13 +90,13 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |04|float|1|FPS|15.0/30.0|
 |08|float|3|Translation maximum|N/A|
 |14|float|3|Translation minimum|N/A|
-|20|float|3|Orientation maximum|N/A|
-|2C|float|3|Orientation minimum|N/A|
+|20|float|3|Orientation maximum (run-time initialized?)|N/A|
+|2C|float|3|Orientation minimum (run-time initialized?)|N/A|
 |38|uint32|1|Number of keyframes |N/A|
 |3C|uint32|1|Run-time initialized value|0|
 |40|uint32|1|Number of keyframes |N/A|
 |44|uint32|1|Run-time initialized value|0|
-|48|uint16|3 * number of keyframes|Compressed orientations|N/A|
+|48|uint16|3 * number of keyframes|Compressed orientations (run-time initialized?)|N/A|
 |N/A|uint16|2 * number of keyframes|Compressed translations|N/A|
 
 ## Bones <a name="af-bones"></a>
