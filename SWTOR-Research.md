@@ -6,6 +6,8 @@ Table of contents:
     3. [Part Header](#af-part-header)
     4. [Bone Data](#af-bone-data)
     5. [Part Data](#af-part-data)
+        1. [Keyframe Layout](#af-pd-keyframe-layout)
+        2. [Keyframe Encoding](#af-pd-keyframe-encoding)
     6. [Keyframes](#af-keyframes)
     7. [Bones](#af-bones)
 
@@ -50,9 +52,13 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone.
 
+It is very likely that these values are minimum/maximum translation and minimum/maximum orientation of each bone (orientations are represented as quaternions minus the W component). Translations are probably scaled (multiplied by a 1000?).
+
 ## Part Data <a name="af-part-data"></a>
 
 This section is aligned at 128-byte boundary.
+
+### Keyframe Layout <a name="af-pd-keyframe-layout"></a>
 
 Keyframe layout contains four integer values per bone, where the first value represents a number of orientation poses and the third value represents a number of translation poses (optional).
 
@@ -67,16 +73,20 @@ Keyframes are stored according to this layout:
 - Bone 1: keyframe 0 translation (optional)
 - Bone 1: keyframe 1 translation (optional)
 
-Orientation encoding: 16-16-16, i.e. XXXX YYYY ZZZZ
-
-Translation encoding: 11-11-10, i.e. XXXYYYZZ
-
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of bones|N/A|
 |04|uint32|1|Unknown|0|
 |08|uint32|4 * number of bones|Keyframe layout|N/A|
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+
+### Keyframe Encoding <a name="af-pd-keyframe-encoding"></a>
+
+Orientation (on disk): X(16)-Y(16)-Z(16)
+
+Translation (on disk): Z(10)-Y(11)-X(11)
+
+Exact order of components is unknown. Highest bit of each component is most likely a sign bit.
 
 ## Keyframes <a name="af-keyframes"></a>
 
