@@ -1,8 +1,8 @@
 Table of contents:
 
 1. [Components](#components)
-    1. Executables(#executables)
-    2. Experimental(#components-experimental)
+    1. [Executables](#executables)
+    2. [Experimental](#components-experimental)
 2. [Design Patterns](#design-patterns)
 3. [Game Loop](#game-loop)
 4. [Game Objects](#game-objects)
