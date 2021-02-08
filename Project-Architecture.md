@@ -1,8 +1,8 @@
 Table of contents:
 
-1. [Components](#components)
+1. [Modules](#modules)
     1. [Executables](#executables)
-    2. [Experimental](#components-experimental)
+    2. [Libraries](#libraries)
 2. [Design Patterns](#design-patterns)
 3. [Game Loop](#game-loop)
 4. [Game Objects](#game-objects)
@@ -14,9 +14,16 @@ Table of contents:
     2. [Scene Management](#scene-management)
 8. [Threading Model](#threading-model)
 
-## Components <a name="components"></a>
+## Modules <a name="modules"></a>
 
 ![](https://images2.imgbox.com/a7/5a/zS5qj7cS_o.jpg)
+
+### Executables <a name="executables"></a>
+
+- _reone_ is the main executable
+- _reone-tools_ is the tools executable
+
+### Libraries <a name="libraries"></a>
 
 - _libgame_ contains the singleplayer and shared game logic
 - _libvideo_ contains the video subsystem
@@ -28,12 +35,7 @@ Table of contents:
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
 
-### Executables <a name="executables"></a>
-
-- _reone_ is the main executable
-- _reone-tools_ is the tools executable
-
-### Experimental <a name="components-experimental"></a>
+Experimental:
 
 - _libmp_ contains the networking subsystem and the multiplayer game logic
 - _libtor_ contains classes and functions that enable loading SWTOR assets
