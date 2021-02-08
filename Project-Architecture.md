@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://images2.imgbox.com/a7/5a/zS5qj7cS_o.jpg)
+![](https://images2.imgbox.com/ba/7c/otLJuWiS_o.jpg)
 
 ### Executables <a name="executables"></a>
 
