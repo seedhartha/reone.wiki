@@ -15,8 +15,6 @@ Table of contents:
 
 ![](https://images2.imgbox.com/a7/5a/zS5qj7cS_o.jpg)
 
-- _reone_ is the main executable
-- _reone-tools_ is the tools executable
 - _libgame_ contains the singleplayer and shared game logic
 - _libvideo_ contains the video subsystem
 - _libscene_ contains the scene management subsystem
@@ -26,6 +24,11 @@ Table of contents:
 - _libscript_ contains the scripting subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
+
+### Executables
+
+- _reone_ is the main executable
+- _reone-tools_ is the tools executable
 
 ### Experimental
 
