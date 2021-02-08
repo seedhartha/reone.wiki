@@ -17,8 +17,6 @@ Table of contents:
 
 - _reone_ is the main executable
 - _reone-tools_ is the tools executable
-- _libmp_ contains the multiplayer game logic
-- _libnet_ contains the networking subsystem
 - _libgame_ contains the singleplayer and shared game logic
 - _libvideo_ contains the video subsystem
 - _libscene_ contains the scene management subsystem
@@ -28,6 +26,11 @@ Table of contents:
 - _libscript_ contains the scripting subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
+
+### Experimental
+
+- _libmp_ contains the networking subsystem and the multiplayer game logic
+- _libtor_ contains classes and functions that enable loading SWTOR assets
 
 ## Design Patterns <a name="design-patterns"></a>
 
