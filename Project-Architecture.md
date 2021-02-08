@@ -18,7 +18,7 @@ Table of contents:
 
 ![](https://images2.imgbox.com/ba/7c/otLJuWiS_o.jpg)
 
-Source code is organized into multiple modules, where each module is on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
+Source code is organized into multiple modules, each module having a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
 ### Executables <a name="executables"></a>
 
