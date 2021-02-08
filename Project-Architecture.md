@@ -1,9 +1,12 @@
 Table of contents:
 
 1. [Components](#components)
+    1. Executables(#executables)
+    2. Experimental(#components-experimental)
 2. [Design Patterns](#design-patterns)
 3. [Game Loop](#game-loop)
 4. [Game Objects](#game-objects)
+    1. [Blueprints](#blueprints)
 5. [Resource Management](#resource-management)
 6. [Scripting](#scripting)
 7. [Graphics](#graphics)
@@ -25,12 +28,12 @@ Table of contents:
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
 
-### Executables
+### Executables <a name="executables"></a>
 
 - _reone_ is the main executable
 - _reone-tools_ is the tools executable
 
-### Experimental
+### Experimental <a name="components-experimental"></a>
 
 - _libmp_ contains the networking subsystem and the multiplayer game logic
 - _libtor_ contains classes and functions that enable loading SWTOR assets
@@ -55,7 +58,7 @@ Main game loop follows a typical "handle input, update, render" pattern. User in
 
 Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
-### Blueprints
+### Blueprints <a name="blueprints"></a>
 
 Game objects are typically instantiated from blueprints (aka templates). `*Blueprint` classes encapsulate parsing of blueprint files, e.g. UTC and UTP, and initialize the game objects.
 
