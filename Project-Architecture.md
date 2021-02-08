@@ -26,12 +26,12 @@ Table of contents:
 ### Libraries <a name="libraries"></a>
 
 - _libgame_ contains the singleplayer and shared game logic
-- _libvideo_ contains classes and functions that enable video playback
-- _libscene_ contains the scene management subsystem
 - _libgui_ contains the GUI subsystem
-- _libaudio_ contains the audio subsystem
-- _librender_ contains the rendering subsystem
+- _libscene_ contains the scene management subsystem
 - _libscript_ contains the scripting subsystem
+- _libvideo_ contains classes and functions that enable video playback
+- _librender_ contains the rendering subsystem
+- _libaudio_ contains the audio subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
 
