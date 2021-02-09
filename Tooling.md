@@ -10,9 +10,13 @@ Extract an ERF/RIM file to a destination directory:
 
 `reone-tools --extract FILE_PATH --dest DEST_DIR`
 
-Convert a 2DA/GFF file to JSON or a TPC texture to TGA:
+Convert a 2DA, GFF or TLK file to JSON:
 
-`reone-tools --convert FILE_PATH`
+`reone-tools --to-json FILE_PATH`
+
+Convert a TPC image to TGA:
+
+`reone-tools --to-tga FILE_PATH`
 
 Generate a JSON file describing a game module:
 
