@@ -5,8 +5,9 @@ module | name of a module to load | N/A
 width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
-soundvol | sound volume in percents | 85
 musicvol | music volume in percents | 85
+voicevol | voice volume in percents | 85
+soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
 serve | start multiplayer game | N/A
 join | join multiplayer game at specified IP address | 127.0.0.1
