@@ -18,6 +18,10 @@ Convert a TPC image to TGA:
 
 `reone-tools --to-tga FILE_PATH`
 
+Convert a JSON file to 2DA:
+
+`reone-tools --to-2da FILE_PATH`
+
 Generate a JSON file describing a game module:
 
 `reone-tools --game GAME_DIR --modprobe MODULE_NAME --dest DEST_DIR`
