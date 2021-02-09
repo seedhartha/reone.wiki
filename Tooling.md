@@ -24,7 +24,7 @@ Generate a JSON file describing a game module:
 
 ## Configuration
 
-Game and destination directories can be set from the configuration file named "reone.cfg".
+Game and destination directories can be set from the configuration file named "reone-tools.cfg".
 
 ## Other Resources
 
