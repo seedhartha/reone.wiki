@@ -16,6 +16,10 @@ port | multiplayer port number | 2003
 debug | debug log level (0-3) | 0
 logfile | log to file | 0
 
-## Developer Mode
+### Developer Mode
 
+Developer mode facilitates debugging of the engine. Enabling developer mode has the following consequences:
 
+- Warp button is enabled in the main menu
+- First person camera can be toggled using the V key
+- Game speed can be changed using "+" and "-" keys
