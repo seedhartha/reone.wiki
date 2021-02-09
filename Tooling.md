@@ -22,10 +22,6 @@ Convert a JSON file to 2DA:
 
 `reone-tools --to-2da FILE_PATH`
 
-Generate a JSON file describing a game module:
-
-`reone-tools --game GAME_DIR --modprobe MODULE_NAME --dest DEST_DIR`
-
 ## Configuration
 
 Game and destination directories can be set from the configuration file named "reone-tools.cfg".
