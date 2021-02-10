@@ -14,7 +14,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
-- [ ] More accurate combat calculations
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 
 ### Release 0.xx
