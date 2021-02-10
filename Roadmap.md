@@ -8,6 +8,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
+- [ ] Graphics: lip sync
 - [ ] More accurate combat calculations
 - [ ] Body bags
 - [ ] Encounters
@@ -15,7 +16,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
-- [ ] Graphics: lip sync
 
 ### Release 0.xx
 
