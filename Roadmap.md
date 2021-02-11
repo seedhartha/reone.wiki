@@ -8,7 +8,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-- [ ] Graphics: lip sync
+- [x] Graphics: lip sync
 - [ ] Graphics: physically based rendering
 - [ ] Encounters
 - [ ] GUI: stats on equipment screen
