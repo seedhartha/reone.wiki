@@ -9,11 +9,12 @@ The intermediate goal is to implement only the main engine subsystems and game m
 ### Release 0.16
 
 - [ ] Graphics: lip sync
-- [ ] Body bags
+- [ ] Graphics: physically based rendering
 - [ ] Encounters
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
+- [ ] Body bags
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 
 ### Release 0.xx
