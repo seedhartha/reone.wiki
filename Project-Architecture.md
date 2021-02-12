@@ -52,7 +52,7 @@ File format handling is encapsulated in `*File` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
-![](https://images2.imgbox.com/f7/e9/qTaexA1u_o.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/mainloop.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern. User input is handled exclusively during the _handle_ phase, and game logic execution - during the _update_ phase.
 
