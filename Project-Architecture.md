@@ -58,7 +58,7 @@ Main game loop follows a typical "handle input, update, render" pattern. User in
 
 ## Game Objects <a name="game-objects"></a>
 
-![](https://images2.imgbox.com/8b/e7/5kQr9zeS_o.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/objects.jpg)
 
 Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
@@ -88,7 +88,7 @@ Rendering passes are defined by `*RenderPipeline` classes.
 
 ### Models <a name="models"></a>
 
-![](https://images2.imgbox.com/42/d1/RSeLGzn6_o.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/models.jpg)
 
 Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
 
