@@ -10,7 +10,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [x] Graphics: lip sync
 - [x] Graphics: physically based rendering
-- [ ] Performance: instanced particle rendering
+- [x] Performance: instanced particle rendering
 - [ ] Encounters
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
