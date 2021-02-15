@@ -6,6 +6,7 @@ module | name of a module to load | N/A
 width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
+numlights | maximum number of lights (up to 16) | 8
 shadowres | shadow map resolution (1 = 1024) | 2
 musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
