@@ -82,7 +82,7 @@ Scripts access the game logic through engine routines, which are defined per gam
 
 reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Rendering is shader-based and multi-pass.
 
-Prior to rendering a particular model, a corresponding shader must be activated, together with a set of local and global uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
+Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
 
 Rendering passes are defined by `*RenderPipeline` classes.
 
