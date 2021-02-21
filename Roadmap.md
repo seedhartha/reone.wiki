@@ -13,15 +13,15 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: dynamic room lighting
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
-- [ ] Encounters
+- [ ] Body bags
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
 - [ ] GUI: journal
-- [ ] Body bags
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 
 ### Release 0.xx
 
+- [ ] Encounters
 - [ ] Feats
 - [ ] Combat: grenades
 - [ ] Force Powers
