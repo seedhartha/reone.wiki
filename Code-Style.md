@@ -14,8 +14,6 @@ Use `#pragma once` instead of include guards.
 
 Use classes to define objects with both state and behavior, structs to group related properties together, and global functions otherwise.
 
-Prefer to separate class/function declarations from their definitions.
-
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, commands, getters, setters.
 
 Prefer to use `using namespace` in source files, never use them in header files.
