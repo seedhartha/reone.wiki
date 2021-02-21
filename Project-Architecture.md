@@ -68,9 +68,9 @@ Game objects are typically instantiated from blueprints (aka templates). `*Bluep
 
 ## Resource Management <a name="resource-management"></a>
 
-Resource management is encapsulated in the `Resources` class. Internally it has a prioritized list of resource providers, that it queries for resources by ResRef and type.
+Resource management is encapsulated in the `Resources` class. Internally it has a prioritized list of resource providers, that it queries for resources by ResRef and ResType.
 
-Getter functions in `Resources` return either raw data or generic structures, such as `TwoDaTable` and `GffStruct`, that need to be processed by a higher level entity.
+Getter functions in `Resources` return either raw data or generic structures, such as `TwoDA` and `GffStruct`, that need to be processed by a higher level entity.
 
 ## Scripting <a name="scripting"></a>
 
