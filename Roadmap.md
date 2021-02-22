@@ -15,26 +15,26 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Performance: instanced particle rendering
 - [ ] Tools: JSON to GFF converter
 - [ ] Body bags
+- [ ] GUI: party inventory
 
 ### Release 0.17
 
-"Endar Spire - Command Module" should be completable in this release.
+"Endar Spire - Command Module" should be made completable in this release.
 
-- [ ] GUI: party inventory
-- [ ] GUI: journal
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
+- [ ] Feats
+- [ ] Combat: grenades
+- [ ] GUI: journal
+- [ ] GUI: messages
 
 ### Release 0.xx
 
 - [ ] Encounters
-- [ ] Feats
-- [ ] Combat: grenades
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Workbenches
 - [ ] Mines
 - [ ] Stealth
-- [ ] GUI: messages
 - [ ] GUI: options
 
 ### Release 1.0
