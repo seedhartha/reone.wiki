@@ -15,6 +15,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Performance: instanced particle rendering
 - [x] GFF writer
 - [ ] ERF writer
+- [ ] RIM writer
 - [ ] Body bags
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
