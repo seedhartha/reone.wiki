@@ -16,7 +16,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Tools: JSON to GFF converter
 - [ ] Body bags
 - [ ] GUI: stats on equipment screen
-- [ ] GUI: party inventory
 
 ### Release 0.xx
 
@@ -29,6 +28,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Workbenches
 - [ ] Mines
 - [ ] Stealth
+- [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: options
