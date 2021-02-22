@@ -16,9 +16,16 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Tools: JSON to GFF converter
 - [ ] Body bags
 
+### Release 0.17
+
+"Endar Spire - Command Module" should be completable in this release.
+
+- [ ] GUI: party inventory
+- [ ] GUI: journal
+- [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
+
 ### Release 0.xx
 
-- [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 - [ ] Encounters
 - [ ] Feats
 - [ ] Combat: grenades
@@ -27,8 +34,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Workbenches
 - [ ] Mines
 - [ ] Stealth
-- [ ] GUI: party inventory
-- [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: options
 
