@@ -48,7 +48,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Post 1.0 ideas
 
-- RIM/ERF archiver tools
 - Vanilla saved games support
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 - Custom games support (requires de-hardcoding)
