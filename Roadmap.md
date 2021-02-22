@@ -14,7 +14,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
 - [ ] Tools: JSON to GFF converter
-- [ ] Tools: RIM archiver
 - [ ] Body bags
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
@@ -49,7 +48,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Post 1.0 ideas
 
-- ERF archiver tool
+- RIM/ERF archiver tools
 - Vanilla saved games support
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 - Custom games support (requires de-hardcoding)
