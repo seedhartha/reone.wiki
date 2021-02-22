@@ -15,7 +15,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Performance: instanced particle rendering
 - [ ] Tools: JSON to GFF converter
 - [ ] Body bags
-- [ ] GUI: stats on equipment screen
 
 ### Release 0.xx
 
