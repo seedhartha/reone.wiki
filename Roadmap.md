@@ -14,6 +14,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
 - [x] GFF writer
+- [ ] ERF writer
 - [ ] Body bags
 - [ ] GUI: stats on equipment screen
 - [ ] GUI: party inventory
