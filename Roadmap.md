@@ -13,7 +13,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: dynamic room lighting
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
-- [ ] Tools: JSON to GFF converter
+- [x] Tools: JSON to GFF converter
 - [ ] Body bags
 - [ ] GUI: party inventory
 
