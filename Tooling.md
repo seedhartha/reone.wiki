@@ -22,6 +22,10 @@ Convert a JSON file to 2DA:
 
 `reone-tools --to-2da FILE_PATH`
 
+Convert a JSON file to GFF:
+
+`reone-tools --to-gff FILE_PATH`
+
 ## Configuration
 
 Game and destination directories can be set from the configuration file named "reone-tools.cfg".
