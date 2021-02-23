@@ -41,7 +41,7 @@ Game and destination directories can be set from the configuration file named "r
 
 Use ERFEdit to extract, create and modify ERF and RIM archives.
 
-Use Kotor Tool to edit 2DA files and compile NCS files.
+Use Kotor Tool to edit TLK files and compile NCS files.
 
 Use MDLops and KotORBlender to convert models to ASCII and import them into Blender.
 
