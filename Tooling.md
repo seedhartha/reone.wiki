@@ -21,10 +21,6 @@ Convert a 2DA, GFF or TLK file to JSON:
 
 `reone-tools --to-json FILE_PATH`
 
-Convert a TPC image to TGA:
-
-`reone-tools --to-tga FILE_PATH`
-
 Convert a JSON file to 2DA:
 
 `reone-tools --to-2da FILE_PATH`
@@ -32,6 +28,10 @@ Convert a JSON file to 2DA:
 Convert a JSON file to GFF:
 
 `reone-tools --to-gff FILE_PATH`
+
+Convert a TPC image to TGA:
+
+`reone-tools --to-tga FILE_PATH`
 
 ## Configuration
 
