@@ -1,6 +1,6 @@
-reone provides a separate executable containing a number of tools for inspection of the game assets.
+reone comes with a separate executable, containing a number of tools for inspection and modification of the game assets.
 
-## Use Cases
+## Usage
 
 Extract a BIF file to a destination directory:
 
@@ -32,6 +32,8 @@ Game and destination directories can be set from the configuration file named "r
 
 ## Other Resources
 
-Use DeNCS to decompile NCS files.
+Use ERFEdit to extract, create and modify ERF and RIM archives.
 
 Use MDLops and KotORBlender to convert models to ASCII and import them into Blender.
+
+Use DeNCS to decompile NCS files and KotOR Tool to compile them from NSS.
