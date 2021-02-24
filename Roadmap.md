@@ -12,10 +12,11 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 - [x] Graphics: lip sync
 - [x] Graphics: physically based rendering
-- [x] Graphics: dynamic room lighting
 - [x] Graphics: loading RLE TGA images
-- [x] Performance: instanced particle rendering
 - [x] Tools: JSON to GFF converter
+- [ ] Performance: instanced particle rendering (done, but render order is broken)
+- [ ] GUI: full rendering of list boxes
+- [ ] Scripting: implement all routines used on the Endar Spire
 
 ### Release 0.17
 
@@ -27,10 +28,10 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.xx
 
-- [ ] Combat: grenades
-- [ ] Body bags
 - [ ] Encounters
+- [ ] Combat: grenades
 - [ ] Force Powers
+- [ ] Body bags
 - [ ] Stores
 - [ ] Workbenches
 - [ ] Mines
@@ -45,10 +46,12 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
 - [ ] GUI: map "fog of war"
+- [ ] GUI: pulsing controls
 - [ ] Graphics: danglymesh
 - [ ] Graphics: grass
 - [ ] Graphics: lens flares
 - [ ] Performance: room mesh merging
+- [ ] Performance: text render-to-texture
 
 ## Post 1.0 ideas
 
