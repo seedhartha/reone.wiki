@@ -16,6 +16,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Tools: JSON to GFF converter
 - [ ] Performance: instanced particle rendering (done, but render order is broken)
 - [ ] GUI: full rendering of list boxes
+- [ ] Scripting: implement all game object events
 - [ ] Scripting: implement all routines used on the Endar Spire
 
 ### Release 0.17
