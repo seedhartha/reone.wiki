@@ -8,36 +8,44 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
-"Endar Spire - Command Module" should be made completable in this release.
+Endar Spire should be made completable in this release.
 
 - [x] Graphics: lip sync
 - [x] Graphics: physically based rendering
+- [x] Graphics: animated alpha and self-illumination color
 - [x] Graphics: loading RLE TGA images
 - [x] Tools: JSON to GFF converter
 - [ ] Performance: instanced particle rendering (done, but render order is broken)
-- [ ] GUI: full rendering of list boxes
+- [ ] GUI: list box handle
+- [ ] GUI: loading screen hint and progress bar
+- [ ] GUI: character and item stats on equipment screen
+- [ ] GUI: 3D model and stats on character screen
+- [ ] GUI: portrait and skill ranks on abilities screen
 - [ ] Scripting: implement all game object events
 - [ ] Scripting: implement all routines used on the Endar Spire
 
-### Release 0.17
+### Release 0.xx
 
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
+- [ ] Encounters
 - [ ] Feats
+- [ ] Combat: grenades
+- [ ] Force Powers
+- [ ] Stores
+- [ ] Mines
+- [ ] Body bags
+- [ ] Workbenches
+- [ ] Stealth
+- [ ] GUI: confirm dialog
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] GUI: messages
-
-### Release 0.xx
-
-- [ ] Encounters
-- [ ] Combat: grenades
-- [ ] Force Powers
-- [ ] Body bags
-- [ ] Stores
-- [ ] Workbenches
-- [ ] Mines
-- [ ] Stealth
 - [ ] GUI: options
+- [ ] GUI: pulsating controls
+- [ ] GUI: map "fog of war"
+- [ ] Graphics: grass
+- [ ] Performance: room mesh merging
+- [ ] Performance: text render-to-texture
 
 ### Release 1.0
 
@@ -46,13 +54,8 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
-- [ ] GUI: map "fog of war"
-- [ ] GUI: pulsing controls
-- [ ] Graphics: danglymesh
-- [ ] Graphics: grass
 - [ ] Graphics: lens flares
-- [ ] Performance: room mesh merging
-- [ ] Performance: text render-to-texture
+- [ ] Graphics: danglymesh
 
 ## Post 1.0 ideas
 
