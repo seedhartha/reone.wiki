@@ -8,21 +8,21 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16
 
+"Endar Spire - Command Module" should be made completable in this release.
+
 - [x] Graphics: lip sync
 - [x] Graphics: physically based rendering
 - [x] Graphics: dynamic room lighting
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
 - [x] Tools: JSON to GFF converter
-- [ ] GUI: party inventory
 
 ### Release 0.17
-
-"Endar Spire - Command Module" should be made completable in this release.
 
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 - [ ] Feats
 - [ ] Combat: grenades
+- [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] GUI: messages
 
