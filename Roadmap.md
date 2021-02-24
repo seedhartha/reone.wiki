@@ -14,7 +14,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [x] Graphics: loading RLE TGA images
 - [x] Performance: instanced particle rendering
 - [x] Tools: JSON to GFF converter
-- [ ] Body bags
 - [ ] GUI: party inventory
 
 ### Release 0.17
@@ -29,6 +28,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.xx
 
+- [ ] Body bags
 - [ ] Encounters
 - [ ] Force Powers
 - [ ] Stores
