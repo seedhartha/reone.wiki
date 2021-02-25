@@ -46,4 +46,4 @@ Dependencies:
 
 ### openSUSE
 
-Build from source or install [this](https://build.opensuse.org/request/show/845271) package.
+Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
