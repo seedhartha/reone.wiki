@@ -44,6 +44,7 @@ Endar Spire should be made completable in this release.
 - [ ] GUI: pulsating controls
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: grass
+- [ ] Graphics: decals
 - [ ] Performance: room mesh merging
 - [ ] Performance: text render-to-texture
 
