@@ -17,7 +17,7 @@ Endar Spire should be made completable in this release.
 - [x] Tools: JSON to GFF converter
 - [x] GUI: rendering of scroll bar thumb
 - [ ] Performance: instanced particle rendering (done, but render order is broken)
-- [ ] GUI: loading screen hint and progress bar
+- [ ] GUI: loading screen progress bar
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: portrait and skill ranks on abilities screen
@@ -43,6 +43,7 @@ Endar Spire should be made completable in this release.
 - [ ] GUI: options
 - [ ] GUI: pulsating controls
 - [ ] GUI: map "fog of war"
+- [ ] GUI: loading screen hints
 - [ ] Graphics: grass
 - [ ] Graphics: decals
 - [ ] Performance: room mesh merging
