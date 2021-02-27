@@ -19,7 +19,7 @@ Endar Spire should be made completable in this release.
 - [x] GUI: loading screen progress
 - [ ] Performance: instanced particle rendering (done, but render order is broken)
 - [ ] GUI: character and item stats on equipment screen
-- [ ] GUI: 3D model and stats on character screen
+- [ ] GUI: stats on character screen
 - [ ] GUI: portrait and skill ranks on abilities screen
 - [ ] Scripting: implement all game object events
 - [ ] Scripting: implement all routines used on the Endar Spire
@@ -36,6 +36,7 @@ Endar Spire should be made completable in this release.
 - [ ] Body bags
 - [ ] Workbenches
 - [ ] Stealth
+- [ ] GUI: 3D model on character screen
 - [ ] GUI: confirm dialog
 - [ ] GUI: party inventory
 - [ ] GUI: journal
