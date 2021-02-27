@@ -15,9 +15,9 @@ Endar Spire should be made completable in this release.
 - [x] Graphics: animated alpha and self-illumination color
 - [x] Graphics: loading RLE TGA images
 - [x] Tools: JSON to GFF converter
-- [x] GUI: rendering of scroll bar thumb
+- [x] GUI: scroll bar thumb
+- [x] GUI: loading screen progress
 - [ ] Performance: instanced particle rendering (done, but render order is broken)
-- [ ] GUI: loading screen progress bar
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: portrait and skill ranks on abilities screen
