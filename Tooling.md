@@ -13,6 +13,8 @@ Extract a BIF file to a destination directory:
 
 `reone-tools --game GAME_DIR --extract BIF_PATH --dest DEST_DIR`
 
+**Note**: substitute `BIF_PATH` with an absolute path to a BIF file, and `GAME_DIR`/`DEST_DIR` with absolute paths to the game directory / destination directory respectively.
+
 Extract an ERF/RIM file to a destination directory:
 
 `reone-tools --extract FILE_PATH --dest DEST_DIR`
@@ -32,8 +34,6 @@ Convert a JSON file to GFF:
 Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
-
-**Note**: all paths must be absolute.
 
 ## Configuration
 
