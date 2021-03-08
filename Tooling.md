@@ -33,6 +33,8 @@ Convert a TPC image to TGA:
 
 `reone-tools --to-tga FILE_PATH`
 
+All paths must be absolute.
+
 ## Configuration
 
 Game and destination directories can be set from the configuration file named "reone-tools.cfg".
