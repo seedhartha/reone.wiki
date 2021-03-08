@@ -33,7 +33,7 @@ Convert a TPC image to TGA:
 
 `reone-tools --to-tga FILE_PATH`
 
-_Note: all paths must be absolute._
+_All paths must be absolute._
 
 ## Configuration
 
