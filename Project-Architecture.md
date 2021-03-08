@@ -40,7 +40,6 @@ Source code is organized into multiple modules, each module being on a different
 Experimental:
 
 - _libmp_ contains the networking subsystem and the multiplayer game logic
-- _libtor_ contains classes and functions that enable loading SWTOR assets
 
 ## Design Patterns <a name="design-patterns"></a>
 
