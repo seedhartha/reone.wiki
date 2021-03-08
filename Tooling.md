@@ -43,6 +43,6 @@ Use ERFEdit to extract, create and modify ERF and RIM archives.
 
 Use Kotor Tool to edit TLK files and compile NCS files.
 
-Use MDLops and KotORBlender to convert models to ASCII and import them into Blender.
+Use MDLops and [KotORBlender](https://github.com/seedhartha/kotorblender) to convert models to ASCII and import them into Blender.
 
 Use DeNCS to decompile NCS files.
