@@ -5,7 +5,7 @@ Features:
 * Inspecting and extracting BIF, ERF and RIM archives
 * Converting 2DA, GFF and TLK files to JSON
 * Converting JSON files to 2DA and GFF
-* Converting TPC images to TGA
+* Converting TPC images to TGA/TXI
 
 ## Usage
 
