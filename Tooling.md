@@ -29,7 +29,7 @@ Convert a JSON file to GFF:
 
 `reone-tools --to-gff FILE_PATH`
 
-Convert a TPC image to TGA:
+Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
 
