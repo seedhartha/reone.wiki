@@ -13,7 +13,7 @@ voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
 debug | debug log level (0-3) | 0
-debugch | debug channel mask | 15
+debugch | debug channel mask | 31
 logfile | log to file | 0
 
 ### Debug Channels
