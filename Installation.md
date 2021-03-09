@@ -40,7 +40,7 @@ Dependencies:
 * Install Clang or GCC
 * Install CMake
 * Install Xcode Developer tools and Homebrew
-* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg`
+* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets`
 * Create a *build* directory inside the project directory and cd into it
 * Generate Makefiles: `cmake ..`
 
