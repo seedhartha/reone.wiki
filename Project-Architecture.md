@@ -24,6 +24,7 @@ Source code is organized into multiple modules, each module being on a different
 
 - _reone_ is the main executable
 - _reone-tools_ is the tools executable
+- _launcher_ is the launcher executable
 
 ### Libraries <a name="libraries"></a>
 
