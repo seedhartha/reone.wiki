@@ -29,6 +29,6 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 
 - 1 - General
 - 2 - GUI
-- 4 - Scripting
+- 4 - Script
 - 8 - Conversation
 - 16 - Combat
