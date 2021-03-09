@@ -13,8 +13,15 @@ voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
 debug | debug log level (0-3) | 0
-debugch | debug channels mask | 15
+debugch | debug channel mask | 15
 logfile | log to file | 0
+
+### Debug Channels
+
+- 1 - general
+- 2 - GUI
+- 4 - combat
+- 8 - scripting
 
 ### Developer Mode
 
