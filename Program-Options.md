@@ -20,8 +20,9 @@ logfile | log to file | 0
 
 - 1 - general
 - 2 - GUI
-- 4 - combat
-- 8 - scripting
+- 4 - conversation
+- 8 - combat
+- 16 - scripting
 
 ### Developer Mode
 
