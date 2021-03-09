@@ -37,10 +37,6 @@ Source code is organized into multiple modules, each module being on a different
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
 
-Experimental:
-
-- _libmp_ contains the networking subsystem and the multiplayer game logic
-
 ## Design Patterns <a name="design-patterns"></a>
 
 `types.h` files contain constants and enums that are used globally and do not belong to a particular class.
