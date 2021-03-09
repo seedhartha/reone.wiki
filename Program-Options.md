@@ -18,11 +18,11 @@ logfile | log to file | 0
 
 ### Debug Channels
 
-- 1 - general
+- 1 - General
 - 2 - GUI
-- 4 - scripting
-- 8 - conversation
-- 16 - combat
+- 4 - Scripting
+- 8 - Conversation
+- 16 - Combat
 
 ### Developer Mode
 
