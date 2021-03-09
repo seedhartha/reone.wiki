@@ -41,7 +41,6 @@ Endar Spire should be made completable in this release.
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] GUI: messages
-- [ ] GUI: options
 - [ ] GUI: pulsating controls
 - [ ] GUI: map "fog of war"
 - [ ] GUI: loading screen hints
@@ -59,6 +58,7 @@ Endar Spire should be made completable in this release.
 - [ ] Minigames: Pazaak
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymesh
+- [ ] GUI: options
 
 ## Post 1.0 ideas
 
