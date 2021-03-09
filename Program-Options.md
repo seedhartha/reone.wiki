@@ -32,3 +32,5 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 4 - Script
 - 8 - Conversation
 - 16 - Combat
+
+**Note**: channels are combined with a bitwise AND, i.e. use 31 to toggle all channels (1 | 2 | 4 | 8 | 16).
