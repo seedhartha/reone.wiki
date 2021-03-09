@@ -16,14 +16,6 @@ debug | debug log level (0-3) | 0
 debugch | debug channel mask | 31
 logfile | log to file | 0
 
-### Debug Channels
-
-- 1 - General
-- 2 - GUI
-- 4 - Scripting
-- 8 - Conversation
-- 16 - Combat
-
 ### Developer Mode
 
 Developer mode facilitates debugging of the engine. Enabling developer mode has the following consequences:
@@ -32,3 +24,11 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - First person camera can be toggled using the V key
 - Game speed can be changed using "+" and "-" keys
 - Graphical features can be toggled using F1-F3
+
+### Debug Channels
+
+- 1 - General
+- 2 - GUI
+- 4 - Scripting
+- 8 - Conversation
+- 16 - Combat
