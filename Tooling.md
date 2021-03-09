@@ -39,7 +39,7 @@ Batch converting TPC images to TGA/TXI:
 
 `ls -1 *.tpc | xargs -I{} reone-tools --to-tga {}`
 
-**Note**: reone-tools must be in PATH.
+**Note**: directory containing reone-tools must be in the PATH.
 
 ## Configuration
 
