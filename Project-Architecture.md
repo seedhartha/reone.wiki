@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/modules_v1.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
@@ -51,13 +51,13 @@ File format handling is encapsulated in `*File` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/mainloop.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern. User input is handled exclusively during the _handle_ phase, and game logic execution - during the _update_ phase.
 
 ## Game Objects <a name="game-objects"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/objects.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/objects_v1.jpg)
 
 Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
@@ -87,7 +87,7 @@ Rendering passes are defined by `*RenderPipeline` classes.
 
 ### Models <a name="models"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/models.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/models_v1.jpg)
 
 Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
 
