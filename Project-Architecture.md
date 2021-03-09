@@ -20,12 +20,6 @@ Table of contents:
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
-### Executables <a name="executables"></a>
-
-- _reone_ is the main executable
-- _reone-tools_ is the tools executable
-- _launcher_ is the launcher executable
-
 ### Libraries <a name="libraries"></a>
 
 - _libgame_ contains the singleplayer and shared game logic
