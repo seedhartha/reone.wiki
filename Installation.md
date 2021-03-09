@@ -31,7 +31,7 @@ Dependencies:
 
 * Install Clang or GCC
 * Install CMake
-* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev`
+* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-dev`
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake ..`
 
