@@ -35,6 +35,12 @@ Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
 
+Batch converting TPC images to TGA/TXI:
+
+`ls -1 *.tpc | xargs -I{} reone-tools --to-tga {}`
+
+**Note**: reone-tools must be in PATH.
+
 ## Configuration
 
 Game and destination directories can be set from the configuration file named "reone-tools.cfg".
