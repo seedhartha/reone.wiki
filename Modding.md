@@ -1,2 +1,1 @@
-# Modding
-
+Physically based rendering requires additional data, not present with vanilla assets. reone has a mechanism for developers and modders to provide that data. In particular, metallic and roughness parameters can be defined per diffuse texture in a 2DA called "material". [This](https://raw.githubusercontent.com/seedhartha/reone/master/res/data/material.2da.json) file can be extended, converted to 2DA using reone-tools and put into the Override folder.
