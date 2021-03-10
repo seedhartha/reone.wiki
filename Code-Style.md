@@ -131,5 +131,3 @@ Group and arrange includes in the following order:
 3. Third-party libraries
 4. Project headers that are higher in the folder hierarchy
 5. Project headers that are lower in the folder hierarchy
-
-In header files, prefer forward declaration to includes.
