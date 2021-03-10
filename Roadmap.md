@@ -6,24 +6,13 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.16
+### Release 0.17
 
 Endar Spire should be made completable in this release.
 
-- [x] Graphics: lip sync
-- [x] Graphics: physically based rendering
-- [x] Graphics: animated alpha and self-illumination color
-- [x] Graphics: loading RLE TGA images
-- [x] Tools: JSON to GFF converter
-- [x] GUI: scroll bar thumb
-- [x] GUI: loading screen progress
-- [x] Performance: instanced particle rendering
-- [x] Launcher application
+- [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
-- [ ] GUI: stats on character screen
 - [ ] GUI: portrait and skill ranks on abilities screen
-- [ ] Scripting: implement all game object events
-- [ ] Scripting: implement all routines used on the Endar Spire
 
 ### Release 0.xx
 
@@ -37,7 +26,6 @@ Endar Spire should be made completable in this release.
 - [ ] Body bags
 - [ ] Workbenches
 - [ ] Stealth
-- [ ] GUI: 3D model on character screen
 - [ ] GUI: confirm dialog
 - [ ] GUI: party inventory
 - [ ] GUI: journal
