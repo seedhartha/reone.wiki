@@ -38,7 +38,7 @@ Source code is organized into multiple modules, each module being on a different
 
 Plurals denote classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
 
-File formats: reading is encapsulated in `*File*` classes, writing - in `*Writer*` classes.
+File formats: reading is encapsulated in `*File` classes, writing - in `*Writer` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
