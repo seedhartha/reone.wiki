@@ -18,6 +18,7 @@ Endar Spire should be made completable in this release.
 - [x] GUI: scroll bar thumb
 - [x] GUI: loading screen progress
 - [x] Performance: instanced particle rendering
+- [x] Launcher application
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: stats on character screen
 - [ ] GUI: portrait and skill ranks on abilities screen
