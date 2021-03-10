@@ -59,3 +59,4 @@ Endar Spire should be made completable in this release.
 
 - Replace deprecated FFmpeg calls with alternatives
 - Integrate libs3tc into librender
+- Use Boost.Process to create a child process in the launcher
