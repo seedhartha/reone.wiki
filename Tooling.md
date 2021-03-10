@@ -7,7 +7,7 @@ Features:
 * Converting JSON files to 2DA and GFF
 * Converting TPC images to TGA/TXI
 
-We recommend developers to extract all game archives to a separate directory and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
+We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
 
 ## Usage
 
