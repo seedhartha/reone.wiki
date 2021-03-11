@@ -23,8 +23,8 @@ Source code is organized into multiple modules, each module being on a different
 ### Libraries <a name="libraries"></a>
 
 - _libgame_ contains the game logic
-- _libgui_ contains the GUI subsystem
 - _libscene_ contains the scene management subsystem
+- _libgui_ contains the GUI subsystem
 - _libscript_ contains the scripting subsystem
 - _libvideo_ contains classes and functions that enable video playback
 - _librender_ contains the rendering subsystem
