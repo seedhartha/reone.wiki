@@ -34,11 +34,13 @@ Source code is organized into multiple modules, each module being on a different
 
 ## Design Patterns <a name="design-patterns"></a>
 
-`types.h` files contain constants, enums and typedefs that are used globally and do not belong to a particular class.
+`types.h` files contain constants, enums and typedefs that do not belong to a particular class.
 
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`, or structs that are used to group related bit flags.
+`*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
 
-File format handling is encapsulated in `*File` and `*Writer` classes.
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`, or structs that are used to group related bit flags together.
+
+File format handling is encapsulated in `*File` and `*Writer` classes, used for reading and writing respectively.
 
 ## Game Loop <a name="game-loop"></a>
 
