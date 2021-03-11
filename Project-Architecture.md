@@ -22,7 +22,7 @@ Source code is organized into multiple modules, each module being on a different
 
 ### Libraries <a name="libraries"></a>
 
-- _libgame_ contains the singleplayer and shared game logic
+- _libgame_ contains the game logic
 - _libgui_ contains the GUI subsystem
 - _libscene_ contains the scene management subsystem
 - _libscript_ contains the scripting subsystem
