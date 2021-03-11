@@ -6,6 +6,7 @@ Features:
 * Converting 2DA, GFF and TLK files to JSON
 * Converting JSON files to 2DA and GFF
 * Converting TPC images to TGA/TXI
+* Create RIM archives from directories
 
 We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
 
@@ -36,6 +37,10 @@ Convert a JSON file to GFF:
 Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
+
+Create a RIM archive from directory:
+
+`reone-tools --to-rim DIR`
 
 Batch converting TPC images to TGA/TXI:
 
