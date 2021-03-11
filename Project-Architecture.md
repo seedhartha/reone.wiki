@@ -26,7 +26,7 @@ Source code is organized into multiple modules, each module being on a different
 - _libscene_ contains the scene management subsystem
 - _libgui_ contains the GUI subsystem
 - _libscript_ contains the scripting subsystem
-- _libvideo_ contains classes and functions that enable video playback
+- _libvideo_ contains the video playback subsystem
 - _librender_ contains the rendering subsystem
 - _libaudio_ contains the audio subsystem
 - _libresource_ contains the resource management subsystem
