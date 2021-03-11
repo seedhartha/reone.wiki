@@ -40,7 +40,7 @@ Source code is organized into multiple modules, each module being on a different
 
 Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`, or structs that are used to group related bit flags together.
 
-File format handling is encapsulated in `*File` and `*Writer` classes, used for reading and writing respectively.
+File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
@@ -66,7 +66,7 @@ Getter functions in `Resources` return either raw data or generic structures, su
 
 ## Scripting <a name="scripting"></a>
 
-NCS scripts are loaded by `NcsFile`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
+NCS scripts are loaded by `NcsReader`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
 
 Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror the functions found in `nwscript.nss` files.
 
