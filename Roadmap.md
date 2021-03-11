@@ -10,6 +10,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 Endar Spire should be made completable in this release.
 
+- [ ] Replace Dijkstra pathfinding with A*
 - [ ] Fix combat with Sith reinforcements not being triggered in end_m01aa
 - [ ] Fix stuck animation of dead creatures
 - [ ] Fix camera collision detection artifacts
