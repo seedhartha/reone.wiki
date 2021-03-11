@@ -11,7 +11,6 @@ The intermediate goal is to implement only the main engine subsystems and game m
 Endar Spire should be made completable in this release.
 
 - [x] Fix combat with Sith reinforcements not being triggered in end_m01aa
-- [ ] Fix stuck animation of dead creatures
 - [ ] Fix camera collision detection artifacts
 - [ ] Use more accurate combat calculations based on creatures stats and equipment
 - [ ] GUI: 3D model and stats on character screen
