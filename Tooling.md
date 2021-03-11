@@ -54,7 +54,7 @@ Game and destination directories can be set from the configuration file named "r
 
 ## Other Resources
 
-Use ERFEdit to extract, create and modify ERF archives.
+Use ERFEdit to extract and create ERF archives.
 
 Use Kotor Tool to edit TLK files and compile NCS files.
 
