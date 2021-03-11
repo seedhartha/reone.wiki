@@ -36,7 +36,7 @@ Source code is organized into multiple modules, each module being on a different
 
 `types.h` files contain constants, enums and typedefs that are used globally and do not belong to a particular class.
 
-Plurals denote classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`, or structs that are used to group related bit flags.
 
 File format handling is encapsulated in `*File` and `*Writer` classes.
 
