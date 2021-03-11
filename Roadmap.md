@@ -23,6 +23,7 @@ Endar Spire should be made completable in this release.
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 - [ ] Encounters
 - [ ] Feats
+- [ ] Item Properties
 - [ ] Combat: grenades
 - [ ] Force Powers
 - [ ] Stores
