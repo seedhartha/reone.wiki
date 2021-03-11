@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules_v3.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/modules_v4.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
