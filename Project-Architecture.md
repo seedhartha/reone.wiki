@@ -34,11 +34,11 @@ Source code is organized into multiple modules, each module being on a different
 
 ## Design Patterns <a name="design-patterns"></a>
 
-`types.h` files contain constants and enums that are used globally and do not belong to a particular class.
+`types.h` files contain constants, enums and typedefs that are used globally and do not belong to a particular class.
 
 Plurals denote classes that load, cache and provide a particular type of entities, e.g. `Resources`, `Models`.
 
-File formats: reading is encapsulated in `*File` classes, writing - in `*Writer` classes.
+File format handling is encapsulated in `*File` and `*Writer` classes.
 
 ## Game Loop <a name="game-loop"></a>
 
