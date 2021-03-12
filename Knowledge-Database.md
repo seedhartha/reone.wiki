@@ -1,7 +1,7 @@
 General:
 
 - [Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
-- [Modern OpenGL](https://learnopengl.com/)
+- [LearnOpenGL](https://learnopengl.com/)
 
 Aurora Engine:
 
