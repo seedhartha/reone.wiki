@@ -42,6 +42,7 @@ Endar Spire should be made completable in this release.
 - [ ] Performance: room mesh merging
 - [ ] Performance: text render-to-texture
 - [ ] Performance: replace Dijkstra pathfinding with A*
+- [ ] Performance: use pregenerated AABB trees
 
 ### Release 1.0
 
