@@ -12,8 +12,6 @@ Endar Spire should be made completable in this release.
 
 - [x] Fix combat with Sith reinforcements not being triggered in end_m01aa
 - [x] Fix camera collision detection artifacts
-- [ ] Use more of "k_ai_master" for combat
-- [ ] Use more accurate combat calculations based on creatures stats and equipment
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: portrait and skill ranks on abilities screen
