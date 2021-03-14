@@ -43,7 +43,9 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
-### Release 1.xx
+## Post-1.0
+
+### Planned
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
@@ -56,7 +58,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Performance: room mesh merging
 - [ ] Performance: text render-to-texture
 
-## Ideas
+### Considered
 
 - Vanilla saved games support
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
