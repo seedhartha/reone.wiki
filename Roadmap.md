@@ -8,10 +8,8 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.16.1
 
-Endar Spire should be made completable in this release.
-
-- [x] Fix combat with Sith reinforcements not being triggered in end_m01aa
 - [x] Fix camera collision detection artifacts
+- [ ] Minor features, tweaks and fixes to make the Endar Spire completable
 
 ### Release 0.17
 
