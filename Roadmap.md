@@ -6,11 +6,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 
 ## Milestones
 
-### Release 0.16.1
-
-- [x] Fix camera collision detection artifacts
-- [x] Minor features, tweaks and fixes to make the Endar Spire completable
-
 ### Release 0.17
 
 - [ ] Rewrite combat to be based on "k_ai_master" script
