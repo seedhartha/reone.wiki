@@ -6,12 +6,15 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ## Milestones
 
-### Release 0.17
+### Release 0.16.1
 
 Endar Spire should be made completable in this release.
 
 - [x] Fix combat with Sith reinforcements not being triggered in end_m01aa
 - [x] Fix camera collision detection artifacts
+
+### Release 0.17
+
 - [ ] Rewrite combat to use k_ai_master script
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
