@@ -1,8 +1,8 @@
 Recreating a game engine as complex as KotORs is a challenging task, especially for a small number of individual contributors. Until a dedicated team of developers is formed around the project, it is important to set realistic goals, limiting the scope of the project as necessary.
 
-Currently, the end goal, aka version 1.0, is to enable the engine to run KotOR and TSL from beginning to end, with identical experience to the original games.
+The end goal is to enable the engine to run KotOR and TSL from beginning to end, with identical experience to the original games.
 
-The intermediate goal is to implement only the main engine subsystems and game mechanics, which would make the first game playable, but not full-featured or bug-free.
+The intermediate goal, aka version 1.0, is to implement most of the engine subsystems and game mechanics, to the point where the first game is completable, excluding the minigames.
 
 ## Milestones
 
@@ -13,12 +13,12 @@ The intermediate goal is to implement only the main engine subsystems and game m
 
 ### Release 0.17
 
-- [ ] Rewrite combat to use k_ai_master script
+- [ ] Rewrite combat to be based on "k_ai_master" script
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: portrait and skill ranks on abilities screen
 
-### Release 0.xx
+### Release 1.0
 
 - [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
 - [ ] Encounters
@@ -45,7 +45,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
-### Release 1.0
+### Release 1.*
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
@@ -56,7 +56,7 @@ The intermediate goal is to implement only the main engine subsystems and game m
 - [ ] Graphics: danglymesh
 - [ ] GUI: options
 
-## Post 1.0 ideas
+## Ideas
 
 - Vanilla saved games support
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
