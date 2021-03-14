@@ -12,10 +12,11 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
 - [ ] GUI: portrait and skill ranks on abilities screen
+- [ ] GUI: party inventory
+- [ ] Game saves
 
 ### Release 1.0
 
-- [ ] Game saves
 - [ ] Encounters
 - [ ] Feats
 - [ ] Item properties
@@ -27,7 +28,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Workbenches
 - [ ] Stealth
 - [ ] GUI: confirm dialog
-- [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: pulsating controls
