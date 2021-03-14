@@ -20,11 +20,11 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 
 ### Release 1.0
 
-- [ ] Game saves: screenshots, synchronizing variables, game objects, etc.
+- [ ] Game saves
 - [ ] Encounters
 - [ ] Feats
 - [ ] Item properties
-- [ ] Combat: grenades
+- [ ] Grenades
 - [ ] Force Powers
 - [ ] Stores
 - [ ] Mines
@@ -40,8 +40,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] GUI: loading screen hints
 - [ ] Graphics: grass
 - [ ] Graphics: decals
-- [ ] Performance: room mesh merging
-- [ ] Performance: text render-to-texture
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
@@ -55,6 +53,8 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymesh
 - [ ] GUI: options
+- [ ] Performance: room mesh merging
+- [ ] Performance: text render-to-texture
 
 ## Ideas
 
