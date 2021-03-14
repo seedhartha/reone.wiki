@@ -45,7 +45,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
-### Release 1.*
+### Release 1.xx
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
