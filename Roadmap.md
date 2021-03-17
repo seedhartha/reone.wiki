@@ -8,6 +8,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 
 ### Release 0.17
 
+- [ ] Performance: instanced text rendering
 - [ ] Rewrite combat to be based on "k_ai_master" script
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
