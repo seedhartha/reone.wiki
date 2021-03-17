@@ -51,7 +51,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Graphics: danglymesh
 - [ ] GUI: options
 - [ ] Performance: room mesh merging
-- [ ] Performance: text render-to-texture
 
 ### Considered
 
