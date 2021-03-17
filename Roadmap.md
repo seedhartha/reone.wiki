@@ -50,7 +50,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymesh
 - [ ] GUI: options
-- [ ] Performance: room mesh merging
+- [ ] Performance: static geometry batching
 
 ### Considered
 
