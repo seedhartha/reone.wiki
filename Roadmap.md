@@ -36,6 +36,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] GUI: map "fog of war"
 - [ ] GUI: loading screen hints
 - [ ] Graphics: decals
+- [ ] Graphics: lens flares
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
@@ -48,7 +49,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
-- [ ] Graphics: lens flares
 - [ ] Graphics: danglymesh
 - [ ] GUI: options
 - [ ] Performance: static geometry batching
