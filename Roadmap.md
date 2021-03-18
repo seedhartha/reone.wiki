@@ -9,6 +9,7 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 ### Release 0.17
 
 - [x] Performance: instanced text rendering
+- [ ] Graphics: grass
 - [ ] Rewrite combat to be based on "k_ai_master" script
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
@@ -34,7 +35,6 @@ The intermediate goal, aka version 1.0, is to implement most of the engine subsy
 - [ ] GUI: pulsating controls
 - [ ] GUI: map "fog of war"
 - [ ] GUI: loading screen hints
-- [ ] Graphics: grass
 - [ ] Graphics: decals
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
