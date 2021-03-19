@@ -10,6 +10,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 - [x] Performance: instanced text rendering
 - [x] Graphics: grass
+- [ ] Graphics: lens flares
 - [ ] Rewrite combat to be based on "k_ai_master" script
 - [ ] GUI: 3D model and stats on character screen
 - [ ] GUI: character and item stats on equipment screen
@@ -37,7 +38,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] GUI: map "fog of war"
 - [ ] GUI: loading screen hints
 - [ ] Graphics: decals
-- [ ] Graphics: lens flares
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
