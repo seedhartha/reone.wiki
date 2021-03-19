@@ -1,6 +1,6 @@
 Recreating a game engine as complex as KotORs is a challenging task, especially for a small number of individual contributors. Until a dedicated team of developers is formed around the project, it is important to set realistic goals, limiting the scope of the project as necessary.
 
-The end goal is to enable the engine to run KotOR and TSL from beginning to end, with identical experience to the original games.
+The end goal is to enable the engine to run KotOR and TSL from beginning to end, with identical or better experience than the original games.
 
 The intermediate goal, aka version 1.0, is to implement most of the engine subsystems and game mechanics, to the point where the first game is completable, excluding the minigames.
 
