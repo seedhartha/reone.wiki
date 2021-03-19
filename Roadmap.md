@@ -19,6 +19,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 1.0
 
+- [ ] Creature perception
 - [ ] Encounters
 - [ ] Feats
 - [ ] Item properties
