@@ -10,6 +10,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 - [x] Performance: instanced text rendering
 - [x] Graphics: grass
+- [x] ERF/MOD writer
 - [ ] Creature perception
 - [ ] Rewrite combat to be based on "k_ai_master" script
 - [ ] GUI: 3D model and stats on character screen
