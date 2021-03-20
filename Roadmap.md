@@ -58,7 +58,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 - Vanilla saved games support
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
-- Custom games support (requires de-hardcoding)
+- Real-time combat
 
 ## Technical Debt
 
