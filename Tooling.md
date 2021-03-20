@@ -2,11 +2,12 @@ reone comes with a separate executable, containing a number of tools for inspect
 
 Features:
 
-* Inspecting and extracting BIF, ERF and RIM archives
-* Converting 2DA, GFF and TLK files to JSON
-* Converting JSON files to 2DA and GFF
-* Converting TPC images to TGA/TXI
+* Inspect and extract BIF, ERF and RIM archives
+* Convert 2DA, GFF and TLK files to JSON
+* Convert JSON files to 2DA and GFF
+* Convert TPC images to TGA/TXI
 * Create RIM archives from directories
+* Create ERF/MOD archives from directories
 
 We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
 
@@ -41,6 +42,14 @@ Convert a TPC image to TGA/TXI:
 Create a RIM archive from directory:
 
 `reone-tools --to-rim DIR`
+
+Create an ERF archive from directory:
+
+`reone-tools --to-erf DIR`
+
+Create a MOD archive from directory:
+
+`reone-tools --to-mod DIR`
 
 Batch converting TPC images to TGA/TXI:
 
