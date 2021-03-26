@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules_v4.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/modules_v5.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
@@ -24,6 +24,7 @@ Source code is organized into multiple modules, each module being on a different
 
 - _libgame_ contains the game logic
 - _libscene_ contains the scene management subsystem
+- _libd20_ contains the D20 System implementation
 - _libgui_ contains the GUI subsystem
 - _libscript_ contains the scripting subsystem
 - _libvideo_ contains the video playback subsystem
