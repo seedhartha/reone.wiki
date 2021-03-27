@@ -21,15 +21,15 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 1.0
 
-- [ ] Game Difficulty
+- [ ] Game difficulty
 - [ ] Feats
-- [ ] Item Properties
+- [ ] Item properties
 - [ ] Force Powers
 - [ ] Grenades
-- [ ] Listening Patterns
+- [ ] Listening patterns
 - [ ] Stores
 - [ ] Mines
-- [ ] Body Bags
+- [ ] Body bags
 - [ ] Workbenches
 - [ ] Stealth
 - [ ] GUI: confirm dialog
