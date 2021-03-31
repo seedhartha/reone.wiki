@@ -8,6 +8,7 @@ Features:
 * Convert TPC images to TGA/TXI
 * Create RIM archives from directories
 * Create ERF/MOD archives from directories
+* Convert ASCII PTH files (KotorBlender) to PTH
 
 We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
 
@@ -50,6 +51,10 @@ Create an ERF archive from directory:
 Create a MOD archive from directory:
 
 `reone-tools --to-mod DIR`
+
+Convert an ASCII PTH file to PTH:
+
+`reone-tools --to-pth FILE_PATH`
 
 Batch converting TPC images to TGA/TXI:
 
