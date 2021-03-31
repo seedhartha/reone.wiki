@@ -8,7 +8,7 @@ Features:
 * Convert TPC images to TGA/TXI
 * Create RIM archives from directories
 * Create ERF/MOD archives from directories
-* Convert ASCII PTH files (KotorBlender) to PTH
+* Convert ASCII PTH files to binary PTH (KotorBlender)
 
 We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
 
