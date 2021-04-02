@@ -72,10 +72,8 @@ Game and destination directories can be set from the configuration file named "r
 
 ## Other Resources
 
-Use ERFEdit to extract and create ERF archives.
-
 Use Kotor Tool to edit TLK files and compile NCS files.
 
-Use MDLops and [KotORBlender](https://github.com/seedhartha/kotorblender) to convert models to ASCII and import them into Blender.
+Use MDLops/MDLedit and [KotORBlender](https://github.com/seedhartha/kotorblender) to convert models to ASCII and import them into Blender.
 
 Use DeNCS to decompile NCS files.
