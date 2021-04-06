@@ -6,7 +6,6 @@ Table of contents:
 2. [Design Patterns](#design-patterns)
 3. [Game Loop](#game-loop)
 4. [Game Objects](#game-objects)
-    1. [Blueprints](#blueprints)
 5. [Resource Management](#resource-management)
 6. [Scripting](#scripting)
 7. [Graphics](#graphics)
