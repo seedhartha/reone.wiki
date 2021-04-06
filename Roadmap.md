@@ -70,3 +70,4 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - Use Boost.Process to create a child process in the launcher
 - Move local variable storage from Game into ScriptObject
 - Move RunScriptVar from Game into ExecutionContext
+- In GUI classes bind controls at startup (?)
