@@ -21,26 +21,31 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 1.0
 
-- [ ] Encounters
 - [ ] Game difficulty
-- [ ] Feats
+- [ ] Encounters
 - [ ] Item properties
+- [ ] Feats
 - [ ] Force Powers
 - [ ] Grenades
-- [ ] Listening patterns
 - [ ] Stores
 - [ ] Mines
-- [ ] Body bags
 - [ ] Workbenches
 - [ ] Stealth
+- [ ] Body bags
+- [ ] Footsteps: particles, sounds
+- [ ] Listening patterns
 - [ ] GUI: confirm dialog
 - [ ] GUI: journal
 - [ ] GUI: messages
+- [ ] GUI: options
 - [ ] GUI: pulsating controls
-- [ ] GUI: map "fog of war"
 - [ ] GUI: loading screen hints
+- [ ] GUI: map "fog of war"
+- [ ] Graphics: lens flares
+- [ ] Graphics: danglymesh
 - [ ] Graphics: decals
 - [ ] Performance: replace Dijkstra pathfinding with A*
+- [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
 ## Post-1.0
@@ -52,10 +57,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
-- [ ] Graphics: lens flares
-- [ ] Graphics: danglymesh
-- [ ] GUI: options
-- [ ] Performance: static geometry batching
 
 ### Considered
 
