@@ -22,7 +22,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 ### Release 1.0
 
 - [ ] Critical threat
-- [ ] Dual wielding penalties
+- [ ] Dual wielding
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Item properties
