@@ -21,6 +21,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 1.0
 
+- [ ] Critical threat
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Item properties
