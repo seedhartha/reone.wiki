@@ -43,7 +43,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
-- [ ] Graphics: danglymesh
+- [ ] Graphics: danglymeshes
 - [ ] Graphics: decals
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
