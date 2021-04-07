@@ -15,7 +15,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Rewrite combat to be driven by "k_ai_master" script
 - [x] GUI: 3D model and stats on character screen
 - [x] GUI: character and item stats on equipment screen
-- [ ] GUI: portrait and skill ranks on abilities screen
 - [ ] GUI: party inventory
 - [ ] Game saves
 
