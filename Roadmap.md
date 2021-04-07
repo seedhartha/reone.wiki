@@ -12,7 +12,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: grass
 - [x] ERF/MOD writer
 - [x] Creature perception
-- [x] Rewrite combat to be driven by "k_ai_master" script
+- [x] Rewrite combat to be driven by the AI script
 - [x] GUI: 3D model and stats on character screen
 - [x] GUI: character and item stats on equipment screen
 - [ ] GUI: party inventory
