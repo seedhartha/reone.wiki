@@ -41,6 +41,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
+- [ ] Graphics: lighting particles
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymesh
 - [ ] Graphics: decals
