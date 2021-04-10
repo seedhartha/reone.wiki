@@ -16,6 +16,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] GUI: 3D model and stats on character screen
 - [x] GUI: character and item stats on equipment screen
 - [x] JSON to TLK converter
+- [x] Tool to "unwrap" audio files
 - [ ] GUI: party inventory
 - [ ] Game saves
 
