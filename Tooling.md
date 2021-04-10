@@ -76,8 +76,6 @@ Game and destination directories can be set from the configuration file named "r
 
 ## Other Resources
 
-Use Kotor Tool to edit TLK files and compile NCS files.
+Use DeNCS to decompile NCS files and Kotor Tool to compile them from NSS.
 
-Use MDLops/MDLedit and [KotORBlender](https://github.com/seedhartha/kotorblender) to convert models to ASCII and import them into Blender.
-
-Use DeNCS to decompile NCS files.
+Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL models.
