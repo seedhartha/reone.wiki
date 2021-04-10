@@ -6,7 +6,7 @@ Features:
 * Convert 2DA, GFF and TLK files to JSON
 * Convert JSON files to 2DA, GFF and TLK
 * Convert TPC images to TGA/TXI
-* Unwrap audio files (WAV to MP3 and MP3 to WAV)
+* Unwrap audio files (WAV to MP3 or MP3 to WAV)
 * Create RIM archives from directories
 * Create ERF/MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
@@ -44,6 +44,10 @@ Convert a JSON file to TLK:
 Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
+
+Unwrap an audio file (WAV to MP3 or MP3 to WAV):
+
+`reone-tools --unwrap FILE_PATH`
 
 Create a RIM archive from directory:
 
