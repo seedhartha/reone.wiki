@@ -15,6 +15,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Rewrite combat to be driven by the AI script
 - [x] GUI: 3D model and stats on character screen
 - [x] GUI: character and item stats on equipment screen
+- [x] JSON to TLK converter
 - [ ] GUI: party inventory
 - [ ] Game saves
 
