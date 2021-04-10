@@ -6,6 +6,7 @@ Features:
 * Convert 2DA, GFF and TLK files to JSON
 * Convert JSON files to 2DA, GFF and TLK
 * Convert TPC images to TGA/TXI
+* Unwrap audio files (WAV to MP3 and MP3 to WAV)
 * Create RIM archives from directories
 * Create ERF/MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
