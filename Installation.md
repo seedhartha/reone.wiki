@@ -5,6 +5,7 @@ Requirements:
 Dependencies:
 * [Boost](https://www.boost.org/) ≥ 1.65
     * algorithm
+    * endian
     * filesystem
     * format
     * iostreams
