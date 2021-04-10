@@ -4,7 +4,7 @@ Features:
 
 * Inspect and extract BIF, ERF and RIM archives
 * Convert 2DA, GFF and TLK files to JSON
-* Convert JSON files to 2DA and GFF
+* Convert JSON files to 2DA, GFF and TLK
 * Convert TPC images to TGA/TXI
 * Create RIM archives from directories
 * Create ERF/MOD archives from directories
@@ -35,6 +35,10 @@ Convert a JSON file to 2DA:
 Convert a JSON file to GFF:
 
 `reone-tools --to-gff FILE_PATH`
+
+Convert a JSON file to TLK:
+
+`reone-tools --to-tlk FILE_PATH`
 
 Convert a TPC image to TGA/TXI:
 
