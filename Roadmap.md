@@ -35,10 +35,10 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
+- [ ] Graphics: fog
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymeshes
-- [ ] Graphics: decals
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
