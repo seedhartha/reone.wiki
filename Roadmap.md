@@ -8,14 +8,14 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.18
 
+- [ ] Encounters
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
+- [ ] Combat: dual wielding: second attack, penalties
+- [ ] Combat: critical threat
 
 ### Release 1.0
 
-- [ ] Critical threat
-- [ ] Dual wielding: second attack, penalties
 - [ ] Game difficulty
-- [ ] Encounters
 - [ ] Item properties
 - [ ] Feats
 - [ ] Force Powers
