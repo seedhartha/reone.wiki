@@ -6,21 +6,12 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
-### Release 0.17
+### Release 0.18
 
-- [x] Performance: instanced text rendering
-- [x] Graphics: grass
-- [x] ERF/MOD writer
-- [x] Creature perception
-- [x] Rewrite combat to be driven by the AI script
-- [x] GUI: 3D model and stats on character screen
-- [x] GUI: character and item stats on equipment screen
-- [x] JSON to TLK converter
-- [x] Tool to unwrap audio files
+- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
 ### Release 1.0
 
-- [ ] Game saves
 - [ ] Critical threat
 - [ ] Dual wielding: second attack, penalties
 - [ ] Game difficulty
