@@ -61,6 +61,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Technical Debt
 
+- Consider replacing singletons with dependency injection
+- Integrate libtga and libs3tc into librender
 - Replace deprecated FFmpeg calls with alternatives
-- Integrate libs3tc into librender
 - Use Boost.Process to create a child process in the launcher
