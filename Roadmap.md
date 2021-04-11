@@ -12,6 +12,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
+- [ ] GUI: party inventory
 
 ### Release 1.0
 
@@ -27,7 +28,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] Body bags
 - [ ] Footsteps: particles, sounds
 - [ ] Listening patterns
-- [ ] GUI: party inventory
 - [ ] GUI: confirm dialog
 - [ ] GUI: journal
 - [ ] GUI: messages
