@@ -17,7 +17,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] GUI: character and item stats on equipment screen
 - [x] JSON to TLK converter
 - [x] Tool to unwrap audio files
-- [ ] GUI: party inventory
 - [ ] Game saves
 
 ### Release 1.0
@@ -37,6 +36,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] Body bags
 - [ ] Footsteps: particles, sounds
 - [ ] Listening patterns
+- [ ] GUI: party inventory
 - [ ] GUI: confirm dialog
 - [ ] GUI: journal
 - [ ] GUI: messages
