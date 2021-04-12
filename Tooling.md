@@ -72,7 +72,7 @@ Convert a binary PTH file to ASCII:
 
 `reone-tools --to-ascii FILE_PATH`
 
-Batch converting TPC images to TGA/TXI:
+Batch convert TPC images to TGA/TXI:
 
 `@(Get-ChildItem -Filter *.tpc) | %{&"reone-tools" --to-tga $_.name}` (PowerShell)
 
