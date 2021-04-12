@@ -91,4 +91,4 @@ Game and destination directories can be set from the configuration file named "r
 
 Use DeNCS to decompile NCS files and Kotor Tool to compile them from NSS.
 
-Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL models.
+Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL, LYT and PTH files.
