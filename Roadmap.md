@@ -16,6 +16,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 1.0
 
+ETA: Q4 2021
+
 - [ ] Game difficulty
 - [ ] Item properties
 - [ ] Feats
