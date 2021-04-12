@@ -71,7 +71,7 @@ Convert a binary PTH file to ASCII:
 
 Batch converting TPC images to TGA/TXI:
 
-@(get-childitem) | %{&"reone-tools" --to-json $_.name} (PowerShell)
+`@(get-childitem) | %{&"reone-tools" --to-json $_.name}` (PowerShell)
 
 `ls *.tpc | xargs -I{} reone-tools --to-tga {}` (Unix shell)
 
