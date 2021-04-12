@@ -73,7 +73,7 @@ Batch converting TPC images to TGA/TXI:
 
 `ls *.tpc | xargs -I{} reone-tools --to-tga {}`
 
-**Note**: this is using a Unix shell. Same principle applies to batch processing 2DA, GFF, models, scripts, etc.
+**Note**: this is using a Unix shell. Same principle applies to batch processing 2DA, GFF, etc.
 
 ## Configuration
 
