@@ -10,10 +10,6 @@ Features:
 * Create RIM, ERF and MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
 
-We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract_resources.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
-
-`python extract_resources.py`
-
 ## Usage
 
 Start with adding the reone-tools directory to the system path:
@@ -84,12 +80,18 @@ Batch converting TPC images to TGA/TXI:
 
 **Note**: same principle applies to batch processing 2DA, GFF, etc.
 
+## Automation
+
+We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract_resources.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
+
+`python extract_resources.py`
+
 ## Configuration
 
 Game and destination directories can be set from the configuration file named "reone-tools.cfg".
 
 ## Other Resources
 
-Use DeNCS to decompile NCS files and Kotor Tool to compile them from NSS.
+Use nwnnsscomp to disassemble NCS files, DeNCS to decompile and Kotor Tool to compile them.
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL, LYT and PTH files.
