@@ -7,8 +7,7 @@ Features:
 * Convert JSON files to 2DA, GFF and TLK
 * Convert TPC images to TGA/TXI
 * Unwrap audio files (WAV and MP3)
-* Create RIM archives from directories
-* Create ERF/MOD archives from directories
+* Create RIM, ERF and MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
 
 We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI and etc.
