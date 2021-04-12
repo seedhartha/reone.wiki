@@ -11,15 +11,20 @@ Features:
 * Create ERF/MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
 
-We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI, NCS to NSS and etc.
+We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI and etc.
 
 ## Usage
+
+Start with adding the reone-tools directory to the system path:
+
+`$env:PATH+="TOOLS_DIR"` (PowerShell)
+`export PATH=$PATH:TOOLS_DIR` (Unix shell)
+
+**Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
 Extract a BIF file to a destination directory:
 
 `reone-tools --game GAME_DIR --extract BIF_PATH --dest DEST_DIR`
-
-**Note**: substitute `BIF_PATH` with an absolute path to a BIF file, and `GAME_DIR`/`DEST_DIR` with an absolute path to the game directory / destination directory respectively.
 
 Extract an ERF/RIM file to a destination directory:
 
