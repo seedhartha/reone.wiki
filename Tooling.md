@@ -18,6 +18,7 @@ We recommend developers to extract all game archives to a separate directory, an
 Start with adding the reone-tools directory to the system path:
 
 `$env:PATH+="TOOLS_DIR"` (PowerShell)
+
 `export PATH=$PATH:TOOLS_DIR` (Unix shell)
 
 **Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
