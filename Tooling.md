@@ -71,7 +71,7 @@ Convert a binary PTH file to ASCII:
 
 Batch converting TPC images to TGA/TXI:
 
-`ls -1 *.tpc | xargs -I{} reone-tools --to-tga {}`
+`ls *.tpc | xargs -I{} reone-tools --to-tga {}`
 
 **Note**: this is using a Unix shell. Same principle applies to batch processing 2DA, GFF, models, scripts, etc.
 
