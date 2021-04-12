@@ -20,8 +20,6 @@ Prefer to use `using namespace` in source files, never use them in header files.
 
 Prefer smart pointers to raw pointers.
 
-Prefer unit testing to manual testing.
-
 ## Naming <a name="naming"></a>
 
 Use Pascal case for class names, e.g. `FooBar`.
