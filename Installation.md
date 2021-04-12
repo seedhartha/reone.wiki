@@ -48,3 +48,11 @@ Dependencies:
 ### openSUSE
 
 Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
+
+### Fedora
+
+* Install Clang or GCC
+* Install CMake
+* Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
+* Create a *build* directory inside the project directory and *cd* into it
+* Generate Makefiles: `cmake ..`
