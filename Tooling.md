@@ -10,7 +10,9 @@ Features:
 * Create RIM, ERF and MOD archives from directories
 * Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
 
-We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL to ASCII, TPC to TGA/TXI and etc.
+We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract_resources.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
+
+`python extract_resources.py`
 
 ## Usage
 
