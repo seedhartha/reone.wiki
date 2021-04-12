@@ -82,7 +82,7 @@ Batch converting TPC images to TGA/TXI:
 
 ## Automation
 
-We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract_resources.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
+We recommend developers to extract all game archives to a separate directory, and batch convert assets to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI, NCS to PCODE/NCS and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract_resources.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
 
 `python extract_resources.py`
 
