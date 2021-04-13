@@ -37,7 +37,7 @@ Source code is organized into multiple modules, each module being on a different
 
 `*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
 
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`, or structs that are used to group related properties together.
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. These classes are typically singletons.
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
