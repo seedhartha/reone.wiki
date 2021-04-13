@@ -10,14 +10,14 @@ Dependencies:
     * format
     * iostreams
     * program_options
-    * property_tree (optional)
+    * property_tree (tools only)
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
 * [GLEW](http://glew.sourceforge.net/)
 * [OpenAL](https://github.com/kcat/openal-soft)
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
-* [wxWidgets](https://www.wxwidgets.org/downloads/) (optional)
+* [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher only)
 
 ## Windows
 
