@@ -45,7 +45,7 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 ![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
 
-Main game loop follows a typical "handle input, update, render" pattern. User input is handled exclusively during the _handle_ phase, and game logic execution - during the _update_ phase.
+Main game loop follows a typical "handle input, update, render" pattern.
 
 ## Game Objects <a name="game-objects"></a>
 
