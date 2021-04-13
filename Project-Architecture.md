@@ -51,9 +51,7 @@ Main game loop follows a typical "handle input, update, render" pattern.
 
 ![](https://github.com/seedhartha/reone/raw/master/images/objects_v1.jpg)
 
-Game objects are entities that fill the game world. All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
-
-Game objects are instantiated from blueprints (aka templates).
+All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them. Game objects are instantiated from blueprints (aka templates).
 
 ## Resource Management <a name="resource-management"></a>
 
