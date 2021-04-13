@@ -28,13 +28,27 @@ Dependencies:
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
-### Debian / Ubuntu
+### Linux
+
+Debian / Ubuntu:
 
 * Install Clang or GCC
 * Install CMake
 * Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-dev`
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake ..`
+
+Fedora:
+
+* Install Clang or GCC
+* Install CMake
+* Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
+* Create a *build* directory inside the project directory and *cd* into it
+* Generate Makefiles: `cmake ..`
+
+openSUSE:
+
+Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
 
 ### MacOS
 
@@ -43,16 +57,4 @@ Dependencies:
 * Install Xcode Developer tools and Homebrew
 * Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets`
 * Create a *build* directory inside the project directory and cd into it
-* Generate Makefiles: `cmake ..`
-
-### openSUSE
-
-Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
-
-### Fedora
-
-* Install Clang or GCC
-* Install CMake
-* Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
-* Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake ..`
