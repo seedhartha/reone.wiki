@@ -19,7 +19,7 @@ Dependencies:
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
 * [wxWidgets](https://www.wxwidgets.org/downloads/) (optional)
 
-### Windows
+## Windows
 
 * Install Visual Studio 2019
 * Install CMake
@@ -28,9 +28,9 @@ Dependencies:
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
-### Linux
+## Linux
 
-Debian / Ubuntu:
+### Debian / Ubuntu
 
 * Install Clang or GCC
 * Install CMake
@@ -38,7 +38,7 @@ Debian / Ubuntu:
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake ..`
 
-Fedora:
+### Fedora
 
 * Install Clang or GCC
 * Install CMake
@@ -46,11 +46,11 @@ Fedora:
 * Create a *build* directory inside the project directory and *cd* into it
 * Generate Makefiles: `cmake ..`
 
-openSUSE:
+### openSUSE
 
 Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
 
-### MacOS
+## MacOS
 
 * Install Clang or GCC
 * Install CMake
