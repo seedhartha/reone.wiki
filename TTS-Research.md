@@ -9,8 +9,10 @@
 1. Follow setup instructions from https://github.com/NVIDIA/flowtron
 2. Downgrade numba to 0.48: `pip install numba==0.48`
 3. Install tensorboard: `pip install tensorboard`
-4. Download [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view) model and place it under `flowtron/models`
-5. Download [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view) model and place it under `flowtron/models`
+4. Download pre-trained models and place them under `flowtron/models`:
+    1. [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view)
+    2. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
+    3. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
 6. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) to Flowtron
 
 ## Inference
@@ -19,7 +21,7 @@
 
 **Notes**:
 
-- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_2000`)
+- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_2000`)
 - Set sigma to a higher value to increase the voice variety
 
 Resulting WAV file will be saved into the `flowtron/results` directory.
@@ -28,7 +30,7 @@ Resulting WAV file will be saved into the `flowtron/results` directory.
 
 **Note**: this will only work on Windows at the moment
 
-1. Extract resources to a separate directory and convert TLK and DLG files to JSON using `scripts/extract.py`
+1. Extract resources to a separate directory and convert TLK files to JSON using `scripts/extract.py`
 2. Extract voice files of a particular NPC from streamwaves/streamvoice:
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
