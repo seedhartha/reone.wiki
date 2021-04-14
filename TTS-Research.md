@@ -10,7 +10,7 @@
 
 ## Training
 
-- Extract resources to a separate directory and convert TLK and DLG files to JSON using `scripts/extract.py`.
+- Extract resources to a separate directory and convert TLK and DLG files to JSON using `scripts/extract.py`
 - Extract voice files of a particular NPC from streamwaves/streamvoice:
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
