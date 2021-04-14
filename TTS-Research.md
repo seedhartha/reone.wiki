@@ -30,4 +30,5 @@
 6. Place generate filelists under flowtron/filelists
 7. Edit flowtron/config.json:
     1. Change `train_config.batch_size` to a lower number depending on your GPU power
-    2. Change `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+    2. Change `train_config.warmstart_checkpoint_path` to models/flowtron_ljs.pt
+    3. Change `data_config.training_files` and `data_config.validation_files` to point to generated filelists
