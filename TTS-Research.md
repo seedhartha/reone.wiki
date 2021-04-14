@@ -22,7 +22,7 @@
 **Notes**:
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_10000`)
-- Set sigma (`-s`) to a higher value to increase variety of the voice
+- Sigma parameter (`-s`) controls speech variation
 - Resulting WAV file will be saved under the `flowtron/results` directory
 
 ## Training
