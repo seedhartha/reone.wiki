@@ -10,7 +10,8 @@
 
 ## Training
 
-Extract all NPC audio files from streamwaves/streamvoice:
+- Extract resources to a separate directory using `scripts/extract.py`.
+- Extract all NPC audio files from streamwaves/streamvoice:
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
 
