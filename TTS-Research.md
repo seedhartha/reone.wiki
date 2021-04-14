@@ -21,7 +21,7 @@
 
 **Notes**:
 
-- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_2000`)
+- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_10000`)
 - Set sigma to a higher value to increase the voice variety
 
 Resulting WAV file will be saved into the `flowtron/results` directory.
