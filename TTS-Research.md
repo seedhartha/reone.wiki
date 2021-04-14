@@ -16,7 +16,7 @@
 
 `python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0`
 
-**Note**: MODEL_PATH is a path to either a downloaded model (e.g., models/flowtron_libritts2p3k.pt), or the model you've trained (e.g., outdir/model_2000).
+**Note**: MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_2000`).
 
 ## Training
 
@@ -35,6 +35,7 @@
 5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
 6. Place generated filelists under `flowtron/filelists`
 7. Edit `flowtron/config.json`:
+    1. Set `train_config.output_directory` to the directory in which you want trained models to be saved
     1. Set `train_config.batch_size` to a lower number depending on your GPU power
     2. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
 8. Fine-tune the model: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
