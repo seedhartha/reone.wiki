@@ -1,6 +1,10 @@
+## Requirements
+
+- Python 3.8
+- Audacity
+
 ## Setup
 
-- Install Python 3.8
 - Follow setup instructions from https://github.com/NVIDIA/flowtron
 - Downgrade numba to 0.48: `pip install numba==0.48`
 - Install tensorboard: `pip install tensorboard`
@@ -17,3 +21,6 @@
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
 
+- "Unwrap" voice files using reone-tools:
+
+`@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}`
