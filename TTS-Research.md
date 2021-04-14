@@ -28,7 +28,7 @@
 ## Training
 
 1. Prepare the data (KotOR):
-    1. Extract resources to a separate directory and convert TLK files to JSON using `scripts/extract.py`
+    1. Extract resources to a separate directory and convert DLG and TLK files to JSON using `scripts/extract.py`
     2. Extract voice files of a particular NPC from streamwaves/streamvoice: `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
     3. Unwrap voice files using reone-tools: `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}` (PowerShell)
     4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
