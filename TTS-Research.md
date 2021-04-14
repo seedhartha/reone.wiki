@@ -28,8 +28,6 @@ Resulting WAV file will be saved into the `flowtron/results` directory.
 
 ## Training
 
-**Note**: this will only work on Windows at the moment
-
 1. Extract resources to a separate directory and convert TLK files to JSON using `scripts/extract.py`
 2. Extract voice files of a particular NPC from streamwaves/streamvoice:
 
@@ -37,7 +35,7 @@ Resulting WAV file will be saved into the `flowtron/results` directory.
 
 3. Unwrap voice files using reone-tools:
 
-`@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}`
+`@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}` (PowerShell)
 
 4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
 5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
@@ -49,3 +47,8 @@ Resulting WAV file will be saved into the `flowtron/results` directory.
 8. Train or fine-tune the model:
     1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
     2. Training: `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+
+**Notes**:
+
+- Steps 1-5 are only relevant when training using KotOR voices
+- This guide is only for Windows users - Unix users are on their own
