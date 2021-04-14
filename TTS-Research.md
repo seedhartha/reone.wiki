@@ -42,6 +42,8 @@ Resulting WAV file will be saved into the `flowtron/results` directory.
 6. Place generated filelists under `flowtron/filelists`
 7. Edit `flowtron/config.json`:
     1. Set `train_config.output_directory` to the directory in which to save trained models
-    1. Set `train_config.batch_size` to a lower number depending on your GPU power
-    2. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
-8. Fine-tune the model: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+    2. Set `train_config.batch_size` to a lower number depending on your GPU power
+    3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+8. Train (male voice) or fine-tune the model (female voice):
+    1. `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+    2. `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
