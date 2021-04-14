@@ -29,4 +29,5 @@
 5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
 6. Place generate filelists under flowtron/filelists
 7. Edit flowtron/config.json:
-    1. Change `train_config.batch_size` to a lower number depending on your GPU
+    1. Change `train_config.batch_size` to a lower number depending on your GPU power
+    2. Change `data_config.training_files` and `data_config.validation_files` to point to generated filelists
