@@ -32,5 +32,5 @@
     1. Set `train_config.batch_size` to a lower number depending on your GPU power
     2. Set `train_config.warmstart_checkpoint_path` to models/flowtron_ljs.pt
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
-8. Begin training the model: `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"]`
-9. Infer using the latest model snapshot: `python inference.py -c config.json -f outdir/model_2000 -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0`
+8. Train the model: `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"]`
+9. Infer voice using the latest trained model: `python inference.py -c config.json -f outdir/model_2000 -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0`
