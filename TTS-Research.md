@@ -21,6 +21,8 @@
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
 
-- "Unwrap" voice files using reone-tools:
+- Unwrap voice files using reone-tools:
 
 `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}`
+
+- Batch import unwrapped MP3 files into Audacity and export them as WAV
