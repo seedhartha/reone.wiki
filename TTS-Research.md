@@ -25,5 +25,5 @@
 
 `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}`
 
-- Batch import unwrapped MP3 files into Audacity and export them as Signed 16-bit PCM WAV
+- Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
 - Generate a filelist for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
