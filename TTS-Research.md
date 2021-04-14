@@ -49,5 +49,5 @@
 
 **Notes**:
 
-- Steps 1-5 are only relevant when training using KotOR voices
+- Steps 1-5 are only relevant when training on KotOR voices
 - This guide is only for Windows users - Unix users are on their own
