@@ -18,6 +18,8 @@
 
 **Note**: MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_2000`).
 
+Resulting WAV file will be saved into the `flowtron/results` directory.
+
 ## Training
 
 **Note**: this will only work on Windows at the moment
