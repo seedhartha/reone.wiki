@@ -27,27 +27,25 @@
 
 ## Training
 
-1. Extract resources to a separate directory and convert TLK files to JSON using `scripts/extract.py`
-2. Extract voice files of a particular NPC from streamwaves/streamvoice:
+1. Prepare the data (KotOR):
+    1. Extract resources to a separate directory and convert TLK files to JSON using `scripts/extract.py`
+    2. Extract voice files of a particular NPC from streamwaves/streamvoice:
 
 `@(Get-ChildItem -File -Recurse -Filter *bast*) | %{Copy-Item $_.fullname "D:/OpenKotOR/TTS/bastila"}` (PowerShell)
 
-3. Unwrap voice files using reone-tools:
+    3. Unwrap voice files using reone-tools:
 
 `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}` (PowerShell)
 
-4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
-5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
-6. Place generated filelists under `flowtron/filelists`
-7. Edit `flowtron/config.json`:
-    1. Set `train_config.output_directory` to the directory in which to save trained models
-    2. Set `train_config.batch_size` to a lower number depending on your GPU power
-    3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
-8. Train or fine-tune a model:
-    1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
-    2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
+    4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
+    5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
+    6. Place generated filelists under `flowtron/filelists`
+    7. Edit `flowtron/config.json`:
+        1. Set `train_config.output_directory` to the directory in which to save trained models
+        2. Set `train_config.batch_size` to a lower number depending on your GPU power
+        3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+    8. Train or fine-tune a model:
+        1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+        2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
 
-**Notes**:
-
-- Steps 1-5 are only relevant when training on KotOR voices
-- This guide is only for Windows users - Unix users are on their own
+**Note**: this guide is only for Windows users - Unix users are on their own.
