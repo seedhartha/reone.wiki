@@ -10,6 +10,8 @@
 
 ## Training
 
+**Note**: this will only work on Windows at the moment
+
 - Extract resources to a separate directory and convert TLK and DLG files to JSON using `scripts/extract.py`
 - Extract voice files of a particular NPC from streamwaves/streamvoice:
 
