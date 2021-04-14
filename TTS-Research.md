@@ -15,9 +15,12 @@
 
 ## Inference
 
-`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0`
+`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0 -s 0.5`
 
-**Note**: MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_2000`).
+**Notes**:
+
+- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_2000`)
+- Set sigma to a higher value to increase the voice variety
 
 Resulting WAV file will be saved into the `flowtron/results` directory.
 
