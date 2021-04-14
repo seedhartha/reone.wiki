@@ -16,7 +16,7 @@
 
 `python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0`
 
-**Note**: MODEL_PATH is either a path to a downloaded model (e.g., models/flowtron_libritts2p3k.pt), or a path to the latest model you've trained (e.g., outdir/model_2000).
+**Note**: MODEL_PATH is a path to either a downloaded model (e.g., models/flowtron_libritts2p3k.pt), or the model you've trained (e.g., outdir/model_2000).
 
 ## Training
 
