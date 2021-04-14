@@ -27,7 +27,7 @@
 
 4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
 5. Generate Flowtron filelists for a particular NPC using `scripts/filelists.py`: `python filelists.py bast`
-6. Place generate filelists under flowtron/filelists
+6. Place generated filelists under flowtron/filelists
 7. Edit flowtron/config.json:
     1. Set `train_config.batch_size` to a lower number depending on your GPU power
     2. Set `train_config.warmstart_checkpoint_path` to models/flowtron_ljs.pt
