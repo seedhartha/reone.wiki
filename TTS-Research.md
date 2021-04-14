@@ -25,4 +25,4 @@
 
 `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.name}`
 
-- Batch import unwrapped MP3 files into Audacity and export them as WAV
+- Batch import unwrapped MP3 files into Audacity and export them as WAV (Signed 16-bit PCM)
