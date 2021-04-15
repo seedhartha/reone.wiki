@@ -18,6 +18,10 @@
 
 ## Inference
 
+Choose a speaker ID from the table below and execute the following:
+
+`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "TEXT_TO_INFER" -i SPEAKER_ID -s 0.5`
+
 LibriTTS speaker ID:
 
 ```
@@ -28,8 +32,6 @@ LibriTTS speaker ID:
  6385 6415 6437 6454 6476 6529 6818 6836 6848 7059 7067 7078 7178 7190 7226 7278 7302 7367 7402 7447
  7505 7511 7794 7800 8051 8088 8098 8108 8123 8238 8312 8324 8419 8468 8609 8629 8770 8838
 ```
-
-`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well known that deep generative models have a deep latent space!" -i 0 -s 0.5`
 
 **Notes**:
 
