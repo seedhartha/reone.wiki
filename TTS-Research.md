@@ -18,13 +18,12 @@
 
 ## Inference
 
-Choose a speaker ID from the table below and execute the following:
-
 `python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "TEXT_TO_INFER" -i SPEAKER_ID -s 0.5 -n 4000`
 
 **Notes**:
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
+- SPEAKER_ID is a LibriTTS speaker ID from the table below
 - Argument `-s` sets speech variation - increase it to add expressiveness
 - Argument `-n` sets the buffer size - increase it to infer longer texts
 - Resulting WAV file will be saved under the `flowtron/results` directory
