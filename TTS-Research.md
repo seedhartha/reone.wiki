@@ -31,15 +31,16 @@
     1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
     2. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
     3. Unwrap voice files based on generated filelists using [scripts/unwrap.py](https://github.com/seedhartha/reone/blob/master/scripts/unwrap.py): `python unwrap.py bastila_train_filelist.txt`
-    4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV, overriding the original wrapped files (!)
-    5. Place generated filelists under `flowtron/filelists`
+    4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
+    5. Update paths to point to resampled audio files using Search and Replace 
+    6. Place generated filelists under `flowtron/filelists`
 2. Edit `flowtron/config.json`:
-    6. Set `train_config.output_directory` to the directory in which to save trained models
-    7. Set `train_config.batch_size` to a lower number depending on your GPU power
-    8. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+    7. Set `train_config.output_directory` to the directory in which to save trained models
+    8. Set `train_config.batch_size` to a lower number depending on your GPU power
+    9. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
 3. Train or fine-tune a model:
-    1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
-    2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
-    3. Monitoring progress: `tensorboard --logdir=outdir/logs`
+    10. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+    11. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
+    12. Monitoring progress: `tensorboard --logdir=outdir/logs`
 
 **Note**: this guide is only for Windows users - Unix users are on their own.
