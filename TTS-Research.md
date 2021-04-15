@@ -41,17 +41,15 @@
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
 3. Train or fine-tune a model:
     1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
-    2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
-
 ### Monitoring
 
 It is a good idea to monitor your progress while training a model.
 
 1. Run `tensorboard --logdir=outdir/logs` from the command line
 2. Open http://localhost:6006 in a browser
-3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus or goes in a different direction, you should probably stop training.
+3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you should probably stop training.
 
 **Notes**:
 
 - This guide is only for Windows users - Unix users are on their own
-- When fine-tuning, expect to run for at least 10k iterations, before you get first results - that is given your dataset is good enough
+- When fine-tuning, expect to run for at least 10k iterations, before you get good results
