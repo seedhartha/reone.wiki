@@ -52,4 +52,4 @@ It is a good idea to monitor your progress while training a model.
 **Notes**:
 
 - This guide is only for Windows users - Unix users are on their own
-- When fine-tuning, you'll need at least 10,000 iterations to get workable results, more so for male voices
+- Fine-tuning works best when training a female voice
