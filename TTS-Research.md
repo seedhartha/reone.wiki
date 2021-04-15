@@ -15,7 +15,7 @@
     1. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
     2. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
 5. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) while in Flowtron directory: `git apply infer_from_model.patch`
-6. Set `model_config.n_speakers` to 2311 (number of speakers in LibriTTS)
+6. Set `model_config.n_speakers` in `config.json` to 2311 (number of speakers in LibriTTS)
 
 ## Inference
 
