@@ -58,14 +58,9 @@ It is a good idea to monitor your progress while training a model.
 
 ## LibriTTS Speakers
 
-### Tested
-
-ID|Gender|Remarks
+ID|Gender|Comment
 -|-|-
-40|F|
-78|F|
-
-### Untested
+40|M|
 
 ```
 40 78 83 87 118 125 196 200 250 254 374 405 446 460 587 669 696 730 831 887 1069 1088 1116 1246 1263
