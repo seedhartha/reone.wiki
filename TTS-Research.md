@@ -31,7 +31,7 @@
     1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
     2. Unwrap voice files in extraction directory using reone-tools (very slow): `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.fullname}` (PowerShell) 
     3. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
-    4. Generate Flowtron filelists for a particular NPC using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py bast`
+    4. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py bastila`
     5. Place generated filelists under `flowtron/filelists`
 2. Edit `flowtron/config.json`:
     1. Set `train_config.output_directory` to the directory in which to save trained models
