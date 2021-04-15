@@ -25,7 +25,7 @@
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
 - SPEAKER_ID is a LibriTTS speaker ID from the table below
-- File lists in `data_config` section of `flowtron/config.json` must contain the chosen speaker
+- File lists specified in `data_config` section of `flowtron/config.json` must contain the chosen speaker
 - Argument `-s` sets speech variation - increase it to add expressiveness
 - Argument `-n` sets the buffer size - increase it to infer longer texts
 - Resulting WAV file will be saved under the `flowtron/results` directory
