@@ -45,4 +45,4 @@
 **Notes**:
 
 - This guide is only for Windows users - Unix users are on their own
-- When fine-tuning, voice starts to sound good at around 10k iterations, given your dataset is good enough
+- When fine-tuning, you need at least 10k iterations before the voice begins to sound alright - that is given your dataset is good enough
