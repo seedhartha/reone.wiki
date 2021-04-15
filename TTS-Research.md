@@ -48,7 +48,7 @@ It is a good idea to monitor your progress while training a model.
 
 1. Run `tensorboard --logdir=outdir/logs` from the command line
 2. Open http://localhost:6006 in a browser
-3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you can probably stop training.
+3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus or goes in a different direction, you should probably stop training.
 
 **Notes**:
 
