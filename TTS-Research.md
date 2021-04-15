@@ -42,4 +42,7 @@
     2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
     3. Monitoring progress: `tensorboard --logdir=outdir/logs`
 
-**Note**: this guide is only for Windows users - Unix users are on their own.
+**Notes**:
+
+- This guide is only for Windows users - Unix users are on their own
+- When fine-tuning, voice starts to sound good at around 10k iterations, given your dataset is good enough
