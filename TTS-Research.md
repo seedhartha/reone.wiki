@@ -3,6 +3,7 @@
 - Python 3.8
 - Audacity
 - reone-tools (KotOR only)
+- NVIDIA GPU
 
 ## Setup
 
