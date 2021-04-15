@@ -25,7 +25,8 @@ Choose a speaker ID from the table below and execute the following:
 **Notes**:
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
-- Sigma parameter (`-s`) controls speech variation
+- Argument `-s` sets speech variation - increase it to add expressiveness
+- Argument `-n` sets the buffer size - increase it to infer longer texts
 - Resulting WAV file will be saved under the `flowtron/results` directory
 
 ## Training
