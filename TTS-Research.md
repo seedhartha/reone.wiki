@@ -12,12 +12,13 @@
 2. Downgrade numba to 0.48: `pip install numba==0.48`
 3. Install tensorboard: `pip install tensorboard`
 4. Download pre-trained models and place them under `flowtron/models`:
-    1. [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view)
     2. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
     3. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
 5. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) while in Flowtron directory: `git apply infer_from_model.patch`
 
 ## Inference
+
+LibriTTS speaker ID:
 
 ```
 40 78 83 87 118 125 196 200 250 254 374 405 446 460 587 669 696 730 831 887 1069 1088 1116 1246 1263
@@ -28,11 +29,11 @@
 7505 7511 7794 7800 8051 8088 8098 8108 8123 8238 8312 8324 8419 8468 8609 8629 8770 8838
 ```
 
-`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well know that deep generative models have a deep latent space!" -i 0 -s 0.5`
+`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "It is well known that deep generative models have a deep latent space!" -i 0 -s 0.5`
 
 **Notes**:
 
-- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_10000`)
+- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
 - Sigma parameter (`-s`) controls speech variation
 - Resulting WAV file will be saved under the `flowtron/results` directory
 
