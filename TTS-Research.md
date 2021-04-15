@@ -29,7 +29,7 @@
 
 1. Prepare the data (KotOR):
     1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
-    2. Unwrap voice files of a particular NPC in extraction directory using reone-tools: `@(Get-ChildItem -Filter *.wav) | %{&"reone-tools" --unwrap $_.fullname}` (PowerShell) 
+    2. Unwrap voice files of a particular NPC in extraction directory using reone-tools: `@(Get-ChildItem -Filter *bast*.wav) | %{&"reone-tools" --unwrap $_.fullname}` (PowerShell) 
     3. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
     4. Generate Flowtron filelists for a particular NPC using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py bast`
     5. Place generated filelists under `flowtron/filelists`
