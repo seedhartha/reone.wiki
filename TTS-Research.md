@@ -32,7 +32,7 @@
     2. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
     3. Unwrap voice files based on generated filelists using [scripts/unwrap.py](https://github.com/seedhartha/reone/blob/master/scripts/unwrap.py): `python unwrap.py bastila_train_filelist.txt`
     4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
-    5. Update paths to point to resampled audio files using Search and Replace 
+    5. Update paths in filelists to point to resampled audio files using Search and Replace 
     6. Place generated filelists under `flowtron/filelists`
 2. Edit `flowtron/config.json`:
     7. Set `train_config.output_directory` to the directory in which to save trained models
