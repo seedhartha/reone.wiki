@@ -61,12 +61,12 @@ It is a good idea to monitor your progress while training a model.
 ID|Gender|Pitch
 -|-|-
 40|M|High
-78|F|
+78|F|Medium
 83|M|Medium
-87|F|
-118|F|
-125|F|
-196|F|
+87|F|Low
+118|F|Medium
+125|F|Low
+196|F|High
 200|M|Low
 
 ```
