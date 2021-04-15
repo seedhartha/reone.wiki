@@ -34,12 +34,12 @@
     4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
     5. Place filelists under `flowtron/filelists`, open them in any text editor and update audio file paths to point to resampled audio files
 2. Edit `flowtron/config.json`:
-    6. Set `train_config.output_directory` to the directory in which to save trained models
-    7. Set `train_config.batch_size` to a lower number depending on your GPU power
-    8. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+    1. Set `train_config.output_directory` to the directory in which to save trained models
+    2. Set `train_config.batch_size` to a lower number depending on your GPU power
+    3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
 3. Train or fine-tune a model:
-    9. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
-    10. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
-    11. Monitoring progress: `tensorboard --logdir=outdir/logs`
+    1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+    2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
+    3. Monitoring progress: `tensorboard --logdir=outdir/logs`
 
 **Note**: this guide is only for Windows users - Unix users are on their own.
