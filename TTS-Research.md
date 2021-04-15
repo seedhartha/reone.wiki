@@ -40,12 +40,14 @@
 3. Train or fine-tune a model:
     1. Fine-tuning (works best with female voices): `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
     2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
-    3. Monitoring progress: `tensorboard --logdir=outdir/logs`
 
 ### Monitoring
 
+It is a good idea to monitor your progress while training a model.
+
 1. Run `tensorboard --logdir=outdir/logs` from the command line
 2. Open http://localhost:6006 in a browser
+3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you can probably stop training.
 
 **Notes**:
 
