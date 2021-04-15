@@ -15,6 +15,7 @@
     1. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
     2. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
 5. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) while in Flowtron directory: `git apply infer_from_model.patch`
+6. Set `model_config.n_speakers` to 2311 (number of speakers in LibriTTS)
 
 ## Inference
 
@@ -23,7 +24,6 @@
 **Notes**:
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
-- Set `model_config.n_speakers` to 2311 if using a LibriTTS model, 1 if using a model you've trained
 - SPEAKER_ID is a LibriTTS speaker ID from the table below
 - File lists specified in `data_config` section of `flowtron/config.json` must contain the chosen speaker
 - Argument `-s` sets speech variation - increase it to add expressiveness
