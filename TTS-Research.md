@@ -42,6 +42,11 @@
     2. Training (much slower, untested): `python train.py -c config.json -p train_config.ignore_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_ljs.pt"`
     3. Monitoring progress: `tensorboard --logdir=outdir/logs`
 
+### Monitoring
+
+1. Run `tensorboard --logdir=outdir/logs` from the command line
+2. Open http://localhost:6006 in a browser
+
 **Notes**:
 
 - This guide is only for Windows users - Unix users are on their own
