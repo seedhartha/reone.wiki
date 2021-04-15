@@ -64,7 +64,7 @@ ID|Gender|Pitch
 78|F|Medium
 83|M|Medium
 87|F|Low
-118|F|Medium
+118|F|High
 125|F|Low
 196|F|High
 200|M|Low
