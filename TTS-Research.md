@@ -19,13 +19,12 @@
 
 ## Inference
 
-`python inference.py -c config.json -f MODEL_PATH -w models/waveglow_256channels_universal_v4.pt -t "TEXT_TO_INFER" -i SPEAKER_ID -s 0.5 -n 4000`
+`python inference.py -c config.json -n 4000 -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -i SPEAKER_ID -t "TEXT_TO_INFER" -s 0.5`
 
 **Notes**:
 
-- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
-- SPEAKER_ID is a LibriTTS speaker ID from the table below
-- File lists specified in `data_config` section of `flowtron/config.json` must contain the chosen speaker
+- MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_ljs.pt`), or the model you've trained (e.g., `outdir/model_10000`)
+- SPEAKER_ID must point to a valid speaker within the model (0 for Flowtron LJS, value from the table below for LibriTTS2K)
 - Argument `-s` sets speech variation - increase it to add expressiveness
 - Argument `-n` sets the buffer size - increase it to infer longer texts
 - Resulting WAV file will be saved under the `flowtron/results` directory
@@ -39,7 +38,7 @@
     4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
     5. Place filelists under `flowtron/filelists` and edit them in any text editor:
         1. Update audio file paths to point to resampled audio files
-        2. Change speaker ID (last column) to a matching LibriTTS speaker from the table below
+        2. Change speaker ID (last column) to a matching LibriTTS2K speaker from the table below
 2. Edit `flowtron/config.json`:
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
@@ -49,7 +48,7 @@
 **Notes**:
 
 - This guide is only for Windows users - Unix users are on their own
-- When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
+- When fine-tuning a LibriTTS2K model, validation loss plateaus at around 10,000 iterations
 
 ### Monitoring
 
@@ -59,20 +58,20 @@ It is a good idea to monitor your progress while training a model.
 2. Open http://localhost:6006 in a browser
 3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you should probably stop training.
 
-## LibriTTS Speakers
+## LibriTTS2K Speakers
 
-ID|Gender|Pitch
--|-|-
-40|M|High
-78|F|
-83|M|Medium
-87|F|
-118|F|
-125|F|
-196|F|
-200|M|Low
-250|F|
-254|M|Low
+ID|Gender
+-|-
+40|M
+78|F
+83|M
+87|F
+118|F
+125|F
+196|F
+200|M
+250|F
+254|M
 
 ```
 40 78 83 87 118 125 196 200 250 254 374 405 446 460 587 669 696 730 831 887 1069 1088 1116 1246 1263
