@@ -12,8 +12,9 @@
 2. Downgrade numba to 0.48: `pip install numba==0.48`
 3. Install tensorboard: `pip install tensorboard`
 4. Download pre-trained models and place them under `flowtron/models`:
-    1. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
-    2. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
+    1. [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view)
+    2. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
+    3. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
 5. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) while in Flowtron directory: `git apply infer_from_model.patch`
 6. Set `model_config.n_speakers` in `config.json` to 2311 (number of speakers in LibriTTS)
 
