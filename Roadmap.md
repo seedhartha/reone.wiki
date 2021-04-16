@@ -18,6 +18,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ETA: Q4 2021
 
+- [ ] Non-English language support
 - [ ] Encounters
 - [ ] Game difficulty
 - [ ] Item properties
