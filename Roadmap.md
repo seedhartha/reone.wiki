@@ -15,6 +15,8 @@ Focus of this release is on polishing existing features and making both Endar Sp
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
 - [ ] GUI: party inventory
+- [ ] GUI: journal
+- [ ] Graphics: fog
 
 ### Release 1.0
 
@@ -35,13 +37,11 @@ ETA: Q4 2021
 - [ ] Footsteps: particles, sounds
 - [ ] Listening patterns
 - [ ] GUI: confirm dialog
-- [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: options
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
-- [ ] Graphics: fog
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
 - [ ] Graphics: danglymeshes
