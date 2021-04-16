@@ -8,6 +8,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.18
 
+Focus of this release is on polishing existing features and making both Endar Spire and Taris Upper City modules completable.
+
 - [x] Python scripts to extract and process resources
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
