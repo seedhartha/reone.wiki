@@ -9,7 +9,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 ### Release 0.18
 
 - [x] Python scripts to extract and process resources
-- [ ] Encounters
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
@@ -19,6 +18,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ETA: Q4 2021
 
+- [ ] Encounters
 - [ ] Game difficulty
 - [ ] Item properties
 - [ ] Feats
