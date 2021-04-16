@@ -56,7 +56,7 @@ It is a good idea to monitor your progress while training a model.
 
 **Notes**:
 
-1. This guide is only for Windows users - Unix users are on their own.
+1. This guide is only for Windows users - Unix users are on their own
 2. When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
 
 ## LibriTTS Speakers
