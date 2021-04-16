@@ -32,6 +32,11 @@
 
 ## Training
 
+**Notes**:
+
+1. This guide is only for Windows users - Unix users are on their own
+2. When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
+
 1. Prepare the data (KotOR):
     1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
     2. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
@@ -53,11 +58,6 @@ It is a good idea to monitor your progress while training a model.
 1. Run `tensorboard --logdir=outdir/logs` from the command line
 2. Open http://localhost:6006 in a browser
 3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you should probably stop training.
-
-**Notes**:
-
-1. This guide is only for Windows users - Unix users are on their own
-2. When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
 
 ## LibriTTS Speakers
 
