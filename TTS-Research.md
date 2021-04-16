@@ -32,11 +32,6 @@
 
 ## Training
 
-**Notes**:
-
-1. This guide is only for Windows users - Unix users are on their own
-2. When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
-
 1. Prepare the data (KotOR):
     1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
     2. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
@@ -50,6 +45,11 @@
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
 3. Fine-tune a model: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+
+**Notes**:
+
+- This guide is only for Windows users - Unix users are on their own
+- When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
 
 ### Monitoring
 
