@@ -54,7 +54,10 @@ It is a good idea to monitor your progress while training a model.
 2. Open http://localhost:6006 in a browser
 3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you should probably stop training.
 
-**Note**: this guide is only for Windows users - Unix users are on their own.
+**Notes**:
+
+1. This guide is only for Windows users - Unix users are on their own.
+2. When fine-tuning a LibriTTS model, validation loss plateaus at around 10,000 iterations
 
 ## LibriTTS Speakers
 
