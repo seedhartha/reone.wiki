@@ -47,9 +47,7 @@
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
-2. Fine-tune or train a model:
-    1. Fine-tuning: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] 
-    2. Training: train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+2. Fine-tune a model: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
 
 **Notes**:
 
