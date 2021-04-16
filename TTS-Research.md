@@ -32,13 +32,13 @@
 ## Training
 
 1. Prepare the data (KotOR):
-    1. Extract resources to a separate directory and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
-    2. Generate Flowtron filelists for a particular speaker using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
+    1. Extract resources to a separate directory, and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
+    2. Generate Flowtron filelists for a particular character using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
     3. Unwrap audio files based on generated filelists using [scripts/unwrap.py](https://github.com/seedhartha/reone/blob/master/scripts/unwrap.py): `python unwrap.py bastila_train_filelist.txt`
     4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
     5. Place filelists under `flowtron/filelists` and edit them in any text editor:
         1. Update audio file paths to point to resampled audio files
-        2. Change speaker ID (last column) to a matching LibriTTS2K speaker from the table below
+        2. Change speaker ID (last column) to point to a valid speaker within the model
 2. Edit `flowtron/config.json`:
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
