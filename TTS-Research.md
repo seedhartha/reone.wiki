@@ -13,8 +13,8 @@
 Name|Speakers|Dataset
 -|-|-|
 LJS|Single (female)|
-LibriTTS|100 (both genders)|Clean
-LibriTTS2K|2000 (both genders)|Various
+LibriTTS|Around 100|Clean
+LibriTTS2K|Around 2000|Various
 
 ## Setup
 
