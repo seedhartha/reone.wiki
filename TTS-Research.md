@@ -3,6 +3,7 @@
 - NVIDIA GPU
 - Python 3.8
 - [Flowtron](https://github.com/NVIDIA/flowtron)
+- [PyTorch](https://pytorch.org/)
 - Audacity
 - Git
 - reone-tools (KotOR only)
