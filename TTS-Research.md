@@ -26,7 +26,7 @@
 
 ## Inference
 
-`python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -n 4000 -i SPEAKER_ID -t "TEXT_TO_INFER" -s 0.5`
+`python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -n 4000 -i SPEAKER_ID -t "Hello, world!" -s 0.5`
 
 **Notes**:
 
