@@ -73,12 +73,9 @@ LibriTTS2K|Around 2000|Various
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
-2. Fine-tune a model: `python train.py -c config.json -p train_config.finetune_layers=["speaker_embedding.weight"] train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt"`
+2. Fine-tune a model: `python train.py -c config.json -p train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt" train_config.finetune_layers=["speaker_embedding.weight"]
 
-**Notes**:
-
-- This guide is only for Windows users - Unix users are on their own
-- When fine-tuning a LibriTTS2K model, validation loss plateaus at around 10,000 iterations
+**Note**: when fine-tuning a model, validation loss tends to plateau at around 10,000 iterations
 
 ### Monitoring
 
