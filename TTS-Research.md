@@ -12,7 +12,7 @@
 1. Clone Flowtron repo: `git clone https://github.com/NVIDIA/flowtron.git`
 2. CD into it: `cd flowtron`
 3. Initialize submodules: `git submodule update --init; cd tacotron2; git submodule update --init`
-4. Copy [scripts/infer_from_model.patch](scripts/infer_from_model.patch) into Flowtron directory and apply it: `git apply infer_from_model.patch`
+4. Copy [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) into Flowtron directory and apply it: `git apply infer_from_model.patch`
 5. Downgrade numba to 0.48: `pip install numba==0.48`
 6. Install tensorboard: `pip install tensorboard`
 7. Download pre-trained models and place them under `flowtron/models`:
