@@ -1,7 +1,8 @@
-Requirements:
+## Requirements
 
 - NVIDIA GPU
 - Python 3.8
+- Flowtron
 - Audacity
 - Git
 - reone-tools (KotOR only)
