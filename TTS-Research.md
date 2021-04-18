@@ -31,7 +31,7 @@
 **Notes**:
 
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
-- SPEAKER_ID must point to a valid speaker within the model (0 for Flowtron LJS, value from the table below for LibriTTS2K)
+- SPEAKER_ID must point to a valid speaker within the model (value from the table below for LibriTTS2K, 0 for LJS)
 - Argument `-s` sets speech variation - increase to add expressiveness
 - Argument `-n` sets the buffer size - increase to infer longer texts
 - Resulting WAV file will be saved under flowtron/results
