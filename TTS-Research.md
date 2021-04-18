@@ -9,12 +9,13 @@
 
 ## Setup
 
-1. Clone Flowtron repo and CD into it: `git clone https://github.com/NVIDIA/flowtron.git`
-2. Initialize submodules: `git submodule update --init; cd tacotron2; git submodule update --init`
-3. Apply [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) while in Flowtron directory: `git apply infer_from_model.patch`
-4. Downgrade numba to 0.48: `pip install numba==0.48`
-5. Install tensorboard: `pip install tensorboard`
-6. Download pre-trained models and place them under `flowtron/models`:
+1. Clone Flowtron repo: `git clone https://github.com/NVIDIA/flowtron.git`
+2. CD into it: `cd flowtron`
+3. Initialize submodules: `git submodule update --init; cd tacotron2; git submodule update --init`
+4. Copy [scripts/infer_from_model.patch](scripts/infer_from_model.patch) into Flowtron directory and apply it: `git apply infer_from_model.patch`
+5. Downgrade numba to 0.48: `pip install numba==0.48`
+6. Install tensorboard: `pip install tensorboard`
+7. Download pre-trained models and place them under `flowtron/models`:
     1. [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view)
     2. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
     3. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
