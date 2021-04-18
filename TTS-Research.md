@@ -63,7 +63,7 @@ LibriTTS2K|Around 2000|Various
 2. Generate Flowtron filelists for a particular character using [scripts/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/filelists.py): `python filelists.py SPEAKER [VORESREF]`, e.g. `python filelists.py bastila bast`
 3. Unwrap audio files based on generated filelists using [scripts/unwrap.py](https://github.com/seedhartha/reone/blob/master/scripts/unwrap.py): `python unwrap.py bastila_train_filelist.txt`
 4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
-5. Place generated filelists under flowtron/filelists and edit them in any text editor:
+5. Place generated filelists under flowtron/filelists and edit them:
     1. Update sound paths to point to resampled audio files
     2. Change speaker ID (last column) to reference a valid speaker within the model
 
@@ -73,6 +73,7 @@ LibriTTS2K|Around 2000|Various
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
+    4. Set `model_config.n_speakers` to a number of speakers in the model
 2. Fine-tune a model: `python train.py -c config.json -p train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt" train_config.finetune_layers=["speaker_embedding.weight"]
 
 **Note**: when fine-tuning a model, validation loss tends to plateau at around 10,000 iterations
