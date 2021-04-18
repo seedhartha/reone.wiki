@@ -69,12 +69,12 @@ LibriTTS2K|Around 2000|Various
 
 ### Training
 
-1. Edit `flowtron/config.json`:
+1. Edit flowtron/config.json:
     1. Set `train_config.output_directory` to the directory in which to save trained models
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
     4. Set `model_config.n_speakers` to a number of speakers in the model
-2. Fine-tune a model: `python train.py -c config.json -p train_config.warmstart_checkpoint_path="models/flowtron_libritts2p3k.pt" train_config.finetune_layers=["speaker_embedding.weight"]
+2. Fine-tune a model: `python train.py -c config.json -p train_config.warmstart_checkpoint_path=MODEL_PATH train_config.finetune_layers=["speaker_embedding.weight"]`
 
 **Note**: when fine-tuning a model, validation loss tends to plateau at around 10,000 iterations
 
@@ -84,4 +84,4 @@ It is a good idea to monitor your progress while training a model.
 
 1. Run `tensorboard --logdir=outdir/logs` from the command line
 2. Open http://localhost:6006 in a browser
-3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. When it plateaus, you should probably stop training.
+3. Pay attention to the validation loss chart under the Scalars tab - it must be approaching -1. Rule of thumb is to stop training when validation loss plateaus.
