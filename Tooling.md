@@ -92,6 +92,6 @@ Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination wi
 
 ## Automation
 
-We recommend developers to extract all game resources to a separate directory, and batch convert them to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI, NCS to PCODE/NSS and etc. On Windows we provide a Python script to automate these steps. Open `scripts/extract.py` in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
+We recommend developers to extract all game resources to a separate directory, and batch convert them to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI, NCS to PCODE/NSS and etc. On Windows we provide a Python script to automate these steps. Open scripts/extract.py in any text editor and modify top-level variables according to your needs. Then, execute it from the command line:
 
 `python extract.py`
