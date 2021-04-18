@@ -19,10 +19,10 @@
 7. Downgrade numba to 0.48: `pip install numba==0.48`
 8. Install tensorboard: `pip install tensorboard`
 9. Download pre-trained models and place them under `flowtron/models`:
-    1. [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view)
-    2. [Flowtron LibriTTS] (https://drive.google.com/open?id=1KhJcPawFgmfvwV7tQAOeC253rYstLrs8)
-    2. [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
-    3. [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
+    - [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
+    - [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
+    - [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view) (optional)
+    - [Flowtron LibriTTS](https://drive.google.com/open?id=1KhJcPawFgmfvwV7tQAOeC253rYstLrs8) (optional)
 
 ## Inference
 
