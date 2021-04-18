@@ -34,7 +34,7 @@
 - SPEAKER_ID must point to a valid speaker within the model (0 for Flowtron LJS, value from the table below for LibriTTS2K)
 - Argument `-s` sets speech variation - increase to add expressiveness
 - Argument `-n` sets the buffer size - increase to infer longer texts
-- Resulting WAV file will be saved under the `flowtron/results` directory
+- Resulting WAV file will be saved under flowtron/results
 
 ## Custom Model
 
