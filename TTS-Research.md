@@ -1,4 +1,4 @@
-## Requirements
+Requirements:
 
 - NVIDIA GPU
 - Python 3.8
