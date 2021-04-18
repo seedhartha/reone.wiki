@@ -57,6 +57,8 @@ LibriTTS2K|Around 2000|Various
 
 ## Custom Model
 
+Begin with picking a model and a speaker that resemble your character the most. You can do that by sequentially inferring voice samples using different models and speakers, and comparing the results.
+
 ### Data Preparation (KotOR)
 
 1. Extract resources to a separate directory, and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/master/scripts/extract.py)
