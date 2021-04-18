@@ -8,6 +8,14 @@
 - Git
 - reone-tools (KotOR only)
 
+## Flowtron Models
+
+Name|Speakers|Dataset
+-|-|-|
+LJS|Single (female)|
+LibriTTS|100 (both genders)|Clean
+LibriTTS2K|2000 (both genders)|Various
+
 ## Setup
 
 1. Clone Flowtron repo: `git clone https://github.com/NVIDIA/flowtron.git`
@@ -23,14 +31,6 @@
     - [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
     - [Flowtron LibriTTS](https://drive.google.com/open?id=1KhJcPawFgmfvwV7tQAOeC253rYstLrs8) (optional)
     - [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view) (optional)
-
-## Flowtron Models
-
-Name|Speakers|Dataset
--|-|-|
-LJS|Single (female)|
-LibriTTS|100 (both genders)|Clean
-LibriTTS2K|2000 (both genders)|Various
 
 ## Inference
 
