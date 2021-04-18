@@ -21,8 +21,8 @@
 9. Download pre-trained models and place them under flowtron/models:
     - [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
     - [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
-    - [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view) (optional)
     - [Flowtron LibriTTS](https://drive.google.com/open?id=1KhJcPawFgmfvwV7tQAOeC253rYstLrs8) (optional)
+    - [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view) (optional)
 
 ## Inference
 
