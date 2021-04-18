@@ -24,6 +24,14 @@
     - [Flowtron LibriTTS](https://drive.google.com/open?id=1KhJcPawFgmfvwV7tQAOeC253rYstLrs8) (optional)
     - [Flowtron LJS](https://drive.google.com/file/d/1Cjd6dK_eFz6DE0PKXKgKxrzTUqzzUDW-/view) (optional)
 
+## Flowtron Models
+
+Name|Speakers|Dataset
+-|-|-|
+LJS|Single (female)|
+LibriTTS|100 (both genders)|Clean
+LibriTTS2K|2000 (both genders)|Various
+
 ## Inference
 
 `python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -t "Hello, world!" -i SPEAKER_ID -s 0.5 -n 4000`
