@@ -6,8 +6,8 @@ General:
 Graphics:
 
 - [LearnOpenGL](https://learnopengl.com/)
+- [Moden OpenGL](http://ogldev.atspace.co.uk/)
 - [CG Articles](https://www.iquilezles.org/www/index.htm)
-- [The Book of Shaders](https://thebookofshaders.com/)
 
 Aurora Engine:
 
