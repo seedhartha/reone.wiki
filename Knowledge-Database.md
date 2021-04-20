@@ -2,7 +2,7 @@ General:
 
 - [Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
 - [LearnOpenGL](https://learnopengl.com/)
-- [Fog](https://www.iquilezles.org/www/articles/fog/fog.htm)
+- [CG Articles](https://www.iquilezles.org/www/index.htm)
 - [[Speech Synthesis|TTS Research]]
 
 Aurora Engine:
