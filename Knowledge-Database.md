@@ -5,7 +5,7 @@ General:
 
 Graphics:
 
-- [LearnOpenGL](https://learnopengl.com/)
+- [Learn OpenGL](https://learnopengl.com/)
 - [Moden OpenGL](http://ogldev.atspace.co.uk/index.html)
 - [CG Articles](https://www.iquilezles.org/www/index.htm)
 
