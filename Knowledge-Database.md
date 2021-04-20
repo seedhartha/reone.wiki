@@ -1,10 +1,13 @@
 General:
 
 - [Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
+- [[Speech Synthesis|TTS Research]]
+
+Graphics:
+
 - [LearnOpenGL](https://learnopengl.com/)
 - [CG Articles](https://www.iquilezles.org/www/index.htm)
 - [The Book of Shaders](https://thebookofshaders.com/)
-- [[Speech Synthesis|TTS Research]]
 
 Aurora Engine:
 
