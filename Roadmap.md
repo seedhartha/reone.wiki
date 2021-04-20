@@ -44,6 +44,7 @@ ETA: Q4 2021
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
+- [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: danglymeshes
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
