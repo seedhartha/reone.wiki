@@ -6,7 +6,7 @@ General:
 Graphics:
 
 - [Learn OpenGL](https://learnopengl.com/)
-- [Moden OpenGL](http://ogldev.atspace.co.uk/index.html)
+- [OpenGL Step by Step](http://ogldev.atspace.co.uk/index.html)
 - [CG Articles](https://www.iquilezles.org/www/index.htm)
 
 Aurora Engine:
