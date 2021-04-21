@@ -13,7 +13,6 @@ Focus of this release is on polishing existing features and making both Endar Sp
 - [x] Python scripts to extract and process resources
 - [x] Graphics: fog
 - [x] Graphics: fix shadow resolution (directional lights)
-- [ ] Graphics: SSAO
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
@@ -58,6 +57,7 @@ ETA: Q4 2021
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
+- [ ] Graphics: SSAO
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
