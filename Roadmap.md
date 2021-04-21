@@ -27,16 +27,15 @@ ETA: Q4 2021
 - [ ] Non-English language support
 - [ ] Game difficulty
 - [ ] Encounters
+- [ ] Body bags
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Item properties
 - [ ] Grenades
-- [ ] Stores
 - [ ] Mines
+- [ ] Stores
 - [ ] Workbenches
 - [ ] Stealth
-- [ ] Body bags
-- [ ] Footstep particles
 - [ ] Listening patterns
 - [ ] GUI: confirm dialog
 - [ ] GUI: messages
@@ -46,6 +45,7 @@ ETA: Q4 2021
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
+- [ ] Graphics: footstep particles
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: danglymeshes
 - [ ] Performance: replace Dijkstra pathfinding with A*
