@@ -12,7 +12,7 @@ Focus of this release is on polishing existing features and making both Endar Sp
 
 - [x] Python scripts to extract and process resources
 - [x] Graphics: fog
-- [ ] Graphics: directional lights
+- [x] Graphics: fix shadow resolution (directional lights)
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
