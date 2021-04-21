@@ -25,8 +25,8 @@ Focus of this release is on polishing existing features and making both Endar Sp
 ETA: Q4 2021
 
 - [ ] Non-English language support
-- [ ] Encounters
 - [ ] Game difficulty
+- [ ] Encounters
 - [ ] Item properties
 - [ ] Feats
 - [ ] Force Powers
