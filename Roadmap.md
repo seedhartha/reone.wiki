@@ -27,9 +27,9 @@ ETA: Q4 2021
 - [ ] Non-English language support
 - [ ] Game difficulty
 - [ ] Encounters
-- [ ] Item properties
 - [ ] Feats
 - [ ] Force Powers
+- [ ] Item properties
 - [ ] Grenades
 - [ ] Stores
 - [ ] Mines
