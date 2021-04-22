@@ -110,6 +110,10 @@ Count unique JSON values in extracted resources:
 
 `python count_json_values.py PATH_PATTERN JSON_KEY`, e.g. `python count_json_values.py utc.json Tag`
 
+Examine LIP and its respective TLK entry:
+
+`python examine_lip.py STRREF`
+
 Generate Flowtron filelists from extracted DLG and TLK files:
 
 `python filelists.py SPEAKER [VORESREF] `, e.g. `python filelists.py bastila bast`
