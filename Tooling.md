@@ -86,7 +86,7 @@ Batch convert TPC images to TGA/TXI:
 
 ## Other Resources
 
-Use nwnnsscomp to disassemble NCS files, DeNCS to decompile and Kotor Tool to compile them.
+Use nwnnsscomp to compile and disassemble NCS files - DeNCS to decompile them.
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL, LYT and PTH files.
 
