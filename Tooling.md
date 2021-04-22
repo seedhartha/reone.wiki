@@ -1,16 +1,20 @@
-reone comes with a separate executable, containing a number of tools for inspection and modification of the game assets.
+reone comes with a separate executable, containing tools for inspection and modification of game resources.
 
 Features:
 
-* Inspect and extract BIF, ERF and RIM archives
-* Convert 2DA, GFF, TLK and LIP files to JSON
-* Convert JSON files to 2DA, GFF, TLK and LIP
-* Convert TPC images to TGA/TXI
-* Unwrap audio files (WAV and MP3)
-* Create RIM, ERF and MOD archives from directories
-* Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
+- Inspect and extract BIF, ERF and RIM archives
+- Convert 2DA, GFF, TLK and LIP files to JSON
+- Convert JSON files to 2DA, GFF, TLK and LIP
+- Convert TPC images to TGA/TXI
+- Unwrap audio files (WAV and MP3)
+- Create RIM, ERF and MOD archives from directories
+- Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
+
+We also provide Python scripts to automate extraction and analysis of extracted resources.
 
 ## Usage
+
+### reone-tools
 
 Start with adding the reone-tools directory to the system path:
 
@@ -84,18 +88,18 @@ Batch convert TPC images to TGA/TXI:
 
 **Note**: same principle applies to batch processing 2DA, GFF, etc.
 
-## Other Resources
+### Scripts
+
+`python extract.py`
+
+`python count_json_values.py`
+
+`python filelists.py`
+
+`python unwrap.py`
+
+## Other Tools
 
 Use nwnnsscomp to compile and disassemble NCS files - DeNCS to decompile them.
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL, LYT and PTH files.
-
-## Automation
-
-We recommend developers to extract all game resources to a separate directory, and batch convert them to more accessible formats, e.g. 2DA, GFF and TLK to JSON, MDL and PTH to ASCII, TPC to TGA/TXI, NCS to PCODE/NSS and etc. On Windows we provide a Python script to automate these steps.
-
-## Python Scripts
-
-Script|Description
--|-
-extract.py|Extract and convert resources
