@@ -13,6 +13,7 @@ Focus of this release is on polishing existing features and making both Endar Sp
 - [x] Python scripts to extract and process resources
 - [x] Graphics: fog
 - [x] Graphics: fix shadow resolution (directional lights)
+- [x] Tool to convert LIP to JSON and vice versa
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Footstep sounds
 - [ ] Combat: dual wielding: second attack, penalties
