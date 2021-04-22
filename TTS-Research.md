@@ -69,6 +69,8 @@ Begin with picking a model and a speaker that resemble your character the most. 
     1. Update sound paths to point to resampled audio files
     2. Change speaker ID (last column) to reference a valid speaker within the model
 
+**Note**: consult [[Tooling]] for information on running Python scripts.
+
 ### Training
 
 1. Edit flowtron/config.json:
