@@ -102,6 +102,8 @@ Batch convert TPC images to TGA/TXI:
 
 `python extract.py`
 
+**Note**: here and below, edit global variables on top of each script to point to your directories.
+
 `python count_json_values.py PATH_PATTERN JSON_KEY`, e.g. `python count_json_values.py utc.json Tag`
 
 `python filelists.py SPEAKER [VORESREF] `, e.g. `python filelists.py bastila bast`
