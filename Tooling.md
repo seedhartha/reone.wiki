@@ -1,3 +1,13 @@
+Table of contents:
+
+1. [Features](#features)
+2. [Usage](#usage)
+    1. [reone-tools](#usage-reone-tools)
+    2. [Scripts](#usage-scripts)
+3. [Other Tools](#other-tools)
+
+## Features <a name="features"></a>
+
 reone comes with a separate executable, containing tools for inspection and modification of game resources.
 
 Features:
@@ -12,9 +22,9 @@ Features:
 
 We also provide Python scripts to automate extraction and analysis of extracted resources.
 
-## Usage
+## Usage <a name="usage"></a>
 
-### reone-tools
+### reone-tools <a name="usage-reone-tools"></a>
 
 Start with adding the reone-tools directory to the system path:
 
@@ -88,7 +98,7 @@ Batch convert TPC images to TGA/TXI:
 
 **Note**: same principle applies to batch processing 2DA, GFF, etc.
 
-### Scripts
+### Scripts <a name="usage-scripts"></a>
 
 `python extract.py`
 
@@ -98,7 +108,7 @@ Batch convert TPC images to TGA/TXI:
 
 `python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 
-## Other Tools
+## Other Tools <a name="other-tools"></a>
 
 Use nwnnsscomp to compile and disassemble NCS files - DeNCS to decompile them.
 
