@@ -100,13 +100,21 @@ Batch convert TPC images to TGA/TXI:
 
 ### Scripts <a name="usage-scripts"></a>
 
+Extract and convert game resources:
+
 `python extract.py`
 
 **Note**: here and below, edit global variables on top of each script to point to your directories.
 
+Count unique JSON values in extracted resources:
+
 `python count_json_values.py PATH_PATTERN JSON_KEY`, e.g. `python count_json_values.py utc.json Tag`
 
+Generate Flowtron filelists from extracted DLG and TLK files:
+
 `python filelists.py SPEAKER [VORESREF] `, e.g. `python filelists.py bastila bast`
+
+Unwrap audio files based on Flowtron filelists:
 
 `python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 
