@@ -3,8 +3,8 @@ reone comes with a separate executable, containing a number of tools for inspect
 Features:
 
 * Inspect and extract BIF, ERF and RIM archives
-* Convert 2DA, GFF and TLK files to JSON
-* Convert JSON files to 2DA, GFF and TLK
+* Convert 2DA, GFF, TLK and LIP files to JSON
+* Convert JSON files to 2DA, GFF, TLK and LIP
 * Convert TPC images to TGA/TXI
 * Unwrap audio files (WAV and MP3)
 * Create RIM, ERF and MOD archives from directories
@@ -28,7 +28,7 @@ Extract an ERF/RIM file to a destination directory:
 
 `reone-tools --extract FILE_PATH --dest DEST_DIR`
 
-Convert a 2DA, GFF or TLK file to JSON:
+Convert a 2DA, GFF, TLK or LIP file to JSON:
 
 `reone-tools --to-json FILE_PATH`
 
@@ -47,6 +47,10 @@ Convert a JSON file to TLK:
 Convert a TPC image to TGA/TXI:
 
 `reone-tools --to-tga FILE_PATH`
+
+Convert a JSON file to LIP:
+
+`reone-tools --to-lip FILE_PATH`
 
 Unwrap an audio file:
 
