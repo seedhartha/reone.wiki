@@ -20,7 +20,7 @@ Features:
 - Create RIM, ERF and MOD archives from directories
 - Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
 
-We also provide Python scripts to automate extraction and analysis of extracted resources.
+We also provide Python scripts to automate resource extraction and processing of extracted resources.
 
 ## Usage <a name="usage"></a>
 
