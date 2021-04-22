@@ -80,10 +80,6 @@ Batch convert TPC images to TGA/TXI:
 
 **Note**: same principle applies to batch processing 2DA, GFF, etc.
 
-## Configuration
-
-Game and destination directories can be set from the configuration file named "reone-tools.cfg".
-
 ## Other Resources
 
 Use nwnnsscomp to disassemble NCS files, DeNCS to decompile and Kotor Tool to compile them.
