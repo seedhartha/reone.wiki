@@ -92,11 +92,11 @@ Batch convert TPC images to TGA/TXI:
 
 `python extract.py`
 
-`python count_json_values.py`
+`python count_json_values.py PATH_PATTERN JSON_KEY`, e.g. `python count_json_values.py utc.json Tag`
 
-`python filelists.py`
+`python filelists.py SPEAKER [VORESREF] `, e.g. `python filelists.py bastila bast`
 
-`python unwrap.py`
+`python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 
 ## Other Tools
 
