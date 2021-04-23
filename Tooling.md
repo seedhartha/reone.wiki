@@ -58,13 +58,13 @@ Convert a JSON file to TLK:
 
 `reone-tools --to-tlk FILE_PATH`
 
-Convert a TPC image to TGA/TXI:
-
-`reone-tools --to-tga FILE_PATH`
-
 Convert a JSON file to LIP:
 
 `reone-tools --to-lip FILE_PATH`
+
+Convert a TPC image to TGA/TXI:
+
+`reone-tools --to-tga FILE_PATH`
 
 Unwrap an audio file:
 
@@ -113,6 +113,10 @@ Count unique JSON values in extracted resources:
 Inspect a LIP file by StrRef:
 
 `python inspect_lip.py STRREF`
+
+Compose a LIP file given text and sound length:
+
+`python compose_lip.py`
 
 Generate Flowtron filelists from extracted DLG and TLK files:
 
