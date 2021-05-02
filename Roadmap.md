@@ -14,17 +14,14 @@ Focus of this release is on polishing existing features and making both Endar Sp
 - [x] Graphics: fog
 - [x] Graphics: fix shadow resolution (directional lights)
 - [x] Tool to convert LIP to JSON and vice versa
-- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
-- [ ] Footstep sounds
-- [ ] Combat: dual wielding: second attack, penalties
-- [ ] Combat: critical threat
-- [ ] GUI: party inventory
-- [ ] GUI: journal
 
 ### Release 1.0
 
 ETA: Q4 2021
 
+- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
+- [ ] Combat: dual wielding: second attack, penalties
+- [ ] Combat: critical threat
 - [ ] Non-English language support
 - [ ] Game difficulty
 - [ ] Encounters
@@ -38,15 +35,17 @@ ETA: Q4 2021
 - [ ] Workbenches
 - [ ] Stealth
 - [ ] Listening patterns
+- [ ] GUI: party inventory
+- [ ] GUI: journal
 - [ ] GUI: confirm dialog
 - [ ] GUI: messages
 - [ ] GUI: options
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
+- [ ] Footsteps: particles, sounds
 - [ ] Graphics: lighting emitters
 - [ ] Graphics: lens flares
-- [ ] Graphics: footstep particles
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: danglymeshes
 - [ ] Performance: replace Dijkstra pathfinding with A*
