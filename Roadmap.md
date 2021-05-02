@@ -8,8 +8,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.18
 
-Focus of this release is on polishing existing features and making both Endar Spire and Taris Upper City modules completable.
-
 - [x] Python scripts: resource extraction and processing, LIP files
 - [x] Graphics: fog
 - [x] Graphics: fix shadow resolution (directional lights)
