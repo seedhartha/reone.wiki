@@ -14,7 +14,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
 - [x] Graphics: danglymeshes
-- [ ] Graphics: lens flares
+- [x] Graphics: lens flares
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
