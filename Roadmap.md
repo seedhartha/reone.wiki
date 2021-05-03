@@ -13,7 +13,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fix shadow resolution (directional lights)
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
-- [ ] Graphics: danglymeshes
+- [x] Graphics: danglymeshes
 - [ ] Graphics: SSAO
 - [ ] Graphics: lens flares
 - [ ] Footsteps: particles, sounds
