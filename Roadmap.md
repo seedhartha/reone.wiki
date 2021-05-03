@@ -12,6 +12,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fog
 - [x] Graphics: fix shadow resolution (directional lights)
 - [x] Tool to convert LIP to JSON and vice versa
+- [x] Non-English language support
 
 ### Release 1.0
 
@@ -20,7 +21,6 @@ ETA: Q4 2021
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
-- [ ] Non-English language support
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
