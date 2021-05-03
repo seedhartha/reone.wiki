@@ -14,8 +14,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
 - [ ] Graphics: danglymeshes
-- [ ] Graphics: SSAO
 - [ ] Graphics: lens flares
+- [ ] Graphics: SSAO
 
 ### Release 1.0
 
