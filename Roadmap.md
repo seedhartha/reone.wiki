@@ -15,13 +15,13 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Non-English language support
 - [x] Graphics: danglymeshes
 - [ ] Graphics: lens flares
+- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Footsteps: particles, sounds
 
 ### Release 1.0
 
 ETA: Q4 2021
 
-- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
 - [ ] Game difficulty
