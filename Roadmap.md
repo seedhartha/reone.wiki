@@ -14,7 +14,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
 - [x] Graphics: danglymeshes
-- [ ] Graphics: SSAO
 - [ ] Graphics: lens flares
 - [ ] Footsteps: particles, sounds
 
@@ -57,6 +56,7 @@ ETA: Q4 2021
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
+- [ ] Graphics: SSAO
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
