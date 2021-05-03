@@ -14,8 +14,9 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
 - [ ] Graphics: danglymeshes
-- [ ] Graphics: lens flares
 - [ ] Graphics: SSAO
+- [ ] Graphics: lens flares
+- [ ] Footsteps: particles, sounds
 
 ### Release 1.0
 
@@ -30,7 +31,6 @@ ETA: Q4 2021
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Item properties
-- [ ] Footsteps: particles, sounds
 - [ ] Grenades
 - [ ] Mines
 - [ ] Stores
