@@ -13,6 +13,11 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fix shadow resolution (directional lights)
 - [x] Tool to convert LIP to JSON and vice versa
 - [x] Non-English language support
+- [ ] Graphics: danglymeshes
+- [ ] Graphics: SSAO
+- [ ] Graphics: lens flares
+- [ ] Graphics: lightsaber blade deformation
+- [ ] Graphics: lighting emitters
 
 ### Release 1.0
 
@@ -42,10 +47,6 @@ ETA: Q4 2021
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
 - [ ] Footsteps: particles, sounds
-- [ ] Graphics: lighting emitters
-- [ ] Graphics: lens flares
-- [ ] Graphics: lightsaber blade deformation
-- [ ] Graphics: danglymeshes
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
@@ -56,7 +57,6 @@ ETA: Q4 2021
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
-- [ ] Graphics: SSAO
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
