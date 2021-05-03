@@ -16,8 +16,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [ ] Graphics: danglymeshes
 - [ ] Graphics: SSAO
 - [ ] Graphics: lens flares
-- [ ] Graphics: lightsaber blade deformation
-- [ ] Graphics: lighting emitters
 
 ### Release 1.0
 
@@ -32,6 +30,7 @@ ETA: Q4 2021
 - [ ] Feats
 - [ ] Force Powers
 - [ ] Item properties
+- [ ] Footsteps: particles, sounds
 - [ ] Grenades
 - [ ] Mines
 - [ ] Stores
@@ -46,7 +45,8 @@ ETA: Q4 2021
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
-- [ ] Footsteps: particles, sounds
+- [ ] Graphics: lightsaber blade deformation
+- [ ] Graphics: lighting emitters
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
