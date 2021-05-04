@@ -6,18 +6,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
-### Release 0.18
-
-- [x] Python scripts: resource extraction and processing, LIP files
-- [x] Graphics: fog
-- [x] Graphics: fix shadow resolution (directional lights)
-- [x] Tool to convert LIP to JSON and vice versa
-- [x] Non-English language support
-- [x] Graphics: danglymeshes
-- [x] Graphics: lens flares
-- [x] Graphics: grass lightmapping
-- [x] Footsteps sounds
-
 ### Release 1.0
 
 ETA: Q4 2021
