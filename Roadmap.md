@@ -17,14 +17,14 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: lens flares
 - [x] Graphics: grass lightmapping
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
-- [ ] Combat: dual wielding: second attack, penalties
-- [ ] Combat: critical threat
 - [ ] Footsteps: particles, sounds
 
 ### Release 1.0
 
 ETA: Q4 2021
 
+- [ ] Combat: dual wielding: second attack, penalties
+- [ ] Combat: critical threat
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
