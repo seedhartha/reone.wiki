@@ -16,7 +16,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: danglymeshes
 - [x] Graphics: lens flares
 - [x] Graphics: grass lightmapping
-- [ ] Footsteps sounds
+- [x] Footsteps sounds
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
 ### Release 1.0
