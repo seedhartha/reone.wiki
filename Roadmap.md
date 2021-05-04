@@ -17,7 +17,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: lens flares
 - [x] Graphics: grass lightmapping
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
-- [ ] Footsteps: particles, sounds
+- [ ] Footsteps sounds
 
 ### Release 1.0
 
@@ -47,6 +47,7 @@ ETA: Q4 2021
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: lighting emitters
+- [ ] Graphics: footstep particles
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
