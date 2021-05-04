@@ -15,7 +15,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules_v4.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/modules_v5.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
@@ -26,7 +26,7 @@ Source code is organized into multiple modules, each module being on a different
 - _libgui_ contains the GUI subsystem
 - _libscript_ contains the scripting subsystem
 - _libvideo_ contains the video playback subsystem
-- _librender_ contains the rendering subsystem
+- _libgraphics_ contains the graphics subsystem
 - _libaudio_ contains the audio subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
