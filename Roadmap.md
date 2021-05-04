@@ -15,6 +15,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Non-English language support
 - [x] Graphics: danglymeshes
 - [x] Graphics: lens flares
+- [x] Graphics: grass lightmapping
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
