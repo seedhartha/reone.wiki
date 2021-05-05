@@ -128,6 +128,8 @@ Unwrap audio files based on Flowtron filelists:
 
 ## Other Tools <a name="other-tools"></a>
 
+Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to create and edit NSS files.
+
 Use nwnnsscomp to compile and disassemble NCS files - DeNCS to decompile them.
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) in combination with MDLops/MDLedit to import & export MDL, LYT and PTH files.
