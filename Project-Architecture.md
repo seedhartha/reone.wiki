@@ -40,7 +40,7 @@ Source code is organized into multiple modules, each module being on a different
 
 ![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
 
-Main game loop follows a typical "handle input, update, render" pattern.
+Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`.
 
 ### Game Objects <a name="game-objects"></a>
 
