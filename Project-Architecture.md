@@ -2,16 +2,17 @@ Table of contents:
 
 1. [Modules](#modules)
     1. [Executables](#executables)
-    2. [Libraries](#libraries)
-2. [Design Patterns](#design-patterns)
-3. [Game Loop](#game-loop)
-4. [Game Objects](#game-objects)
-5. [Resource Management](#resource-management)
-6. [Scripting](#scripting)
-7. [Graphics](#graphics)
+    1. [Libraries](#libraries)
+1. [Design Patterns](#design-patterns)
+1. [Game Logic](#game-logic)
+    1. [Game Loop](#game-loop)
+    1. [Game Objects](#game-objects)
+1. [Resource Management](#resource-management)
+1. [Scripting](#scripting)
+1. [Graphics](#graphics)
     1. [Models](#models)
-    2. [Scene Management](#scene-management)
-8. [Threading Model](#threading-model)
+    1. [Scene Management](#scene-management)
+1. [Threading Model](#threading-model)
 
 ## Modules <a name="modules"></a>
 
@@ -41,13 +42,15 @@ Plurals denote classes that provide a particular type of entities, e.g. `Resourc
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
-## Game Loop <a name="game-loop"></a>
+## Game Logic <a name="game-logic"></a>
+
+### Game Loop <a name="game-loop"></a>
 
 ![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern.
 
-## Game Objects <a name="game-objects"></a>
+### Game Objects <a name="game-objects"></a>
 
 ![](https://github.com/seedhartha/reone/raw/master/images/objects_v1.jpg)
 
