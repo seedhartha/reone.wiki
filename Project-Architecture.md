@@ -52,6 +52,8 @@ Game objects are instantiated from blueprints (aka templates).
 
 ## Resource Management <a name="resource-management"></a>
 
+Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
+
 Resource management is encapsulated in the `Resources` class. Internally it has a prioritized list of resource providers, that it queries for resources by ResRef and ResType.
 
 Getter functions in `Resources` return either raw data or generic structures, such as `TwoDA` and `GffStruct`, that need to be processed by a higher level entity.
