@@ -56,6 +56,8 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 
 `Resources` contains a prioritized list of resource providers, that is queries for resources by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run.
 
+`Resources` locates, caches and provides resources in their low-level form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
+
 ## Scripting <a name="scripting"></a>
 
 NCS scripts are loaded by `NcsReader`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
