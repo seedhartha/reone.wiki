@@ -44,6 +44,8 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 ## Game Logic <a name="game-logic"></a>
 
+`Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
+
 ### Game Loop <a name="game-loop"></a>
 
 ![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
