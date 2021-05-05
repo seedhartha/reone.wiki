@@ -126,6 +126,10 @@ Unwrap audio files based on Flowtron filelists:
 
 `python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 
+Bootstrap modules from other modules:
+
+`python bootstrap_mod.py`
+
 ## Other Tools <a name="other-tools"></a>
 
 Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to create and edit NSS files.
