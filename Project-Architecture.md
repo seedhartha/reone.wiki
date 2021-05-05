@@ -50,6 +50,10 @@ All game objects inherit from either the `Object` or the `SpatialObject` class. 
 
 Game objects are instantiated from blueprints (aka templates).
 
+## Scene Management <a name="scene-management"></a>
+
+Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+
 ## Resource Management <a name="resource-management"></a>
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
@@ -59,12 +63,6 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 `Resources` locates, caches and provides resources in their generic form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
 
 `2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
-
-## Scripting <a name="scripting"></a>
-
-NCS scripts are loaded by `NcsReader`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
-
-Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in `nwscript.nss` files.
 
 ## Graphics <a name="graphics"></a>
 
@@ -80,9 +78,11 @@ Rendering passes are defined by `*RenderPipeline` classes.
 
 Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
 
-## Scene Management <a name="scene-management"></a>
+## Scripting <a name="scripting"></a>
 
-Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+NCS scripts are loaded by `NcsReader`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
+
+Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in `nwscript.nss` files.
 
 ## Design Patterns <a name="design-patterns"></a>
 
