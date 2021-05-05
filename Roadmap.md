@@ -34,7 +34,7 @@ ETA: Q4 2021
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lightsaber blade deformation
-- [ ] Graphics: lighting emitters
+- [ ] Graphics: P2P, lighting emitters
 - [ ] Graphics: footstep particles
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: static geometry batching
