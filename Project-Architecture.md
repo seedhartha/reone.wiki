@@ -64,7 +64,7 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 
 NCS scripts are loaded by `NcsReader`s into `ScriptProgram`s and are executed by `ScriptExecution`s.
 
-Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror the functions found in `nwscript.nss` files.
+Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in `nwscript.nss` files.
 
 ## Graphics <a name="graphics"></a>
 
