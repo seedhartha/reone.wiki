@@ -52,7 +52,11 @@ Game objects are instantiated from blueprints (aka templates).
 
 ## Scene Management <a name="scene-management"></a>
 
-Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+reone uses a scene graph to manage drawable objects and their relations. Particularly, scene graph is responsible for the draw order, dynamic lighting, dynamic shadows, particle system, grass, lens flares and etc.
+
+`Area` class fills and updates the scene graph, adding room and object models to the associated `SceneGraph` as root scene nodes.
+
+Each frame, meshes, lights and emitters are extracted from root scene nodes - they are grouped and sorted by distance to the camera.
 
 ## Resource Management <a name="resource-management"></a>
 
