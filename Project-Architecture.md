@@ -58,7 +58,7 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 
 `Resources` locates, caches and provides resources in their generic form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
 
-`2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a database table and a JSON file respectively.
+`2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
 
 ## Scripting <a name="scripting"></a>
 
