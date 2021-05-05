@@ -76,7 +76,7 @@ Rendering passes are defined by `*RenderPipeline` classes.
 
 ### Models <a name="models"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/models_v1.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/models_v2.jpg)
 
 Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
 
