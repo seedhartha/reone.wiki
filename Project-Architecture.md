@@ -54,11 +54,11 @@ Game objects are instantiated from blueprints (aka templates).
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
 
-
-
 `Resources` class contains a prioritized list of resource providers, that is queries for resources by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run.
 
 `Resources` locates, caches and provides resources in their generic form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
+
+`2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a database table and a JSON file respectively.
 
 ## Scripting <a name="scripting"></a>
 
