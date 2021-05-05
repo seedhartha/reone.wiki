@@ -3,7 +3,6 @@ Table of contents:
 1. [Modules](#modules)
     1. [Executables](#executables)
     1. [Libraries](#libraries)
-1. [Design Patterns](#design-patterns)
 1. [Game Logic](#game-logic)
     1. [Game Loop](#game-loop)
     1. [Game Objects](#game-objects)
@@ -12,6 +11,7 @@ Table of contents:
 1. [Graphics](#graphics)
     1. [Models](#models)
     1. [Scene Management](#scene-management)
+1. [Design Patterns](#design-patterns)
 1. [Threading Model](#threading-model)
 
 ## Modules <a name="modules"></a>
@@ -31,16 +31,6 @@ Source code is organized into multiple modules, each module being on a different
 - _libaudio_ contains the audio subsystem
 - _libresource_ contains the resource management subsystem
 - _libcommon_ contains common utility classes and functions
-
-## Design Patterns <a name="design-patterns"></a>
-
-`types.h` files contain constants, enums and typedefs that do not belong to a particular class.
-
-`*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
-
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. These classes are typically singletons.
-
-File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 ## Game Logic <a name="game-logic"></a>
 
@@ -87,6 +77,16 @@ Models are loaded from MDL files and have a tree-like structure, where each node
 ### Scene Management <a name="scene-management"></a>
 
 Draw order and dynamic lighting are handled using a scene graph. During area load, room and object models are added to the scene graph as root scene nodes. Then, every frame, meshes and lights are extracted from the root scene nodes - transparent meshes are sorted by their distance to the camera.
+
+## Design Patterns <a name="design-patterns"></a>
+
+`types.h` files contain constants, enums and typedefs that do not belong to a particular class.
+
+`*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
+
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. These classes are typically singletons.
+
+File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 ## Threading Model <a name="threading-model"></a>
 
