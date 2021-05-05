@@ -56,7 +56,7 @@ reone uses a scene graph to manage drawable objects and their relations. Particu
 
 `Area` class fills and updates the scene graph, adding room and object models to the associated `SceneGraph` as root scene nodes.
 
-Each frame, meshes, lights and emitters are extracted from root scene nodes - they are grouped and sorted by distance to the camera.
+Each frame, meshes, lights and emitters are extracted from root scene nodes. Prior to rendering, these are grouped and sorted by their distance to the camera.
 
 ## Resource Management <a name="resource-management"></a>
 
