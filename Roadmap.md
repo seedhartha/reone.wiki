@@ -36,8 +36,8 @@ ETA: Q4 2021
 - [ ] Graphics: P2P, lighting emitters
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
+- [ ] Graphics: Bezier keyframes
 - [ ] Performance: replace Dijkstra pathfinding with A*
-- [ ] Performance: static geometry batching
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
 ## Post-1.0
