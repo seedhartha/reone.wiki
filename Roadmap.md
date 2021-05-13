@@ -6,11 +6,15 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
+### Release 0.19
+
+- [ ] Graphics: P2P, lighting emitters
+- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
+
 ### Release 1.0
 
 ETA: Q4 2021
 
-- [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
 - [ ] Game difficulty
@@ -33,7 +37,6 @@ ETA: Q4 2021
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
-- [ ] Graphics: P2P, lighting emitters
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
