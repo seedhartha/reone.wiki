@@ -71,9 +71,7 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 
 reone uses a scene graph to manage drawable objects and their relations. Particularly, scene graph is responsible for the draw order, dynamic lighting, dynamic shadows, particle system, grass, lens flares and etc.
 
-`Area` class fills and updates the `SceneGraph`, adding room and object models as root scene nodes.
-
-Each frame, meshes, lights and emitters are extracted from root scene nodes. Prior to rendering, these are grouped and sorted by their distance to the camera.
+`Area` adds room and object models to `SceneGraph` as root scene nodes. Each frame `SceneGraph` extracts meshes, lights and emitters from root scene nodes. Prior to rendering, these are grouped and sorted by their distance to the camera.
 
 ## Graphics <a name="graphics"></a>
 
@@ -82,8 +80,6 @@ reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Render
 Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
 
 Rendering passes are defined by `*RenderPipeline` classes.
-
-Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively.
 
 ## Scripting <a name="scripting"></a>
 
