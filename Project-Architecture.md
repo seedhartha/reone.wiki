@@ -37,7 +37,7 @@ Source code is organized into multiple modules, each module being on a different
 
 `*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
 
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. These classes are typically singletons.
+Plurals denote classes that are singletons and provide a particular type of entities, e.g. `Resources`, `Models`.
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
@@ -63,7 +63,7 @@ Game objects are instantiated from blueprints (aka templates).
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
 
-`Resources` class contains a prioritized list of resource providers, that is queries for resources by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` locates, caches and provides resources in their generic form: 2DA, GFF or raw data. These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts` and etc.
+`Resources` class contains a prioritized list of resource providers, that is queries by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` provides 2DA/GFF files or raw data. These are later processsed by a higher-level entity, e.g. `Models`, `Scripts` and etc. 
 
 `2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
 
