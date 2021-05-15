@@ -10,7 +10,6 @@ Table of contents:
 1. [Resource Management](#resource-management)
 1. [Scene Management](#scene-management)
 1. [Graphics](#graphics)
-    1. [Models](#models)
 1. [Scripting](#scripting)
 1. [Threading Model](#threading-model)
 
