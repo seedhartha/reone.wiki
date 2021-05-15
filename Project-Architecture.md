@@ -64,9 +64,7 @@ Game objects are instantiated from blueprints (aka templates).
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
 
-`Resources` class contains a prioritized list of resource providers, that is queries for resources by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run.
-
-`Resources` locates, caches and provides resources in their generic form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
+`Resources` class contains a prioritized list of resource providers, that is queries for resources by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` locates, caches and provides resources in their generic form (2DA, GFF or raw data). These resources are later processed by a higher-level entity, e.g. `Models`, `Scripts`, etc.
 
 `2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
 
@@ -88,9 +86,7 @@ Rendering passes are defined by `*RenderPipeline` classes.
 
 ### Models <a name="models"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/models_v2.jpg)
-
-Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively. `SceneNodeAnimator` is responsible for applying `Animation`s to the associated `ModelSceneNode`.
+Models are loaded from MDL files and have a tree-like structure, where each node has an arbitrary number of children. `ModelSceneNode` and `ModelNodeSceneNode` mirror that structure - they are, in essence, instances of `Model` and `ModelNode` respectively.
 
 ## Scripting <a name="scripting"></a>
 
