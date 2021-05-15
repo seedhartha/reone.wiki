@@ -8,7 +8,6 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.19
 
-- [ ] Graphics: Bezier keyframes
 - [ ] Graphics: P2P, lighting emitters
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
@@ -40,6 +39,7 @@ ETA: Q4 2021
 - [ ] GUI: map "fog of war"
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
+- [ ] Graphics: Bezier keyframes
 - [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
