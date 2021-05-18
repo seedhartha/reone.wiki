@@ -9,6 +9,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 ### Release 0.19
 
 - [x] Graphics: P2P emitters
+- [ ] Graphics: lighting emitters
 - [ ] Feats
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
@@ -37,7 +38,6 @@ ETA: Q4 2021
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
-- [ ] Graphics: lighting emitters
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
