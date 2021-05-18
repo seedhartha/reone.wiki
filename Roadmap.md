@@ -10,7 +10,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 - [x] Graphics: P2P emitters
 - [x] Graphics: lightning emitters
-- [ ] Graphics: fix render order between particles and grass
+- [x] Graphics: fix render order between particles and grass
 - [ ] Feats
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
