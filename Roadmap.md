@@ -8,7 +8,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.19
 
-- [ ] Graphics: P2P emitters
+- [x] Graphics: P2P emitters
 - [ ] Feats
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
