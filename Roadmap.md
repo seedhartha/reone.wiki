@@ -8,6 +8,10 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.19
 
+- [ ] Combat: dual wielding: second attack, penalties
+- [ ] Combat: critical threat
+- [ ] Feats
+- [ ] Force Powers
 - [ ] Graphics: P2P, lighting emitters
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
@@ -15,13 +19,9 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ETA: Q4 2021
 
-- [ ] Combat: dual wielding: second attack, penalties
-- [ ] Combat: critical threat
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
-- [ ] Feats
-- [ ] Force Powers
 - [ ] Item properties
 - [ ] Grenades
 - [ ] Mines
