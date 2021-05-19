@@ -11,8 +11,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: P2P emitters
 - [x] Graphics: lightning emitters
 - [x] Graphics: fix render order between particles and grass
+- [x] Force Powers: loading
 - [ ] Feats: loading, attack actions
-- [ ] Force Powers: loading
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
