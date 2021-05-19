@@ -24,7 +24,7 @@ ETA: Q4 2021
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
-- [ ] Force Powers
+- [ ] Force Powers: usage
 - [ ] Item properties
 - [ ] Grenades
 - [ ] Mines
