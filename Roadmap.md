@@ -32,6 +32,7 @@ ETA: Q4 2021
 - [ ] Stealth
 - [ ] Listening patterns
 - [ ] GUI: party inventory
+- [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: journal
 - [ ] GUI: confirm dialog
 - [ ] GUI: messages
