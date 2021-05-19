@@ -12,6 +12,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: lightning emitters
 - [x] Graphics: fix render order between particles and grass
 - [x] Force Powers: loading
+- [x] Walking as party leader
 - [ ] Feats: loading, attack actions
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
