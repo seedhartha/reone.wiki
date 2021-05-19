@@ -12,6 +12,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: lightning emitters
 - [x] Graphics: fix render order between particles and grass
 - [ ] Feats: loading, attack actions
+- [ ] Force Powers: loading, use actions
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
@@ -33,6 +34,7 @@ ETA: Q4 2021
 - [ ] Listening patterns
 - [ ] GUI: party inventory
 - [ ] GUI: feats (character/chargen/levelup screen)
+- [ ] GUI: Force Powers (character/chargen/levelup screen)
 - [ ] GUI: journal
 - [ ] GUI: confirm dialog
 - [ ] GUI: messages
