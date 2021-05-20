@@ -68,7 +68,6 @@ ETA: Q4 2021
 
 ## Technical Debt
 
-- Consider replacing singletons with dependency injection
 - Revise 3D control creation: reduce duplication, improve performance
 - Integrate libs3tc into librender
 - Use Boost.Process to create a child process in the launcher
