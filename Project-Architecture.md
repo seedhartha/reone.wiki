@@ -37,9 +37,7 @@ Source code is organized into multiple modules, each module being on a different
 
 `*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
 
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`.
-
-`*Services` initialize and provide injectable dependencies per module (Service Locator pattern).
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. `*Services` initialize and provide injectable dependencies per module (Service Locator pattern).
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
