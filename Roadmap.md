@@ -13,6 +13,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fix render order between particles and grass
 - [x] Force Powers: loading
 - [x] Walking as party leader
+- [ ] Graphics: ambient-only lights
 - [ ] Feats: loading, attack actions
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
@@ -43,7 +44,6 @@ ETA: Q4 2021
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: map "fog of war"
-- [ ] Graphics: ambient-only lights
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
