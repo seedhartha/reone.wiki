@@ -35,11 +35,11 @@ Source code is organized into multiple modules, each module being on a different
 
 `types.h` files contain constants, enums and typedefs that do not belong to a particular class.
 
-`*util.(h|cpp)` files contain utility functions and global variables that do not belong to a particular class.
-
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. `*Services` initialize and provide injectable dependencies per each module (Service Locator pattern).
+`*util.(h|cpp)` files contain utility functions that do not belong to a particular class.
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
+
+Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. `*Services` initialize and provide injectable dependencies per each module (Service Locator pattern).
 
 ## Game Logic <a name="game-logic"></a>
 
