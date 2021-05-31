@@ -41,9 +41,13 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources`, `Models` and `Classes`.
 
+### Dependency Injection
+
+Recently, reone has migrated from singleton-based architecture to dependency injection. Dependencies are grouped in `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services.
+
 ## Game Logic <a name="game-logic"></a>
 
-`Game` class is the entry point to the game logic. It contains the main game loop and behaves as a facade.
+`Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
 
 ### Game Loop <a name="game-loop"></a>
 
