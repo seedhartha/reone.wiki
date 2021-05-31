@@ -43,7 +43,7 @@ Plurals denote classes that load, cache and provide a particular type of objects
 
 ### Dependency Injection
 
-Recently, reone has migrated from singleton-based architecture to dependency injection. Dependencies are grouped in `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services.
+Recently, reone has migrated from singleton-based architecture to dependency injection. Dependencies are grouped in `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services. These services, either individual or a whole group, are then constructor-injected into target classes.
 
 ## Game Logic <a name="game-logic"></a>
 
