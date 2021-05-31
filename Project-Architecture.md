@@ -4,6 +4,7 @@ Table of contents:
     1. [Executables](#executables)
     1. [Libraries](#libraries)
 1. [Design Patterns](#design-patterns)
+    1. [Dependency Injection](#dependency-injection)
 1. [Game Logic](#game-logic)
     1. [Game Loop](#game-loop)
     1. [Game Objects](#game-objects)
@@ -41,7 +42,7 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources`, `Models` and `Classes`.
 
-### Dependency Injection
+### Dependency Injection <a name="dependency-injection"></a>
 
 Recently, reone has migrated from singleton-based architecture to dependency injection. Dependencies are grouped in `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services. These services, either individual or a whole group, are then constructor-injected into target classes.
 
