@@ -104,7 +104,7 @@ Extract and convert game resources:
 
 `python extract.py`
 
-**Note**: here and below, edit global variables on top of each script to point to your directories.
+**Note**: here and below, either choose directories via a file dialog when asked, or modify scripts to set directory paths.
 
 Count unique JSON values in extracted resources:
 
