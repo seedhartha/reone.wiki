@@ -15,6 +15,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fading lights
 - [x] Walking as party leader
 - [x] Force Powers: loading
+- [ ] Graphics: fix danglymeshes
 - [ ] Feats: loading, attack actions
 - [ ] Combat: dual wielding: second attack, penalties
 - [ ] Combat: critical threat
