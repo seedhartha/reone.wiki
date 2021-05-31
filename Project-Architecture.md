@@ -39,11 +39,11 @@ Source code is organized into multiple modules, each module being on a different
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
-Plurals denote classes that provide a particular type of entities, e.g. `Resources`, `Models`. `*Services` initialize and provide injectable dependencies per each module (Service Locator pattern).
+Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources`, `Models`.
 
 ## Game Logic <a name="game-logic"></a>
 
-`Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
+`Game` class is the entry point to the game logic. It contains the main game loop and behaves as a facade.
 
 ### Game Loop <a name="game-loop"></a>
 
