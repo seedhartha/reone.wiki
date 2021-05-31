@@ -84,7 +84,7 @@ reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Render
 
 Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
 
-Rendering passes are defined in `*RenderPipeline` classes.
+Render passes are encapsulated in `*RenderPipeline` classes.
 
 ## Scripting <a name="scripting"></a>
 
