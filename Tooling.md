@@ -120,7 +120,7 @@ Compose a LIP file given text and sound length:
 
 Generate Flowtron filelists from extracted DLG and TLK files:
 
-`python filelists.py SPEAKER [VORESREF] `, e.g. `python filelists.py bastila bast`
+`python filelists.py DLG_SPEAKER [DLG_VORESREF] [SPEAKER_ID]`, e.g. `python filelists.py bastila bast 0`
 
 Unwrap audio files based on Flowtron filelists:
 
