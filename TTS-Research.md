@@ -81,7 +81,7 @@ Begin with picking a model and a speaker that resemble your character the most. 
     2. Set `train_config.batch_size` to a lower number depending on your GPU power
     3. Set `data_config.training_files` and `data_config.validation_files` to point to generated filelists
     4. Set `model_config.n_speakers` to a number of speakers in the model
-2. Fine-tune a model: `python train.py -c config.json -p train_config.warmstart_checkpoint_path=MODEL_PATH train_config.finetune_layers=["speaker_embedding.weight"]`
+2. Fine-tune a model: `python train.py -c config.json -p data_config.use_attn_prior=0 train_config.warmstart_checkpoint_path=MODEL_PATH train_config.finetune_layers=["speaker_embedding.weight"]`
 
 **Note**: when fine-tuning a model, validation loss tends to plateau at around 10,000 iterations
 
