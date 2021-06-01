@@ -16,7 +16,7 @@ LJS|Single (female)|
 LibriTTS|Around 100|Clean
 LibriTTS2K|Around 2000|Various
 
-### LibriTTS2K Speakers
+### LibriTTS Speakers
 
 ```
 40 78 83 87 118 125 196 200 250 254 374 405 446 460 587 669 696 730 831 887 1069 1088 1116 1246 1263
