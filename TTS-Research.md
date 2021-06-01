@@ -45,11 +45,12 @@ LibriTTS2K|Around 2000|Various
 
 ## Inference
 
-`python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -t "Hello, world!" -i SPEAKER_ID -s 0.5 -n 4000`
+1. Set `data_config.training_files` and `data_config.validation_files` to point to the model filelists
+2. Set `model_config.n_speakers` in config.json to a number of speakers in the model
+3. `python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -t "Hello, world!" -i SPEAKER_ID -s 0.5 -n 4000`
 
 **Notes**:
 
-- Set model_config.n_speakers in config.json to a number of speakers in the model
 - MODEL_PATH is a path to either a downloaded model (e.g., `models/flowtron_libritts2p3k.pt`), or the model you've trained (e.g., `outdir/model_10000`)
 - SPEAKER_ID must reference a valid speaker within the model
 - Argument `-s` sets speech variation - increase to add expressiveness
