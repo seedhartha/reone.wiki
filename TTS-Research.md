@@ -65,9 +65,7 @@ Begin with picking a model and a speaker that resemble your character the most. 
 2. Generate Flowtron filelists for a particular character using [scripts/flowtron/filelists.py](https://github.com/seedhartha/reone/blob/master/scripts/flowtron/filelists.py)
 3. Unwrap audio files based on generated filelists using [scripts/flowtron/unwrap.py](https://github.com/seedhartha/reone/blob/master/scripts/flowtron/unwrap.py)
 4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
-5. Place generated filelists under flowtron/filelists and edit them:
-    1. Update sound paths to point to resampled audio files
-    2. Change speaker ID (last column) to reference a valid speaker within the model
+5. Place generated filelists under flowtron/filelists and edit sound paths to point to resampled audio files
 
 **Note**: refer to [[Tooling]] for information on running Python scripts.
 
