@@ -45,9 +45,10 @@ LibriTTS2K|Around 2000|Various
 
 ## Inference
 
-1. Set `data_config.training_files` and `data_config.validation_files` to point to the model filelists
-2. Set `model_config.n_speakers` in config.json to a number of speakers in the model
-3. `python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -t "Hello, world!" -i SPEAKER_ID -s 0.5 -n 4000`
+1. Edit config.json:
+    1. Set `data_config.training_files` and `data_config.validation_files` to point to the model filelists
+    2. Set `model_config.n_speakers` to a number of speakers in the model
+2. `python inference.py -c config.json -w models/waveglow_256channels_universal_v4.pt -f MODEL_PATH -t "Hello, world!" -i SPEAKER_ID -s 0.5 -n 4000`
 
 **Notes**:
 
