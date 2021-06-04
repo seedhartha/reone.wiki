@@ -17,8 +17,9 @@ General goals:
 
 Features:
 
-- [ ] Game difficulty
+- [ ] Credits
 - [ ] Body bags
+- [ ] Game difficulty
 - [ ] GUI: party inventory
 
 ### Release 1.0
