@@ -8,16 +8,16 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.19
 
+- [x] Walking as party leader
 - [x] Graphics: fix render order between particles and grass
 - [x] Graphics: fix danglymeshes
 - [x] Graphics: P2P emitters
 - [x] Graphics: lightning emitters
 - [x] Graphics: ambient-only lights
 - [x] Graphics: fading lights
-- [x] Walking as party leader
+- [x] Combat: critical threat
+- [x] Combat: dual wielding: second attack, penalties
 - [x] Force Powers: loading
-- [ ] Combat: critical threat
-- [ ] Combat: dual wielding: second attack, penalties
 - [ ] Feats: loading, attack actions
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
