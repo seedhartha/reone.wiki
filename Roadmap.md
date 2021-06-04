@@ -17,8 +17,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Graphics: fading lights
 - [x] Combat: critical threat
 - [x] Combat: dual wielding: second attack, penalties
+- [x] Feats: loading
 - [x] Force Powers: loading
-- [ ] Feats: loading
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
 ### Release 1.0
