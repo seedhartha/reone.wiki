@@ -11,6 +11,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 General goals:
 
 - Fix combat
+- Polish GUI
 - Polish "end_m01aa" and "end_m02ab"
 - Ensure that "tar_m02aa" and "tar_m02ab" are playable
 
