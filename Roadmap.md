@@ -19,7 +19,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Combat: dual wielding: second attack, penalties
 - [x] Feats: loading
 - [x] Force Powers: loading
-- [ ] Game saves: screenshots, party, global variables, etc.
+- [ ] Game saves: screenshots, party, global variables
 
 ### Release 1.0
 
