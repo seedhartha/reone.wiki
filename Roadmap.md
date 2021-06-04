@@ -18,7 +18,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Combat: critical threat
 - [x] Combat: dual wielding: second attack, penalties
 - [x] Force Powers: loading
-- [ ] Feats: loading, attack actions
+- [ ] Feats: loading
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
 ### Release 1.0
@@ -28,6 +28,7 @@ ETA: Q4 2021
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
+- [ ] Feats: actions
 - [ ] Force Powers: actions
 - [ ] Item properties
 - [ ] Grenades
