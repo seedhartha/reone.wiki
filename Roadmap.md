@@ -6,20 +6,13 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
-### Release 0.19
+### Release 0.20
 
-- [x] Walking as party leader
-- [x] Graphics: fix render order between particles and grass
-- [x] Graphics: fix danglymeshes
-- [x] Graphics: P2P emitters
-- [x] Graphics: lightning emitters
-- [x] Graphics: ambient-only lights
-- [x] Graphics: fading lights
-- [x] Combat: critical threat
-- [x] Combat: dual wielding: second attack, penalties
-- [x] Game saves: screenshots, party members, global variables
-- [x] Feats: loading
-- [x] Force Powers: loading
+General goals:
+
+- Fix combat
+- Polish "end_m01aa" and "end_m02ab"
+- Ensure that "tar_m02aa" and "tar_m02ab" are playable
 
 ### Release 1.0
 
