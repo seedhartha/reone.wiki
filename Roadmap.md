@@ -11,17 +11,21 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 General goals:
 
 - Fix combat
-- Polish GUI
-- Polish "end_m01aa" and "end_m02ab"
+- Refactor GUI
+- Ensure that "end_m01aa" and "end_m01ab" are stable
 - Ensure that "tar_m02aa" and "tar_m02ab" are playable
+
+Features:
+
+- [ ] Game difficulty
+- [ ] Body bags
+- [ ] GUI: party inventory
 
 ### Release 1.0
 
 ETA: Q4 2021
 
-- [ ] Game difficulty
 - [ ] Encounters
-- [ ] Body bags
 - [ ] Feats: actions, bonuses
 - [ ] Force Powers: actions
 - [ ] Item properties
@@ -31,7 +35,6 @@ ETA: Q4 2021
 - [ ] Workbenches
 - [ ] Stealth
 - [ ] Listening patterns
-- [ ] GUI: party inventory
 - [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: Force Powers (character/chargen/levelup screen)
 - [ ] GUI: journal
