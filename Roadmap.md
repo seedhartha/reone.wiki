@@ -17,8 +17,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 - [x] Walking as party leader
 - [x] Force Powers: loading
 - [ ] Combat: critical threat
-- [ ] Feats: loading, attack actions
 - [ ] Combat: dual wielding: second attack, penalties
+- [ ] Feats: loading, attack actions
 - [ ] Game saves: screenshots, metadata, objects state, global variables, etc.
 
 ### Release 1.0
