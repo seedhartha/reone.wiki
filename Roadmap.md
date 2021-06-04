@@ -28,7 +28,7 @@ ETA: Q4 2021
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
-- [ ] Feats: actions
+- [ ] Feats: actions, stat bonuses
 - [ ] Force Powers: actions
 - [ ] Item properties
 - [ ] Grenades
