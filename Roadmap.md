@@ -22,6 +22,7 @@ Features:
 - [ ] Game difficulty
 - [ ] Saves: metadata, locals, actions
 - [ ] GUI: party inventory
+- [ ] GUI: journal
 - [ ] Performance: replace Dijkstra pathfinding with A*
 
 ### Release 1.0
@@ -41,7 +42,6 @@ ETA: Q4 2021
 - [ ] Listening patterns
 - [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: Force Powers (character/chargen/levelup screen)
-- [ ] GUI: journal
 - [ ] GUI: confirm dialog
 - [ ] GUI: messages
 - [ ] GUI: options
