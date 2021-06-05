@@ -66,9 +66,8 @@ ETA: Q4 2021
 
 ### Considered
 
-- Vanilla saved games support
-- Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 - Real-time combat
+- Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 
 ## Technical Debt
 
