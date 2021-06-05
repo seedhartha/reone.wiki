@@ -20,7 +20,7 @@ Features:
 - [ ] Credits
 - [ ] Body bags
 - [ ] Game difficulty
-- [ ] Saves: metadata, locals, actions
+- [ ] Saves: metadata, locals, delayed commands
 - [ ] GUI: party inventory
 
 ### Release 1.0
