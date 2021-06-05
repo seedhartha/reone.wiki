@@ -20,7 +20,7 @@ Features:
 - [ ] Credits
 - [ ] Body bags
 - [ ] Game difficulty
-- [ ] Saves: metadata, locals, actions
+- [ ] Saves: metadata, object stats, local variables, actions
 - [ ] GUI: party inventory
 - [ ] GUI: journal
 - [ ] Performance: replace Dijkstra pathfinding with A*
