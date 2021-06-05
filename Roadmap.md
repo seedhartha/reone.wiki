@@ -66,7 +66,7 @@ ETA: Q4 2021
 
 ### Considered
 
-- Real-time combat
+- Real-time combat ([1](https://deadlystream.com/topic/8542-reone-kotor-engine-recreation/?do=findComment&comment=81679))
 - Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
 
 ## Technical Debt
