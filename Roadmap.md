@@ -59,7 +59,7 @@ ETA: Q4 2021
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
-- [ ] Graphics: SSAO
+- [ ] Graphics: SSAO ([1](https://learnopengl.com/Advanced-Lighting/SSAO))
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
