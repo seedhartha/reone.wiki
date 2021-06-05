@@ -36,6 +36,7 @@ ETA: Q4 2021
 - [ ] Stores
 - [ ] Workbenches
 - [ ] Stealth
+- [ ] Rumble effect
 - [ ] Listening patterns
 - [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: Force Powers (character/chargen/levelup screen)
