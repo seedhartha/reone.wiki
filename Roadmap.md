@@ -11,7 +11,7 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 General goals:
 
 - Fix combat
-- Refactor GUI
+- Refactor GUI: control binding
 - Ensure that "end_m01aa" and "end_m01ab" are stable
 - Ensure that "tar_m02aa" and "tar_m02ab" are playable
 
