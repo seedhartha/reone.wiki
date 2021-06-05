@@ -22,6 +22,7 @@ Features:
 - [ ] Game difficulty
 - [ ] Saves: metadata, locals, actions
 - [ ] GUI: party inventory
+- [ ] Performance: replace Dijkstra pathfinding with A*
 
 ### Release 1.0
 
@@ -50,7 +51,6 @@ ETA: Q4 2021
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
-- [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
 ## Post-1.0
