@@ -47,7 +47,7 @@ ETA: Q4 2021
 - [ ] GUI: options
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
-- [ ] GUI: map "fog of war"
+- [ ] GUI: area exploration
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
