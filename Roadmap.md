@@ -71,4 +71,5 @@ ETA: Q4 2021
 
 ## Technical Debt
 
+- Fix Visual Studio warnings
 - Use Boost.Process to create a child process in the launcher
