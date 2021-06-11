@@ -62,6 +62,8 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 
 ## .zshrc <a name="macos-zshrc"></a>
 
+### Apple M1
+
 ```
 export PATH="/opt/homebrew/opt/openal-soft/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 export CPPFLAGS="-I/opt/homebrew/opt/openal-soft/include -I/opt/homebrew/include"
