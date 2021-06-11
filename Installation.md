@@ -21,30 +21,30 @@ Dependencies:
 
 ## Windows
 
-* Install Visual Studio 2019
-* Install CMake
-* Install [vcpkg](https://github.com/microsoft/vcpkg)
-* Install dependencies: `./vcpkg install boost-algorithm boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
-* Create a *build* directory inside the project directory and *cd* into it
-* Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
+1. Install Visual Studio 2019
+1. Install CMake
+1. Install [vcpkg](https://github.com/microsoft/vcpkg)
+1. Install dependencies: `./vcpkg install boost-algorithm boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
+1. Create a *build* directory inside the project directory and *cd* into it
+1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
 
 ### Debian / Ubuntu
 
-* Install Clang or GCC
-* Install CMake
-* Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-dev`
-* Create a *build* directory inside the project directory and *cd* into it
-* Generate Makefiles: `cmake ..`
+1. Install Clang or GCC
+1. Install CMake
+1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-dev`
+1. Create a *build* directory inside the project directory and *cd* into it
+1. Generate Makefiles: `cmake ..`
 
 ### Fedora
 
-* Install Clang or GCC
-* Install CMake
-* Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
-* Create a *build* directory inside the project directory and *cd* into it
-* Generate Makefiles: `cmake ..`
+1. Install Clang or GCC
+1. Install CMake
+1. Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
+1. Create a *build* directory inside the project directory and *cd* into it
+1. Generate Makefiles: `cmake ..`
 
 ### openSUSE
 
@@ -52,15 +52,17 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 
 ## MacOS
 
-* Install Clang or GCC
-* Install CMake
-* Install Xcode Developer tools and Homebrew
-* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
-* Add the following lines to your `~/.zshrc` file: ```
-    export PATH="/opt/homebrew/opt/openal-soft/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
-    export CPPFLAGS="-I/opt/homebrew/opt/openal-soft/include -I/opt/homebrew/include"
-    export LDFLAGS="-L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
-    export PKG_CONFIG_PATH="/opt/homebrew/opt/openal-soft/lib/pkgconfig"
-```
-* Create a *build* directory inside the project directory and cd into it
-* Generate Makefiles: `cmake ..`
+1. Install Clang or GCC
+1. Install CMake
+1. Install Xcode Developer tools and Homebrew
+1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
+1. Add [these](#macos-zshrc) lines to your `~/.zshrc` file
+1. Create a *build* directory inside the project directory and cd into it
+1. Generate Makefiles: `cmake ..`
+
+## .zshrc <a name="macos-zshrc"></a>
+
+export PATH="/opt/homebrew/opt/openal-soft/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+export CPPFLAGS="-I/opt/homebrew/opt/openal-soft/include -I/opt/homebrew/include"
+export LDFLAGS="-L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
+export PKG_CONFIG_PATH="/opt/homebrew/opt/openal-soft/lib/pkgconfig"
