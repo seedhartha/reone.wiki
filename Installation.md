@@ -54,7 +54,7 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install Xcode Developer tools and Homebrew
+1. Install Apple Developer Tools and Homebrew
 1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
 1. Add [these](#macos-zshrc) lines to your `~/.zshrc` file (optional, if all else fails)
 1. Create a *build* directory inside the project directory and cd into it
