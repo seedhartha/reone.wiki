@@ -65,8 +65,8 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 ### Apple M1
 
 ```
-export PATH="/opt/homebrew/opt/openal-soft/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
-export CPPFLAGS="-I/opt/homebrew/opt/openal-soft/include -I/opt/homebrew/include"
-export LDFLAGS="-L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
-export PKG_CONFIG_PATH="/opt/homebrew/opt/openal-soft/lib/pkgconfig"
+export PATH="$PATH:/opt/homebrew/bin:/opt/homebrew/opt/openal-soft/bin"
+export CPPFLAGS="-I/opt/homebrew/include -I/opt/homebrew/opt/openal-soft/include"
+export LDFLAGS="-L/opt/homebrew/lib -L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/Cellar/ffmpeg/4.4_1/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
+export PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/opt/homebrew/lib/pkgconfig:/opt/homebrew/Cellar/sdl2/2.0.14_1/lib/pkgconfig:/opt/homebrew/opt/openal-soft/lib/pkgconfig:/opt/homebrew/Cellar/ffmpeg/4.4_1/lib/pkgconfig"
 ```
