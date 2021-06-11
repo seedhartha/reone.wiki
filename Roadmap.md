@@ -8,6 +8,8 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ### Release 0.20
 
+ETA: July 2021
+
 General goals:
 
 - Fix combat
