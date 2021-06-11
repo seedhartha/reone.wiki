@@ -55,6 +55,13 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 * Install Clang or GCC
 * Install CMake
 * Install Xcode Developer tools and Homebrew
-* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets`
+* Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
+* Add the following lines to your `~/.zshrc` file:
+
+    export PATH="/opt/homebrew/opt/openal-soft/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+    export CPPFLAGS="-I/opt/homebrew/opt/openal-soft/include -I/opt/homebrew/include"
+    export LDFLAGS="-L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
+    export PKG_CONFIG_PATH="/opt/homebrew/opt/openal-soft/lib/pkgconfig"
+
 * Create a *build* directory inside the project directory and cd into it
 * Generate Makefiles: `cmake ..`
