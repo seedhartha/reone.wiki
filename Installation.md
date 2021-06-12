@@ -60,9 +60,9 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 1. Create a *build* directory inside the project directory and cd into it
 1. Generate Makefiles: `cmake ..`
 
-## .zshrc <a name="macos-zshrc"></a>
+### .zshrc <a name="macos-zshrc"></a>
 
-### Apple M1
+#### Apple M1
 
 ```
 export PATH="$PATH:/opt/homebrew/bin:/opt/homebrew/opt/openal-soft/bin"
