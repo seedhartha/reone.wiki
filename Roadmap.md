@@ -74,5 +74,6 @@ ETA: Q4 2021
 
 ## Technical Debt
 
+- Use forward declaration to improve compilation speed
 - Fix Visual Studio warnings
 - Use Boost.Process to create a child process in the launcher
