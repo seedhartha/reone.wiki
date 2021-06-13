@@ -16,7 +16,7 @@ Use classes to define objects with both state and behavior, structs to group rel
 
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
 
-Prefer to use `using namespace` in source files, never use them in header files.
+Prefer `using namespace` in source files, never use it in header files.
 
 Prefer smart pointers to raw pointers.
 
