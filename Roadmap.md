@@ -74,6 +74,7 @@ ETA: Q4 2021
 
 ## Technical Debt
 
+- Fix Coverity Scan build
 - Refactor GUI classes to use control binding
 - Use forward declaration to improve compilation speed
 - Use Boost.Process to create a child process in the launcher
