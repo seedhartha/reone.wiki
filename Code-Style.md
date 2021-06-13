@@ -14,11 +14,13 @@ Use `#pragma once` instead of include guards.
 
 Use classes to define objects with both state and behavior, structs to group related properties together, and global functions otherwise.
 
-Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, commands, getters, setters.
+Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
 
 Prefer to use `using namespace` in source files, never use them in header files.
 
 Prefer smart pointers to raw pointers.
+
+Prefer forward declarations to includes in header files.
 
 ## Naming <a name="naming"></a>
 
