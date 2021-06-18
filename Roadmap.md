@@ -19,7 +19,7 @@ General goals:
 
 Features:
 
-- [ ] Credits
+- [ ] Gold
 - [ ] Body bags
 - [ ] Game difficulty
 - [ ] Saves: metadata, object stats, local variables, actions
@@ -65,6 +65,7 @@ ETA: Q4 2021
 - [ ] Minigames: swoop racing
 - [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
+- [ ] Credits (endgame)
 
 ### Considered
 
