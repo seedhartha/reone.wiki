@@ -11,6 +11,7 @@ Dependencies:
     * iostreams
     * program_options
     * property_tree (tools only)
+    * unit_test_framework (tests only)
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
 * [GLEW](http://glew.sourceforge.net/)
