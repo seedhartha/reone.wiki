@@ -16,7 +16,6 @@ General goals:
 - Refactor GUI: control binding
 - Improve compilation time using precompiled headers and forward declaration
 - Ensure that "end_m01aa" and "end_m01ab" are stable
-- Ensure that "tar_m02aa" and "tar_m02ab" are playable
 
 Features:
 
