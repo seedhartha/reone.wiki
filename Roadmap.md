@@ -15,7 +15,7 @@ General goals:
 - Fix combat
 - Refactor GUI: control binding
 - Improve compilation time using precompiled headers and forward declaration
-- Modules "end_m01aa" and "end_m01ab" are playable and stable
+- Modules "end_m01aa" and "end_m01ab" are completable and stable
 
 Features:
 
