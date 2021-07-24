@@ -6,6 +6,6 @@ In Developer Mode, it is possible to load an arbitary module from the main menu.
 
 ## Physically Based Rendering
 
-To fully utilize PBR, reone requires a way to map diffuse textures to their respective metallic and roughness parameters. This is achieved using "material.2da" file. Modify [this](https://raw.githubusercontent.com/seedhartha/reone/master/res/data/material.2da.json) file as needed, convert it to 2DA using reone-tools and put it into a data directory.
+To fully utilize PBR, reone requires a way to map diffuse textures to their respective metallic and roughness parameters. This is achieved using "material.2da" file. Modify [this](https://raw.githubusercontent.com/seedhartha/reone/master/res/data/material.2da.json) file as needed, convert it to 2DA using reone-tools and put it under a data directory.
 
 Default metallic and roughness parameters are 0.0 and 0.5 respectively.
