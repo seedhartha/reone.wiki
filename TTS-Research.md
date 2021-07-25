@@ -68,7 +68,7 @@ Begin with picking a model and a speaker that resemble your character the most. 
 
 1. Extract resources to a separate directory, and convert DLG and TLK files to JSON using [scripts/extract.py](https://github.com/seedhartha/reone/blob/flowtron-scripts/scripts/extract.py)
 2. Generate Flowtron filelists for a particular character using [scripts/flowtron/filelists.py](https://github.com/seedhartha/reone/blob/flowtron-scripts/scripts/flowtron/filelists.py): `python filelists.py DLG_SPEAKER [DLG_VORESREF] [SPEAKER_ID]`, e.g. `python filelists.py bastila bast 0`
-3. Unwrap audio files based on generated filelists using [scripts/flowtron/unwrap.py](https://github.com/seedhartha/reone/blob/flowtron-scripts/scripts/flowtron/unwrap.py)
+3. Unwrap audio files based on generated filelists using [scripts/flowtron/unwrap.py](https://github.com/seedhartha/reone/blob/flowtron-scripts/scripts/flowtron/unwrap.py): `python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 4. Batch import unwrapped MP3 files into Audacity, resample to 22050 and export them as Signed 16-bit PCM WAV
 5. Place generated filelists under flowtron/filelists and edit sound paths to point to resampled audio files
 
