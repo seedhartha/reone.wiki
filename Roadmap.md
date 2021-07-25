@@ -57,7 +57,7 @@ ETA: Q4 2021
 
 - Controller support ([1](https://github.com/seedhartha/reone/issues/39))
 - Real-time combat ([1](https://deadlystream.com/topic/8542-reone-kotor-engine-recreation/?do=findComment&comment=81679))
-- Co-op multiplayer ([1](https://github.com/seedhartha/reone/discussions/4))
+- Co-op multiplayer
 
 ## Technical Debt
 
