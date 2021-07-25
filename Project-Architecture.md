@@ -8,8 +8,8 @@ Table of contents:
 1. [Game Logic](#game-logic)
     1. [Main Loop](#game-main-loop)
     1. [Game Objects](#game-objects)
-1. [Resource Management](#resource-management)
 1. [Scene Management](#scene-management)
+1. [Resource Management](#resource-management)
 1. [Graphics](#graphics)
 1. [Scripting](#scripting)
 1. [Threading Model](#threading-model)
@@ -64,6 +64,14 @@ All game objects inherit from either the `Object` or the `SpatialObject` class. 
 
 Game objects are instantiated from blueprints (aka templates).
 
+## Scene Management <a name="scene-management"></a>
+
+![](https://github.com/seedhartha/reone/raw/master/images/scenemgmt_v1.jpg)
+
+reone uses a scene graph to manage drawable objects and their relations. Particularly, scene graph is responsible for the draw order, dynamic lighting, dynamic shadows, particle system, grass, lens flares and etc.
+
+`Area` adds room and object models to `SceneGraph` as root scene nodes. Each frame `SceneGraph` extracts meshes, lights and emitters from root scene nodes. Prior to rendering, these are grouped and sorted by their distance to the camera.
+
 ## Resource Management <a name="resource-management"></a>
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
@@ -71,12 +79,6 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 `Resources` class contains a prioritized list of resource providers, that is queries by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` provides 2DA/GFF files or raw data. These are later processsed by a higher-level entity, e.g. `Models`, `Scripts` and etc. 
 
 `2DA` and `GFF` files are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
-
-## Scene Management <a name="scene-management"></a>
-
-reone uses a scene graph to manage drawable objects and their relations. Particularly, scene graph is responsible for the draw order, dynamic lighting, dynamic shadows, particle system, grass, lens flares and etc.
-
-`Area` adds room and object models to `SceneGraph` as root scene nodes. Each frame `SceneGraph` extracts meshes, lights and emitters from root scene nodes. Prior to rendering, these are grouped and sorted by their distance to the camera.
 
 ## Graphics <a name="graphics"></a>
 
