@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules_v5.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/modules_v6.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
@@ -52,13 +52,13 @@ Recently, reone has migrated from singleton-based architecture to dependency inj
 
 ### Game Loop <a name="game-loop"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v1.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v2.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
 
 ### Game Objects <a name="game-objects"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/objects_v1.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/objects_v2.jpg)
 
 All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
