@@ -6,7 +6,7 @@ Table of contents:
 1. [Design Patterns](#design-patterns)
     1. [Dependency Injection](#dependency-injection)
 1. [Game Logic](#game-logic)
-    1. [Game Loop](#game-loop)
+    1. [Main Loop](#game-main-loop)
     1. [Game Objects](#game-objects)
 1. [Resource Management](#resource-management)
 1. [Scene Management](#scene-management)
@@ -50,7 +50,7 @@ Dependencies are grouped into `*Services` classes, one per module. Each `*Servic
 
 `Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
 
-### Game Loop <a name="game-loop"></a>
+### Main Loop <a name="game-main-loop"></a>
 
 ![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v3.jpg)
 
