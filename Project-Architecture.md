@@ -36,7 +36,7 @@ Source code is organized into multiple modules, each module being on a different
 
 `types.h` files contain constants, enums and typedefs that do not belong to a particular class.
 
-`*util.(h|cpp)` files contain utility functions that do not belong to a particular class.
+`*util.(h|cpp)` files contain utility functions.
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
