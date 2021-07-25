@@ -40,7 +40,7 @@ Source code is organized into multiple modules, each module being on a different
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
-Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources`, `Models` and `Classes`.
+Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources` and `Models`.
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
