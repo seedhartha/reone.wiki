@@ -6,6 +6,10 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
+### Release 0.20
+
+See [Kanban board](https://github.com/seedhartha/reone/projects/3).
+
 ### Release 1.0
 
 ETA: Q4 2021
