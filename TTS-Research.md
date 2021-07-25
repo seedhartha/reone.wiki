@@ -38,7 +38,7 @@ filelists/libritts_speakerinfo.txt contains detailed information on each speaker
 5. Install Flowtron requirements: `pip install -r requirements.txt`
 6. Downgrade numba to 0.48: `pip install numba==0.48`
 7. Install tensorboard: `pip install tensorboard`
-8. Copy [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/master/scripts/infer_from_model.patch) into Flowtron directory and apply it: `git apply infer_from_model.patch`
+8. Copy [scripts/infer_from_model.patch](https://github.com/seedhartha/reone/blob/flowtron-scripts/scripts/flowtron/infer_from_model.patch) into Flowtron directory and apply it: `git apply infer_from_model.patch`
 9. Download pre-trained models and place them under flowtron/models:
     - [WaveGlow V4](https://drive.google.com/file/d/1okuUstGoBe_qZ4qUEF8CcwEugHP7GM_b/view)
     - [Flowtron LibriTTS2K](https://drive.google.com/file/d/1sKTImKkU0Cmlhjc_OeUDLrOLIXvUPwnO/view)
