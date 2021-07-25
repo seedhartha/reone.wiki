@@ -2,7 +2,7 @@ Given the extensibility-oriented nature of reone, in some cases it may require d
 
 ## Default Party
 
-In Developer Mode, it is possible to load an arbitary module from the main menu. "defaultparty.2da" file allows users to externally configure the default party, associating each member slot with a creature blueprint. Modify [this](https://raw.githubusercontent.com/seedhartha/reone/master/res/data/defaultparty.2da.json) file as needed, convert it to 2DA using reone-tools and put it into a data directory.
+In Developer Mode, it is possible to load an arbitary module from the main menu. "defaultparty.2da" file allows users to externally configure the default party, associating each member slot with a creature blueprint. Modify [this](https://raw.githubusercontent.com/seedhartha/reone/master/res/data/defaultparty.2da.json) file as needed, convert it to 2DA using reone-tools and put it under a data directory.
 
 ## Physically Based Rendering
 
