@@ -47,14 +47,14 @@ ETA: Q4 2021
 
 - [ ] Lab stations (TSL)
 - [ ] Forms (TSL)
-- [ ] Graphics: SSAO ([1](https://learnopengl.com/Advanced-Lighting/SSAO))
 - [ ] Minigames: swoop racing
-- [ ] Minigames: turrets
 - [ ] Minigames: Pazaak
+- [ ] Minigames: turrets
 - [ ] Credits (endgame)
 
 ### Considered
 
+- Graphics: SSAO ([1](https://learnopengl.com/Advanced-Lighting/SSAO))
 - Controller support ([1](https://github.com/seedhartha/reone/issues/39))
 - Real-time combat ([1](https://deadlystream.com/topic/8542-reone-kotor-engine-recreation/?do=findComment&comment=81679))
 - Co-op multiplayer
