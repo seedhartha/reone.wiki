@@ -52,7 +52,7 @@ Dependencies are grouped into `*Services` classes, one per module. Each `*Servic
 
 ### Game Loop <a name="game-loop"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v2.jpg)
+![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v3.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
 
