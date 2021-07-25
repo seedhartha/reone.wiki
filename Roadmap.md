@@ -6,30 +6,15 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ## Milestones
 
-### Release 0.20
-
-General goals:
-
-- Fix combat
-- Refactor GUI: control binding
-- Improve compilation time using precompiled headers and forward declaration
-- Modules "end_m01aa" and "end_m01ab" are completable and stable
-
-Features:
-
-- [ ] Gold
-- [ ] Body bags
-- [ ] Game difficulty
-- [ ] Saves: metadata, object stats, local variables, actions
-- [ ] GUI: party inventory
-- [ ] GUI: journal
-- [ ] Performance: replace Dijkstra pathfinding with A*
-
 ### Release 1.0
 
 ETA: Q4 2021
 
+- [ ] Saves: metadata, object stats, local variables, actions
+- [ ] Gold
+- [ ] Game difficulty
 - [ ] Encounters
+- [ ] Body bags
 - [ ] Feats: actions, bonuses
 - [ ] Force Powers: actions
 - [ ] Item properties
@@ -40,9 +25,11 @@ ETA: Q4 2021
 - [ ] Stealth
 - [ ] Rumble effect
 - [ ] Listening patterns
+- [ ] GUI: party inventory
 - [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: Force Powers (character/chargen/levelup screen)
 - [ ] GUI: confirm dialog
+- [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: options
 - [ ] GUI: pulsating controls
@@ -51,6 +38,7 @@ ETA: Q4 2021
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
+- [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
 ## Post-1.0
