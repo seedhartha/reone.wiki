@@ -106,10 +106,6 @@ Extract and convert game resources:
 
 **Note**: here and below, either choose directories via a file dialog when asked, or modify scripts to set directory paths.
 
-Count unique JSON values in extracted resources:
-
-`python count_json_values.py PATH_PATTERN JSON_KEY`, e.g. `python count_json_values.py utc.json Tag`
-
 Inspect a LIP file by StrRef:
 
 `python inspect_lip.py STRREF`
@@ -117,14 +113,6 @@ Inspect a LIP file by StrRef:
 Compose a LIP file given text and sound length:
 
 `python compose_lip.py`
-
-Generate Flowtron filelists from extracted DLG and TLK files:
-
-`python filelists.py DLG_SPEAKER [DLG_VORESREF] [SPEAKER_ID]`, e.g. `python filelists.py bastila bast 0`
-
-Unwrap audio files based on Flowtron filelists:
-
-`python unwrap.py FILELIST_PATH`, e.g. `python unwrap.py bastila_train_filelist.txt`
 
 ## Other Tools <a name="other-tools"></a>
 
