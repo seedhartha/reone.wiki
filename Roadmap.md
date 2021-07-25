@@ -10,11 +10,11 @@ The intermediate goal, aka version 1.0, is to implement the most fundamental eng
 
 ETA: Q4 2021
 
-- [ ] Saves: metadata, object stats, local variables, actions
 - [ ] Gold
 - [ ] Game difficulty
 - [ ] Encounters
 - [ ] Body bags
+- [ ] Saves: metadata, object stats, local variables, actions
 - [ ] Feats: actions, bonuses
 - [ ] Force Powers: actions
 - [ ] Item properties
@@ -28,10 +28,10 @@ ETA: Q4 2021
 - [ ] GUI: party inventory
 - [ ] GUI: feats (character/chargen/levelup screen)
 - [ ] GUI: Force Powers (character/chargen/levelup screen)
-- [ ] GUI: confirm dialog
 - [ ] GUI: journal
 - [ ] GUI: messages
 - [ ] GUI: options
+- [ ] GUI: confirm dialog
 - [ ] GUI: pulsating controls
 - [ ] GUI: loading screen hints
 - [ ] GUI: area exploration
