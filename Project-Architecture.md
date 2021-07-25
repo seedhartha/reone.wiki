@@ -42,7 +42,7 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
 Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources`, `Models` and `Classes`.
 
-### Dependency Injection <a name="dependency-injection"></a>
+## Dependency Injection <a name="dependency-injection"></a>
 
 Dependencies are grouped into `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services. These services, either individual or a whole group, are later constructor-injected into target classes.
 
