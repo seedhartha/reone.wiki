@@ -1,7 +1,6 @@
 General:
 
 - [Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
-- [[Speech Synthesis|TTS Research]]
 - [OpenAL Programmers Guide](https://www.openal.org/documentation/OpenAL_Programmers_Guide.pdf)
 
 Graphics:
