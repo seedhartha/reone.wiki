@@ -1,13 +1,16 @@
 General:
 
 - [Game Engine Architecture](https://www.latexstudio.net/wp-content/uploads/2014/12/Game_Engine_Architecture-en.pdf)
-- [OpenAL Programmers Guide](https://www.openal.org/documentation/OpenAL_Programmers_Guide.pdf)
 
 Graphics:
 
 - [Learn OpenGL](https://learnopengl.com/)
 - [OpenGL Step by Step](http://ogldev.atspace.co.uk/index.html)
 - [CG Articles](https://www.iquilezles.org/www/index.htm)
+
+Audio:
+
+- [OpenAL Programmers Guide](https://www.openal.org/documentation/OpenAL_Programmers_Guide.pdf)
 
 Aurora Engine:
 
