@@ -42,7 +42,6 @@ ETA: Q4 2021
 - [ ] Graphics: lightsaber blade deformation
 - [ ] Graphics: footstep particles
 - [ ] Graphics: Bezier keyframes
-- [ ] Performance: replace Dijkstra pathfinding with A*
 - [ ] Performance: use pregenerated AABB trees for collision detection
 
 ## Post-1.0
