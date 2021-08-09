@@ -16,7 +16,7 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/modules_v6.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules_v6.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
@@ -52,13 +52,13 @@ Dependencies are grouped into `*Services` classes, one per module. Each `*Servic
 
 ### Main Loop <a name="game-main-loop"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/mainloop_v3.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/mainloop_v3.jpg)
 
 Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
 
 ### Game Objects <a name="game-objects"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/objects_v2.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects_v2.jpg)
 
 All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
@@ -66,7 +66,7 @@ Game objects are instantiated from blueprints (aka templates).
 
 ## Scene Management <a name="scene-management"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/images/scenemgmt_v1.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/scenemgmt_v1.jpg)
 
 reone uses a scene graph to manage drawable objects and their relations. Particularly, scene graph is responsible for the draw order, dynamic lighting, dynamic shadows, particle system, grass, lens flares and etc.
 
