@@ -104,16 +104,6 @@ Extract and convert game resources:
 
 `python extract.py`
 
-**Note**: here and below, either choose directories via a file dialog when asked, or modify scripts to set directory paths.
-
-Inspect a LIP file by StrRef:
-
-`python inspect_lip.py STRREF`
-
-Compose a LIP file given text and sound length:
-
-`python compose_lip.py`
-
 ## Other Tools <a name="other-tools"></a>
 
 Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to create and edit NSS files.
