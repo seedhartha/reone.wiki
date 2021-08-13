@@ -104,7 +104,7 @@ Extract and convert game resources:
 
 `python extract.py`
 
-**Note**: nwnnsscomp script (de)compiler does not work with Steam versions out of the box. To fix this, manually create registry keys `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\BioWare\SW\KOTOR` (KotOR) and `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\LucasArts\KotOR2` (TSL).
+**Note**: nwnnsscomp script (de)compiler does not work with Steam versions out of the box. To fix this, manually create registry keys `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\BioWare\SW\KOTOR\Path` (KotOR) and `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\LucasArts\KotOR2\Path` (TSL).
 
 ## Other Tools <a name="other-tools"></a>
 
