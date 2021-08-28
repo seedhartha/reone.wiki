@@ -23,7 +23,7 @@ Dependencies:
 
 ## Linux
 
-### Debian / Ubuntu
+### Ubuntu / Debian
 
 1. Install Clang or GCC
 1. Install CMake
