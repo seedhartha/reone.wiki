@@ -13,8 +13,7 @@ musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
-debug | debug log level (0-3) | 0
-debugch | debug channel mask | 31
+logch | logch channel mask | 1
 logfile | log to file | 0
 
 ### Developer Mode
@@ -30,8 +29,9 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 
 - 1 - General
 - 2 - GUI
-- 4 - Script
-- 8 - Conversation
-- 16 - Combat
+- 4 - Conversation
+- 8 - Combat
+- 16 - Script
+- 32 - Script (verbose)
 
-**Note**: channels are combined with a bitwise AND, i.e. use 31 to toggle all channels (1 | 2 | 4 | 8 | 16).
+**Note**: channels are combined with a bitwise AND, i.e. use 63 to toggle all channels (1 | 2 | 4 | 8 | 16 | 32).
