@@ -37,4 +37,4 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 128 - Script
 - 256 - Script (verbose)
 
-**Note**: channels are combined with a bitwise AND, i.e. use 63 to toggle all channels (1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256).
+**Note**: channels are combined with a bitwise AND, i.e. use 511 to toggle all channels (1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256).
