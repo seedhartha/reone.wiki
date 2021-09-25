@@ -29,7 +29,7 @@ Dependencies:
 1. Install CMake
 1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-dev`
 1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate Makefiles: `cmake ..`
+1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### Fedora
 
@@ -37,7 +37,7 @@ Dependencies:
 1. Install CMake
 1. Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel`
 1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate Makefiles: `cmake ..`
+1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### openSUSE
 
@@ -49,19 +49,5 @@ Build from source or install [this](https://build.opensuse.org/package/show/home
 1. Install CMake
 1. Install Xcode Command Line Tools and Homebrew
 1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
-1. Add [these](#macos-zshrc) lines to your `~/.zshrc` file (optional, if all else fails)
 1. Create a *build* directory inside the project directory and cd into it
-1. Generate Makefiles: `cmake ..`
-
-### .zshrc <a name="macos-zshrc"></a>
-
-#### Apple M1
-
-```
-export PATH="$PATH:/opt/homebrew/bin:/opt/homebrew/opt/openal-soft/bin"
-export CPPFLAGS="-I/opt/homebrew/include -I/opt/homebrew/opt/openal-soft/include"
-export LDFLAGS="-L/opt/homebrew/lib -L/opt/homebrew/opt/openal-soft/lib -L/opt/homebrew/Cellar/ffmpeg/4.4_1/lib -L/opt/homebrew/Cellar/gcc/11.1.0_1/lib/gcc/11"
-export PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/opt/homebrew/lib/pkgconfig:/opt/homebrew/Cellar/sdl2/2.0.14_1/lib/pkgconfig:/opt/homebrew/opt/openal-soft/lib/pkgconfig:/opt/homebrew/Cellar/ffmpeg/4.4_1/lib/pkgconfig"
-```
-
-**Note**: replace library versions according to your system configuration
+1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
