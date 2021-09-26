@@ -12,11 +12,11 @@ Add a copyright notice to the beginning of each file.
 
 Use `#pragma once` instead of include guards.
 
-Use classes to define objects with both state and behavior, structs to group related properties together, and global functions otherwise.
-
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
 
-Prefer `using namespace` in source files, never use it in header files.
+Do `using namespace` in source files, never in header files.
+
+Prefer references to pointers.
 
 Prefer smart pointers to raw pointers.
 
@@ -36,58 +36,7 @@ Prefix global variables with a letter "g", e.g. `g_fooBar`.
 
 ## Formatting <a name="formatting"></a>
 
-### Indentation
-
-Use 4 spaces for indentation.
-
-Do not pad class/struct member names to make columns.
-
-### Pointers and References
-
-```cpp
-void *foo;
-int &bar;
-```
-
-### Conditional Statements
-
-```cpp
-if (foo) {
-    baz();
-} else if (bar) {
-    baz();
-} else {
-    baz();
-}
-```
-
-### Switch Statement
-
-```cpp
-switch (foo) {
-    case 0:
-        bar();
-        break;
-    default:
-        baz();
-        break;
-}
-```
-
-### Class Declaration
-
-```cpp
-namespace foo {
-
-class Foo;
-
-class Bar {
-public:
-    void foo();
-};
-
-} // namespace foo
-```
+Use clang-format to auto-format files on save.
 
 ## Comments <a name="comments"></a>
 
