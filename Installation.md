@@ -43,6 +43,14 @@ Dependencies:
 
 Build from source or install [this](https://build.opensuse.org/package/show/home:mnhauke:games/reone) package.
 
+From source:
+
+1. Install Clang or GCC
+1. Install CMake
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_system-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-4-libavcodec-devel ffmpeg-4-libavformat-devel ffmpeg-4-libavutil-devel ffmpeg-4-libswresample-devel ffmpeg-4-libswscale-devel wxWidgets-3_0-devel`
+1. Create a *build* directory inside the project directory and *cd* into it
+1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+
 ## MacOS
 
 1. Install Clang or GCC
