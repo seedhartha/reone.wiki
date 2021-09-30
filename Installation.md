@@ -47,9 +47,11 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_system-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-4-libavcodec-devel ffmpeg-4-libavformat-devel ffmpeg-4-libavutil-devel ffmpeg-4-libswresample-devel ffmpeg-4-libswscale-devel wxWidgets-3_0-devel`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_system-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel`
 1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
+
+**Note**: FFmpeg packages in openSUSE do not support Bink.
 
 ## MacOS
 
