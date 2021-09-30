@@ -51,7 +51,7 @@ From source:
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
-**Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled.
+**Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
 
 ## MacOS
 
