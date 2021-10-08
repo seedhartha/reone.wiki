@@ -12,6 +12,8 @@ Dependencies:
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
 * [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher only)
 
+**Note**: RelWithDebInfo configuration is **much** faster than Debug, regardless of OS.
+
 ## Windows
 
 1. Install Visual Studio 2019
