@@ -17,7 +17,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-system boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
+1. Install dependencies: `./vcpkg install boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree boost-system boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
