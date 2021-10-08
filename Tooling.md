@@ -91,7 +91,7 @@ Convert a binary PTH file to ASCII:
 
 `reone-tools --to-ascii FILE_PATH`
 
-Disassemble an NCS script file:
+Disassemble an NCS file:
 
 `reone-tools --to-pcode FILE_PATH`
 
