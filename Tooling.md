@@ -109,8 +109,6 @@ Extract and convert game resources:
 
 `python extract.py`
 
-**Note**: nwnnsscomp script (de)compiler does not work with Steam versions out of the box. To fix this, manually create registry keys `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\BioWare\SW\KOTOR\Path` and `HKEY_LOCAL_MACHINE\SOFTWARE[\WOW6432Node]\LucasArts\KotOR2\Path`.
-
 ## Other Tools <a name="other-tools"></a>
 
 Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to create and edit NSS files.
