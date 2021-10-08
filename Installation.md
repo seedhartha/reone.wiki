@@ -61,3 +61,11 @@ From source:
 1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
 1. Create a *build* directory inside the project directory and cd into it
 1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+
+## CMake Options
+
+|Name|Description|Default Value|
+|BUILD_TOOLS|Build reone-tools executable|OFF
+|BUILD_LAUNCHER|Build reone-launcher executable|OFF
+|BUILD_TESTS|Build unit tests|OFF
+|ENABLE_VIDEO|Enable video playback|ON
