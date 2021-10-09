@@ -1,5 +1,5 @@
 Requirements:
-* Compiler with C++14 support (VS2019, GCC, Clang, etc.)
+* Compiler with C++17 support (VS2019, GCC, Clang, etc.)
 * [CMake](https://cmake.org/)
 
 Dependencies:
