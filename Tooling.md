@@ -16,7 +16,7 @@ Features:
 - Convert 2DA, GFF, TLK and LIP files to JSON
 - Convert JSON files to 2DA, GFF, TLK and LIP
 - Convert TPC images to TGA/TXI
-- Disassemble NCS files
+- Assembler and disassemble NCS files
 - Unwrap audio files (WAV and MP3)
 - Create RIM, ERF and MOD archives from directories
 - Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
@@ -94,6 +94,10 @@ Convert a binary PTH file to ASCII:
 Disassemble an NCS file:
 
 `reone-tools --to-pcode FILE_PATH`
+
+Assemble an NCS file from PCODE:
+
+`reone-tools --to-ncs FILE_PATH`
 
 Batch convert TPC images to TGA/TXI:
 
