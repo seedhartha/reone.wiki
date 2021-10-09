@@ -16,7 +16,7 @@ Features:
 - Convert 2DA, GFF, TLK and LIP files to JSON
 - Convert JSON files to 2DA, GFF, TLK and LIP
 - Convert TPC images to TGA/TXI
-- Assembler and disassemble NCS files
+- Assemble and disassemble NCS files
 - Unwrap audio files (WAV and MP3)
 - Create RIM, ERF and MOD archives from directories
 - Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
