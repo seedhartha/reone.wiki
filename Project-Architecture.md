@@ -44,7 +44,7 @@ Plurals denote classes that load, cache and provide a particular type of objects
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
-Dependencies are grouped into `*Services` classes, one per module. Each `*Services` class is responsible for construction, initialization and destruction of its respective module services. These services, either individual or a whole group, are later constructor-injected into target classes.
+Dependencies are grouped into `*Module` classes, one per module. Each `*Module` class is responsible for construction, initialization and destruction of its respective module services. These services are later constructor-injected.
 
 ## Game Logic <a name="game-logic"></a>
 
