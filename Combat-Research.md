@@ -1,12 +1,3 @@
-Table of contents:
-
-1. [Animations](#animations)
-    1. [Generic](#anim-generic)
-    2. [Melee](#anim-melee)
-    3. [Cinematic Melee](#anim-cinematic-melee)
-    4. [Blasters](#anim-blasters)
-    5. [Feats](#anim-feats)
-
 # Animations <a name="animations"></a>
 
 Animation names consist of four characters:
