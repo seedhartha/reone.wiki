@@ -43,67 +43,16 @@ Start with adding the reone-tools directory to the system path:
 |`--to-2da FILE_PATH`|Convert JSON to 2DA|
 |`--to-gff FILE_PATH`|Convert JSON to GFF|
 |`--to-tlk FILE_PATH`|Convert JSON to TLK|
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-
-Convert a :
-
-`reone-tools `
-
-Convert a JSON file to LIP:
-
-`reone-tools --to-lip FILE_PATH`
-
-Convert a TPC image to TGA/TXI:
-
-`reone-tools --to-tga FILE_PATH`
-
-Unwrap an audio file:
-
-`reone-tools --unwrap FILE_PATH`
-
-Create a RIM archive from directory:
-
-`reone-tools --to-rim DIR`
-
-Create an ERF archive from directory:
-
-`reone-tools --to-erf DIR`
-
-Create a MOD archive from directory:
-
-`reone-tools --to-mod DIR`
-
-Convert an ASCII PTH file to binary PTH:
-
-`reone-tools --to-pth FILE_PATH`
-
-Convert a binary PTH file to ASCII:
-
-`reone-tools --to-ascii FILE_PATH`
-
-Disassemble an NCS file:
-
-`reone-tools --to-pcode FILE_PATH`
-
-Assemble an NCS file from PCODE:
-
-`reone-tools --to-ncs FILE_PATH`
-
-Batch convert TPC images to TGA/TXI:
-
-`@(Get-ChildItem -Filter *.tpc) | %{&"reone-tools" --to-tga $_.name}` (PowerShell)
-
-`ls *.tpc | xargs -I{} reone-tools --to-tga {}` (Unix shell)
-
-**Note**: same principle applies to batch processing 2DA, GFF, etc.
+|`--to-lip FILE_PATH`|Convert JSON to LIP|
+|`--to-tga FILE_PATH`|Convert TPC to TGA/TXI|
+|`--unwrap FILE_PATH`|Unwrap audio file|
+|`--to-rim DIR`|Create RIM from directory|
+|`--to-erf DIR`|Create ERF from directory|
+|`--to-mod DIR`|Create MOD from directory|
+|`--to-pth FILE_PATH`|Convert ASCII PTH to PTH|
+|`--to-ascii FILE_PATH`|Convert PTH to ASCII PTH|
+|`--to-pcode FILE_PATH`|Disassemble NCS|
+|`--to-ncs FILE_PATH`|Assemble NCS|
 
 ### Scripts <a name="usage-scripts"></a>
 
