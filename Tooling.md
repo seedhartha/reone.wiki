@@ -35,6 +35,8 @@ Start with adding the reone-tools directory to the system path:
 
 **Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
+`reone-tools [arguments]`
+
 |Arguments|Description|
 |-|-|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
