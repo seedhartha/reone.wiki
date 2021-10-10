@@ -38,23 +38,24 @@ Start with adding the reone-tools directory to the system path:
 |Arguments|Description|
 |-|-|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
-|--extract FILE_PATH --dest DEST_DIR|Extract ERF/RIM to directory|
+|`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
+|`--to-json FILE_PATH`|Convert 2DA, GFF, TLK or LIP to JSON|
+|`--to-2da FILE_PATH`|Convert JSON to 2DA|
+|`--to-gff FILE_PATH`|Convert JSON to GFF|
+|`--to-tlk FILE_PATH`|Convert JSON to TLK|
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
 
-Convert a 2DA, GFF, TLK or LIP file to JSON:
+Convert a :
 
-`reone-tools --to-json FILE_PATH`
-
-Convert a JSON file to 2DA:
-
-`reone-tools --to-2da FILE_PATH`
-
-Convert a JSON file to GFF:
-
-`reone-tools --to-gff FILE_PATH`
-
-Convert a JSON file to TLK:
-
-`reone-tools --to-tlk FILE_PATH`
+`reone-tools `
 
 Convert a JSON file to LIP:
 
