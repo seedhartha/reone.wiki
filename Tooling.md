@@ -1,11 +1,3 @@
-Table of contents:
-
-1. [Features](#features)
-2. [Usage](#usage)
-    1. [reone-tools](#usage-reone-tools)
-    2. [Scripts](#usage-scripts)
-3. [Other Tools](#other-tools)
-
 ## Features <a name="features"></a>
 
 reone comes with a separate executable, containing tools for inspection and modification of game resources.
