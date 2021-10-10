@@ -1,19 +1,4 @@
-## Features <a name="features"></a>
-
-reone comes with a separate executable, containing tools for inspection and modification of game resources.
-
-Features:
-
-- Inspect and extract BIF, ERF and RIM archives
-- Convert 2DA, GFF, TLK and LIP files to JSON
-- Convert JSON files to 2DA, GFF, TLK and LIP
-- Convert TPC images to TGA/TXI
-- Assemble and disassemble NCS files
-- Unwrap audio files (WAV and MP3)
-- Create RIM, ERF and MOD archives from directories
-- Convert binary PTH to ASCII PTH and vice versa (KotorBlender)
-
-We also provide Python scripts to automate resource extraction and processing of extracted resources.
+reone-tools is a single executable containing tools for inspection, conversion and creation of game resources. We also provide Python scripts to automate resource extraction and processing of extracted resources.
 
 ## Usage <a name="usage"></a>
 
