@@ -35,13 +35,10 @@ Start with adding the reone-tools directory to the system path:
 
 **Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
-Extract a BIF file to a destination directory:
-
-`reone-tools --game GAME_DIR --extract BIF_PATH --dest DEST_DIR`
-
-Extract an ERF/RIM file to a destination directory:
-
-`reone-tools --extract FILE_PATH --dest DEST_DIR`
+|Arguments|Description|
+|-|-|
+|`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
+|--extract FILE_PATH --dest DEST_DIR|Extract ERF/RIM to directory|
 
 Convert a 2DA, GFF, TLK or LIP file to JSON:
 
