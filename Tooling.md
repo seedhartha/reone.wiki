@@ -20,8 +20,8 @@ We also provide Python scripts to automate resource extraction and processing of
 ### reone-tools <a name="usage-reone-tools"></a>
 
 1. Add reone-tools directory to the system path
-  1. PowerShell: `$env:PATH+="TOOLS_DIR"`
-  1. Unix shell: `export PATH=$PATH:TOOLS_DIR`
+    1. PowerShell: `$env:PATH+="TOOLS_DIR"`
+    1. Unix shell: `export PATH=$PATH:TOOLS_DIR`
 1. `reone-tools [arguments]`
 
 **Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
