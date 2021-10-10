@@ -34,7 +34,7 @@ We also provide Python scripts to automate resource extraction and processing of
 |`--to-tlk FILE_PATH`|Convert JSON to TLK|
 |`--to-lip FILE_PATH`|Convert JSON to LIP|
 |`--to-tga FILE_PATH`|Convert TPC to TGA/TXI|
-|`--unwrap FILE_PATH`|Unwrap audio file|
+|`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
 |`--to-rim DIR`|Create RIM from directory|
 |`--to-erf DIR`|Create ERF from directory|
 |`--to-mod DIR`|Create MOD from directory|
