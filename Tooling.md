@@ -24,8 +24,6 @@ We also provide Python scripts to automate resource extraction and processing of
     1. Unix shell: `export PATH=$PATH:TOOLS_DIR`
 1. `reone-tools [arguments]`
 
-**Note**: here and below substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
-
 |Arguments|Description|
 |-|-|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
@@ -44,6 +42,8 @@ We also provide Python scripts to automate resource extraction and processing of
 |`--to-ascii FILE_PATH`|Convert PTH to ASCII PTH|
 |`--to-pcode FILE_PATH`|Disassemble NCS|
 |`--to-ncs FILE_PATH`|Assemble NCS|
+
+**Note**: substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
 ### Scripts <a name="usage-scripts"></a>
 
