@@ -27,7 +27,6 @@ reone-tools is a single executable containing tools for inspection, conversion a
 |`--to-ascii FILE_PATH`|Convert PTH to ASCII PTH|
 |`--to-pcode FILE_PATH`|Disassemble NCS to PCODE|
 |`--to-ncs FILE_PATH`|Assemble NCS from PCODE|
-|`--to-mdl FILE_PATH`|Convert ASCII MDL to MDL (experimental)|
 
 **Note**: substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
