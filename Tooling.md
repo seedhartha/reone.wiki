@@ -23,8 +23,6 @@ reone-tools is a single executable containing tools for inspection, conversion a
 |`--to-rim DIR`|Create RIM from directory|
 |`--to-erf DIR`|Create ERF from directory|
 |`--to-mod DIR`|Create MOD from directory|
-|`--to-pth FILE_PATH`|Convert ASCII PTH to PTH|
-|`--to-ascii FILE_PATH`|Convert PTH to ASCII PTH|
 |`--to-pcode FILE_PATH`|Disassemble NCS to PCODE|
 |`--to-ncs FILE_PATH`|Assemble NCS from PCODE|
 
