@@ -1,6 +1,6 @@
 ## Unit Testing
 
-reone uses Boost.Test
+Unit tests are run by GitHub whenever new commits are pushed to the master branch. To manually run them, generate project files with `BUILD_TESTS=ON` and execute `ctest -C RelWithDebInfo` from the build directory.
 
 ## Functional Testing
 
