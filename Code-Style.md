@@ -1,11 +1,3 @@
-Table of contents:
-
-1. [General](#general)
-2. [Naming](#naming)
-3. [Formatting](#formatting)
-4. [Comments](#comments)
-5. [Includes](#includes)
-
 ## General <a name="general"></a>
 
 Add a copyright notice to the beginning of each file.
