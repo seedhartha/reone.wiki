@@ -13,11 +13,12 @@ reone-tools is a single executable containing tools for inspection, conversion a
 |-|-|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
 |`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
-|`--to-json FILE_PATH`|Convert 2DA, GFF, TLK or LIP to JSON|
+|`--to-json FILE_PATH`|Convert 2DA, GFF, TLK, LIP or SSF to JSON|
 |`--to-2da FILE_PATH`|Convert JSON to 2DA|
 |`--to-gff FILE_PATH`|Convert JSON to GFF|
 |`--to-tlk FILE_PATH`|Convert JSON to TLK|
 |`--to-lip FILE_PATH`|Convert JSON to LIP|
+|`--to-ssf FILE_PATH`|Convert JSON to SSF|
 |`--to-tga FILE_PATH`|Convert TPC to TGA/TXI|
 |`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
 |`--to-rim DIR`|Create RIM from directory|
