@@ -8,7 +8,7 @@ Unit tests are run by GitHub whenever new commits are pushed to the master branc
 
 ### KotOR and TSL
 
-Single best way to test reone is to test it against original games. Use [[scripts/extract.py]] to extract and convert game resources to human-readable formats.
+Single best way to test reone is to test it against original games. Use [scripts/extract.py](https://raw.githubusercontent.com/seedhartha/reone/master/scripts/extract.py) to extract and convert game resources to human-readable formats, then analyze these resources to determine expected behavior.
 
 ### Limbo
 
