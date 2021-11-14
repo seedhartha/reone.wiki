@@ -12,46 +12,44 @@ See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 ### Release 1.0
 
-- [ ] Gold
-- [ ] Game difficulty
-- [ ] Encounters
-- [ ] Body bags
-- [ ] Saves: metadata, object stats, local variables, actions
-- [ ] Feats: actions, bonuses
-- [ ] Force Powers: actions
-- [ ] Item properties
-- [ ] Grenades
-- [ ] Mines
-- [ ] Stores
-- [ ] Workbenches
-- [ ] Stealth
-- [ ] Rumble effect
-- [ ] Listening patterns
-- [ ] GUI: party inventory
-- [ ] GUI: feats (character/chargen/levelup screen)
-- [ ] GUI: Force Powers (character/chargen/levelup screen)
-- [ ] GUI: journal
-- [ ] GUI: messages
-- [ ] GUI: options
-- [ ] GUI: confirm dialog
-- [ ] GUI: pulsating controls
-- [ ] GUI: loading screen hints
-- [ ] GUI: area exploration
-- [ ] Graphics: lightsaber blade deformation
-- [ ] Graphics: footstep particles
-- [ ] Graphics: Bezier keyframes
-- [ ] Performance: use pregenerated AABB trees for collision detection
+- Gold
+- Game difficulty
+- Encounters
+- Body bags
+- Saves: metadata, object stats, local variables, actions
+- Feats: actions, bonuses
+- Force Powers: actions
+- Item properties
+- Grenades
+- Mines
+- Stores
+- Workbenches
+- Stealth
+- Rumble effect
+- Listening patterns
+- GUI: party inventory
+- GUI: feats (character/chargen/levelup screen)
+- GUI: Force Powers (character/chargen/levelup screen)
+- GUI: journal
+- GUI: messages
+- GUI: options
+- GUI: confirm dialog
+- GUI: pulsating controls
+- GUI: loading screen hints
+- GUI: area exploration
+- Graphics: lightsaber blade deformation
+- Graphics: footstep particles
 
 ## Post-1.0
 
 ### Planned
 
-- [ ] Lab stations (TSL)
-- [ ] Forms (TSL)
-- [ ] Minigames: swoop racing
-- [ ] Minigames: Pazaak
-- [ ] Minigames: turrets
-- [ ] Credits (endgame)
+- Lab stations (TSL)
+- Forms (TSL)
+- Minigames: swoop racing
+- Minigames: Pazaak
+- Minigames: turrets
+- Credits (endgame)
 
 ### Considered
 
