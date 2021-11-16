@@ -17,4 +17,5 @@ Single best way to test reone is to test it against original games. Use [scripts
 |Module|Features|
 |-|-|
 |m01aa|<ul><li>Module Loading</li><li>Navigation</li><li>Collision Detection</li><li>Character Animation</li></ul>|
-|m02aa (TBD)|<ul></ul>|
+|m02aa (TBD)|<ul><li>Conversation</li></ul>|
+|m03aa (TBD)|<ul><li>Combat</li></ul>|
