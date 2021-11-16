@@ -14,6 +14,6 @@ Single best way to test reone is to test it against original games. Use [scripts
 
 [limbo](https://github.com/seedhartha/reone-limbo) is a barebone game intended for functional testing of reone. Launch reone with limbo as game directory and use console command `warp` to load one of the modules.
 
-|Module|Description|
+|Module|Features|
 |-|-|
-|m01aa|Basic module loading and navigation|
+|m01aa|- Module loading<br>- Navigation|
