@@ -16,4 +16,4 @@ Single best way to test reone is to test it against original games. Use [scripts
 
 |Module|Features|
 |-|-|
-|m01aa|- Module loading<br>- Navigation|
+|m01aa|<ul><li>Module loading</li><li>Navigation</li></ul>|
