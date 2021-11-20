@@ -40,11 +40,11 @@ Source code is organized into multiple modules, each module being on a different
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
-Plurals denote classes that load, cache and provide a particular type of objects, e.g. `Resources` and `Models`.
+Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
-Dependencies are grouped into `*Module` classes, one per module. Each `*Module` class is responsible for construction, initialization and destruction of its respective module services.
+`reone::di::Container` is responsible for building the dependency graph. Each module services are initialized and provided by respective `reone::di::*Module` classes. In `libgame` Service Locator- like `Services` class is used to avoid passing large number of dependencies throughout class hierarchies.
 
 ## Game Logic <a name="game-logic"></a>
 
