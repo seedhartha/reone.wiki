@@ -44,7 +44,7 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
-`di::Container` is responsible for building the dependency graph. Each module services are initialized and provided by respective `di::*Module` classes. Service Locator- like `game::Services` is used in `libgame` to avoid passing large number of dependencies throughout class hierarchies.
+`di::Container` builds the dependency graph. Each module services are initialized and provided by respective `di::*Module` classes. Service Locator- like `game::Services` is used in `libgame` to avoid passing large number of dependencies throughout class hierarchies.
 
 ## Game Logic <a name="game-logic"></a>
 
@@ -70,7 +70,7 @@ Game objects are instantiated from blueprints (aka templates).
 
 `scene::SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
 
-`game::SceneManager` is responsible for populating the scene graph from game objects and updating it.
+`game::SceneManager` populates and updates the scene graph from game objects.
 
 ## Resource Management <a name="resource-management"></a>
 
