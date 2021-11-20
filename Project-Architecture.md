@@ -66,8 +66,6 @@ Game objects are instantiated from blueprints (aka templates).
 
 ## Scene Management <a name="scene-management"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/scenemgmt_v1.jpg)
-
 `scene::SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
 
 `game::SceneManager` populates and updates the scene graph from game objects.
