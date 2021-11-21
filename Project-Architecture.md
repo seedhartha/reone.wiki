@@ -68,7 +68,7 @@ Game objects are instantiated from blueprints (aka templates).
 
 `scene::SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
 
-Root nodes are added to the scene graph when area and spatial objects inside it are being loaded.
+Root nodes are added to the scene graph when area and spatial objects are loaded.
 
 ## Resource Management <a name="resource-management"></a>
 
