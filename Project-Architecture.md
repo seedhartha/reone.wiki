@@ -27,8 +27,8 @@ Source code is organized into multiple modules, each module being on a different
 - _game_ contains core game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
-- _script_ contains the scripting subsystem
 - _video_ contains the video playback subsystem
+- _script_ contains the scripting subsystem
 - _graphics_ contains the graphics subsystem
 - _audio_ contains the audio subsystem
 - _resource_ contains the resource management subsystem
