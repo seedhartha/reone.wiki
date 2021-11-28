@@ -46,7 +46,7 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
-`di::Container` builds the dependency graph. Each module services are initialized and provided by respective `di::*Module` classes. Service Locator- like `game::Services` is used in `libgame` to avoid passing large number of dependencies throughout class hierarchies.
+`di::Container` builds the dependency graph. Each module services are initialized and provided by respective `di::*Module` classes. Service Locator- like `game::Services` is used in `game` library to avoid passing large number of dependencies throughout class hierarchies.
 
 ## Game Logic <a name="game-logic"></a>
 
