@@ -41,29 +41,29 @@ _*util.(h|cpp)_ files contain utility functions.
 
 File format handling is encapsulated in `*Reader` and `*Writer` classes.
 
-Plurals denote classes that provide a certain type of objects, e.g. `resource::Resources` and `graphics::Models`.
+Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
 ## Dependency Injection <a name="dependency-injection"></a>
 
-`di::Container` builds the dependency graph. Each module services are initialized and provided by respective `di::*Module` classes. Service Locator- like `game::Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
+`IocContainer` builds the dependency graph. Each module services are initialized and provided by respective `*Module` classes. Service Locator- like `Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
 
 ## Game Logic <a name="game-logic"></a>
 
-`game::Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
+`Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
 
 ### Main Loop <a name="game-main-loop"></a>
 
-Main game loop follows a typical "handle input, update, render" pattern. `game::Game` delegates input handling and updates to instances of `game::Module` and `gui::GUI`. Rendering is delegated to `scene::WorldRenderPipeline` and `gui::GUI` classes.
+Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
 
 ### Game Objects <a name="game-objects"></a>
 
-All game objects inherit from either the `game::Object` or the `game::SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
+All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
 Game objects are instantiated from blueprints (aka templates).
 
 ## Scene Management <a name="scene-management"></a>
 
-`scene::SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
+`SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
 
 Root nodes are added to the scene graph when area and spatial objects are loaded.
 
@@ -71,7 +71,7 @@ Root nodes are added to the scene graph when area and spatial objects are loaded
 
 Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
 
-`resource::Resources` class contains a prioritized list of resource providers, that is queries by ResRef and ResType. Resource providers are registered by the `game::Game` class, depending on the game being run. `resource::Resources` provides 2DA/GFF files or raw data. These are later processsed by a higher-level entity, e.g. `graphics::Models`, `script::Scripts` and etc. 
+`Resources` class contains a prioritized list of resource providers, that is queries by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` provides 2DA/GFF files or raw data. These are later processsed by a higher-level entity, e.g. `Models`, `Scripts` and etc. 
 
 2DA and GFF classes are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
 
@@ -79,15 +79,15 @@ Game resources are typically identified by a ResRef (16 characters long string) 
 
 reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Rendering is shader-based and multi-pass.
 
-Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `graphics::Shaders` class.
+Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
 
-Render passes are encapsulated in `scene::*RenderPipeline` classes.
+Render passes are encapsulated in `*RenderPipeline` classes.
 
 ## Scripting <a name="scripting"></a>
 
-NCS scripts are loaded by `script::NcsReader` into `script::ScriptProgram` and are executed by `script::ScriptExecution`.
+NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `ScriptExecution`.
 
-Scripts access the game logic through engine routines, which are defined per game in the `script::Routines` class. These routines mirror functions found in _nwscript.nss_ files.
+Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
 ## Threading Model <a name="threading-model"></a>
 
