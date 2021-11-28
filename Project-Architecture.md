@@ -25,8 +25,8 @@ Source code is organized into multiple modules, each module being on a different
 - _tsl_ contains TSL-specific game logic
 - _kotor_ contains KotOR-specific game logic
 - _game_ contains core game logic
-- _scene_ contains the scene management subsystem
 - _gui_ contains the GUI subsystem
+- _scene_ contains the scene management subsystem
 - _script_ contains the scripting subsystem
 - _video_ contains the video playback subsystem
 - _graphics_ contains the graphics subsystem
