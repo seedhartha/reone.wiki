@@ -16,21 +16,23 @@ Table of contents:
 
 ## Modules <a name="modules"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules_v6.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
 Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
 ### Libraries <a name="libraries"></a>
 
-- _libgame_ contains the game logic
-- _libscene_ contains the scene management subsystem
-- _libgui_ contains the GUI subsystem
-- _libscript_ contains the scripting subsystem
-- _libvideo_ contains the video playback subsystem
-- _libgraphics_ contains the graphics subsystem
-- _libaudio_ contains the audio subsystem
-- _libresource_ contains the resource management subsystem
-- _libcommon_ contains common utility classes and functions
+- _tsl_ contains TSL-specific game logic
+- _kotor_ contains KotOR-specific game logic
+- _game_ contains core game logic
+- _scene_ contains the scene management subsystem
+- _gui_ contains the GUI subsystem
+- _script_ contains the scripting subsystem
+- _video_ contains the video playback subsystem
+- _graphics_ contains the graphics subsystem
+- _audio_ contains the audio subsystem
+- _resource_ contains the resource management subsystem
+- _common_ contains common utility classes and functions
 
 ## Design Patterns <a name="design-patterns"></a>
 
@@ -52,21 +54,17 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ### Main Loop <a name="game-main-loop"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/mainloop_v4.jpg)
-
 Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
 
 ### Game Objects <a name="game-objects"></a>
 
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects_v2.jpg)
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/gameobjects.jpg)
 
 All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
 
 Game objects are instantiated from blueprints (aka templates).
 
 ## Scene Management <a name="scene-management"></a>
-
-![](https://github.com/seedhartha/reone/blob/master/doc/diagram/scenemgmt_v1.jpg)
 
 `scene::SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
 
