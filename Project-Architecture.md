@@ -96,6 +96,4 @@ Scripts access the game logic through engine routines, which are defined per gam
 
 ## Threading Model <a name="threading-model"></a>
 
-Currently, reone uses only two threads: one for the main game loop, and the other one for audio playback. `AudioPlayer` class is responsible for thread synchronization.
-
-In the future, game logic execution should be delegated to the thread pool.
+reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
