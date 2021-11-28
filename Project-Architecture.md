@@ -88,7 +88,7 @@ Render passes are encapsulated in `scene::*RenderPipeline` classes.
 
 NCS scripts are loaded by `script::NcsReader` into `script::ScriptProgram` and are executed by `script::ScriptExecution`.
 
-Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
+Scripts access the game logic through engine routines, which are defined per game in the `script::Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
 ## Threading Model <a name="threading-model"></a>
 
