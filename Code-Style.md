@@ -1,4 +1,4 @@
-## General <a name="general"></a>
+## General
 
 Add a copyright notice to the beginning of each file.
 
@@ -14,7 +14,7 @@ Prefer smart pointers to raw pointers.
 
 Prefer forward declarations to includes in header files.
 
-## Naming <a name="naming"></a>
+## Naming
 
 Use Pascal case for class names, e.g. `FooBar`.
 
@@ -26,11 +26,11 @@ Prefix constants with a letter "k", e.g. `kFooBar`.
 
 Prefix global variables with a letter "g", e.g. `g_fooBar`.
 
-## Formatting <a name="formatting"></a>
+## Formatting
 
 Use clang-format to auto-format files on save.
 
-## Comments <a name="comments"></a>
+## Comments
 
 Use Javadoc-style comments for class, function and variable declarations.
 
@@ -63,7 +63,7 @@ void testSquare() {
 // END Test methods
 ```
 
-## Includes <a name="includes"></a>
+## Includes
 
 Group and arrange includes in the following order:
 
