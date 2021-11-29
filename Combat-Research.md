@@ -1,4 +1,4 @@
-## Animations <a name="animations"></a>
+## Animations
 
 Animation names consist of four characters:
 
@@ -32,7 +32,7 @@ Animation types:
 |p|parrying an attack|
 |d|taking damage|
 
-### Generic <a name="anim-generic"></a>
+### Generic
 
 - g?w?
 - g?r?
@@ -40,7 +40,7 @@ Animation types:
 - g?g?
 - g?d?
 
-### Melee <a name="anim-melee"></a>
+### Melee
 
 These animations are used when combatants are fighting each other, but only attacker is wielding a melee weapon.
 
@@ -48,7 +48,7 @@ These animations are used when combatants are fighting each other, but only atta
 - m?g?
 - m?d?
 
-### Cinematic Melee <a name="anim-cinematic-melee"></a>
+### Cinematic Melee
 
 These animations are used when both combatants are wielding a melee weapon.
 
@@ -56,11 +56,11 @@ These animations are used when both combatants are wielding a melee weapon.
 - c?p?
 - c?d?
 
-### Blasters <a name="anim-blasters"><a/>
+### Blasters
 
 - b?a?
 
-### Feats <a name="anim-feats"></a>
+### Feats
 
 These animations are used when attacker is using a feat. Animation variant depends on the feat being used:
 
