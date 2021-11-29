@@ -27,12 +27,6 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes. These c
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
-## Dependency Injection
-
-`IocContainer` builds the dependency graph. Each module services are initialized and provided by respective `*Module` classes.
-
-Service Locator- like `Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
-
 ## Main Game Loop
 
 `Game` class is a facade to the game logic. It contains the main game loop.
@@ -48,6 +42,12 @@ Main game loop implements "handle input, update, render" pattern. Every frame, i
 NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `ScriptExecution`.
 
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
+
+## Dependency Injection
+
+`IocContainer` builds the dependency graph. Each module services are initialized and provided by respective `*Module` classes.
+
+Service Locator- like `Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
 
 ## Threading Model
 
