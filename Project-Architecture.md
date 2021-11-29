@@ -1,29 +1,13 @@
-Table of contents:
-
-1. [Modules](#modules)
-    1. [Executables](#executables)
-    1. [Libraries](#libraries)
-1. [Design Patterns](#design-patterns)
-    1. [Dependency Injection](#dependency-injection)
-1. [Game Logic](#game-logic)
-    1. [Main Loop](#game-main-loop)
-    1. [Game Objects](#game-objects)
-1. [Scene Management](#scene-management)
-1. [Resource Management](#resource-management)
-1. [Graphics](#graphics)
-1. [Scripting](#scripting)
-1. [Threading Model](#threading-model)
-
-## Modules <a name="modules"></a>
+## Modules
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
-Source code is organized into multiple modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
+Source code is organized into modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
-### Libraries <a name="libraries"></a>
+### Libraries
 
-- _kotor_ contains KotOR and TSL- specific game logic
-- _game_ contains core game logic
+- _kotor_ contains KotOR and TSL- specific code
+- _game_ contains abstract game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
 - _video_ contains the video playback subsystem
@@ -33,7 +17,7 @@ Source code is organized into multiple modules, each module being on a different
 - _resource_ contains the resource management subsystem
 - _common_ contains common utility classes and functions
 
-## Design Patterns <a name="design-patterns"></a>
+## Design Patterns
 
 _types.h_ files contain constants, enums and typedefs that do not belong to a particular class.
 
@@ -43,52 +27,22 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes. These c
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
-## Dependency Injection <a name="dependency-injection"></a>
+## Dependency Injection
 
 `IocContainer` builds the dependency graph. Each module services are initialized and provided by respective `*Module` classes. Service Locator- like `Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
 
-## Game Logic <a name="game-logic"></a>
+## Main Game Loop
 
-`Game` class is the entry point to the game logic. It contains the main game loop and behaves as both a facade and a service provider.
+`Game` class is a facade to the game logic. It contains the main game loop.
 
-### Main Loop <a name="game-main-loop"></a>
+Main game loop implements the "handle input, update, render" pattern. Every frame, input handling, updates and rendering are delegated to instances of `Module`, `GUI` and `SceneGraph`.
 
-Main game loop follows a typical "handle input, update, render" pattern. `Game` delegates input handling and updates to instances of `Module` and `GUI`. Rendering is delegated to `WorldRenderPipeline` and `GUI` classes.
-
-### Game Objects <a name="game-objects"></a>
-
-All game objects inherit from either the `Object` or the `SpatialObject` class. Spatial objects have position and orientation, and optionally have a scene node associated with them.
-
-Game objects are instantiated from blueprints (aka templates).
-
-## Scene Management <a name="scene-management"></a>
-
-`SceneGraph` renders spatial objects, does collision detection and object picking. Each frame, leafs nodes (e.g. meshes, lights, particles and grass clusters) are extracted from root scene nodes, grouped and sorted by proximity to camera.
-
-Root nodes are added to the scene graph when area and spatial objects are loaded.
-
-## Resource Management <a name="resource-management"></a>
-
-Game resources are typically identified by a ResRef (16 characters long string) and a ResType. Resources can be loaded from archives (BIF, ERF, RIM and MOD files) and directories (e.g., Override). When a resource is loaded from directory, its ResRef is derived from its filename, and its ResType is derived from its extension.
-
-`Resources` class contains a prioritized list of resource providers, that is queries by ResRef and ResType. Resource providers are registered by the `Game` class, depending on the game being run. `Resources` provides 2DA/GFF files or raw data. These are later processsed by a higher-level entity, e.g. `Models`, `Scripts` and etc. 
-
-2DA and GFF classes are particularly interesting, being the building blocks of the game logic. These are analogous to a CSV and a JSON file respectively.
-
-## Graphics <a name="graphics"></a>
-
-reone comes with a custom rendering engine based on SDL 2 and OpenGL 3.3. Rendering is shader-based and multi-pass.
-
-Prior to rendering a particular model, a corresponding shader must be activated, together with a set of uniforms, that are used to parametrize shaders. Shaders are defined in the `Shaders` class.
-
-Render passes are encapsulated in `*RenderPipeline` classes.
-
-## Scripting <a name="scripting"></a>
+## Scripting
 
 NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `ScriptExecution`.
 
-Scripts access the game logic through engine routines, which are defined per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
+Scripts access game logic via engine routines, which are managed per game by the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
-## Threading Model <a name="threading-model"></a>
+## Threading Model
 
 reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
