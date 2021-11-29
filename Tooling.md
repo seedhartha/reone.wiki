@@ -39,6 +39,6 @@ Extract and convert game resources:
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) to import & export MDL, LYT and PTH files.
 
-Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to create and edit NSS files.
+Use Notepad++ with [Odyssey++](https://deadlystream.com/files/file/1395-odyssey/) to view and edit NSS files.
 
 Use [KotorTool](https://deadlystream.com/files/file/280-kotor-tool/) to compile NSS files, and [DeNCS](https://www.mediafire.com/?pg4edgsro8tn4io) to decompile them.
