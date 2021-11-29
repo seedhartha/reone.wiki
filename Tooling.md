@@ -1,8 +1,8 @@
 reone-tools contains multiple tools to extract, convert and create game resources. We also provide Python scripts to automate resource extraction and processing.
 
-## Usage <a name="usage"></a>
+## Usage
 
-### reone-tools <a name="usage-reone-tools"></a>
+### reone-tools
 
 1. Add reone-tools directory to the system path
     1. PowerShell: `$env:PATH+="TOOLS_DIR"`
@@ -29,13 +29,13 @@ reone-tools contains multiple tools to extract, convert and create game resource
 
 **Note**: substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
-### Scripts <a name="usage-scripts"></a>
+### Scripts
 
 Extract and convert game resources:
 
 `python extract.py`
 
-## Other Tools <a name="other-tools"></a>
+## Other Tools
 
 Use [KotorBlender](https://github.com/seedhartha/kotorblender) to import & export MDL, LYT and PTH files.
 
