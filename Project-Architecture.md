@@ -39,7 +39,7 @@ _types.h_ files contain constants, enums and typedefs that do not belong to a pa
 
 _*util.(h|cpp)_ files contain utility functions.
 
-File format handling is encapsulated in `*Reader` and `*Writer` classes.
+File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
