@@ -1,4 +1,4 @@
-reone-tools is a single executable containing tools for inspection, conversion and creation of game resources. We also provide Python scripts to automate resource extraction and processing of extracted resources.
+reone-tools contains multiple tools to extract, convert and create game resources. We also provide Python scripts to automate resource extraction and processing.
 
 ## Usage <a name="usage"></a>
 
