@@ -17,16 +17,6 @@ Source code is organized into modules, each module being on a different abstract
 - _resource_ contains the resource management subsystem
 - _common_ contains common utility classes and functions
 
-## Design Patterns
-
-_types.h_ files contain constants, enums and typedefs that do not belong to a particular class.
-
-_*util.(h|cpp)_ files contain utility functions.
-
-File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
-
-Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
-
 ## Main Game Loop
 
 `Game` class is a facade to the game logic. It contains the main game loop.
@@ -42,6 +32,16 @@ Main game loop implements "handle input, update, render" pattern. Every frame, i
 NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `ScriptExecution`.
 
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
+
+## Design Patterns
+
+_types.h_ files contain constants, enums and typedefs that do not belong to a particular class.
+
+_*util.(h|cpp)_ files contain utility functions.
+
+File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
+
+Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
 ## Dependency Injection
 
