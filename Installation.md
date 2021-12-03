@@ -23,9 +23,9 @@ Dependencies:
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 1. Enable Clang-Format support
-  1. Open `reone.sln` in Visual Studio
-  1. In Solution Explorer click "Solution 'reone'" -> "Add" -> "Existing Item..."
-  1. Choose `.clang-format` file from root directory
+    1. Open `reone.sln` in Visual Studio
+    1. In Solution Explorer click "Solution 'reone'" -> "Add" -> "Existing Item..."
+    1. Choose `.clang-format` file from root directory
 
 ## Linux
 
