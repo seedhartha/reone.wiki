@@ -10,7 +10,7 @@ Source code is organized into modules, each module being on a different abstract
 - _game_ contains abstract game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
-- _video_ contains the video playback subsystem
+- _movie_ contains the movie playback subsystem
 - _script_ contains the scripting subsystem
 - _graphics_ contains the graphics subsystem
 - _audio_ contains the audio subsystem
