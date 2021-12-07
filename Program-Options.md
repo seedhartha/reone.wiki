@@ -24,7 +24,6 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - Warp button is enabled in the main menu
 - First person camera can be toggled using the V key
 - Game speed can be changed using "+" and "-" keys
-- Graphical features can be toggled using F1-F3
 
 ### Log Levels
 
