@@ -41,8 +41,9 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 8 - Graphics
 - 16 - Audio
 - 32 - GUI
-- 64 - Conversation
-- 128 - Combat
-- 256 - Script
-- 512 - Script (verbose)
-- 1024 - Script (very verbose)
+- 64 - Perception
+- 128 - Conversation
+- 256 - Combat
+- 512 - Script
+- 1024 - Script (verbose)
+- 2048 - Script (very verbose)
