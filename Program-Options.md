@@ -46,5 +46,3 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 256 - Script
 - 512 - Script (verbose)
 - 1024 - Script (very verbose)
-
-**Note**: channels are combined with a bitwise AND
