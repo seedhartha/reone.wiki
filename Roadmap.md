@@ -4,7 +4,7 @@
 
 Goal is to make the Endar Spire modules completable in a stable manner with decent performance.
 
-See [Kanban board|https://github.com/seedhartha/reone/projects/3].
+See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 ### Release 1.0
 
