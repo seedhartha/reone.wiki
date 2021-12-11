@@ -8,9 +8,9 @@ Goal is to make the Endar Spire modules completable in a stable manner with dece
 
 Goal is to make KotOR and TSL completable with identical or better experience compared to the vanilla engine.
 
+- Saved Games
 - Item Properties
 - Force Powers
-- Saved Games
 - Merchants
 - Workbenches
 - Lab Stations
