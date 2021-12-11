@@ -2,7 +2,7 @@
 
 ### Release 0.20
 
-Goal is to make the Endar Spire modules completable in a stable manner with decent performance.
+Goal is to make the Endar Spire modules completable in a stable manner.
 
 See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
