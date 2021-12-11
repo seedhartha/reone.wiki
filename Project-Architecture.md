@@ -2,7 +2,7 @@
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
-Source code is organized into modules, each module being on a different abstraction level. As a rule of thumb, higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
+Source code is organized into modules, each module being on a different abstraction level. Higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
 ### Libraries
 
