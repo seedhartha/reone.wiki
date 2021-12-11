@@ -8,4 +8,7 @@ See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 ### Release 1.0
 
-TBD
+- Minigames
+    - Swoop Racing
+    - Turrets
+    - Pazaak
