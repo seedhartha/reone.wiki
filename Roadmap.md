@@ -8,6 +8,9 @@ See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 ### Release 1.0
 
+- Merchants
+- Workbenches
+- Lab Stations
 - Minigames
     - Swoop Racing
     - Turrets
