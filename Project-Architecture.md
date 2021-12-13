@@ -6,7 +6,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ### Libraries
 
-- _kotor_ contains KotOR and TSL- specific code, i.e. resource layouts, GUI classes and script routines
+- _kotor_ contains KotOR and TSL- specific code, i.e. resource layout, GUI classes and script routines
 - _game_ contains core game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
