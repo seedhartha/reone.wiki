@@ -5,7 +5,8 @@ dev | enable developer mode | 0
 width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
-texquality | texture quality|0
+grass | enable grass |1
+texquality | texture quality| 0
 aasamples | anti-aliasing samples, 2^N | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
 musicvol | music volume in percents | 85
