@@ -5,6 +5,7 @@ dev | enable developer mode | 0
 width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
+texquality | texture quality|0
 aasamples | anti-aliasing samples, 2^N | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
 musicvol | music volume in percents | 85
@@ -22,6 +23,12 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - Warp button is enabled in the main menu
 - First person camera can be toggled using the V key
 - Game speed can be changed using "+" and "-" keys
+
+### Texture Qualities
+
+- 0 - High
+- 1 - Medium
+- 2 - Low
 
 ### Log Levels
 
