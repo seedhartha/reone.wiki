@@ -6,8 +6,8 @@ width | window width | 800
 height | window height | 600
 fullscreen | enable fullscreen | 0
 vsync | enable V-Sync | 1
-grass | enable grass | 1
 fxaa | enable anti-aliasing | 0
+grass | enable grass | 1
 ssr | enable screen-space reflections | 0
 texquality | texture quality | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
