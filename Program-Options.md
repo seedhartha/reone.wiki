@@ -7,9 +7,9 @@ height | window height | 600
 fullscreen | enable fullscreen | 0
 vsync | enable V-Sync | 1
 grass | enable grass | 1
+fxaa | enable anti-aliasing | 0
 ssr | enable screen-space reflections | 0
 texquality | texture quality | 0
-aasamples | anti-aliasing samples, 2^N | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
 drawdist | object draw distance in meters | 64
 maxlights | maximum number of lights | 8
