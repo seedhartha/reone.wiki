@@ -9,6 +9,7 @@ vsync | enable V-Sync | 1
 fxaa | enable FXAA | 0
 grass | enable grass | 1
 ssr | enable screen-space reflections | 0
+ssao | enable screen-space ambient occlusion | 0
 texquality | texture quality | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
 drawdist | object draw distance in meters | 64
