@@ -13,7 +13,6 @@ ssao | enable screen-space ambient occlusion | 0
 texquality | texture quality | 0
 shadowres | shadow map resolution, 2^(10+N) | 0
 drawdist | object draw distance in meters | 64
-maxlights | maximum number of lights | 8
 musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
