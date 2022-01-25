@@ -10,13 +10,14 @@ See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 Goal is to make KotOR and TSL completable with identical or better experience compared to the vanilla engine.
 
-- Saved Games
-- Item Properties
-- Force Powers
-- Merchants
-- Workbenches
-- Lab Stations
-- Minigames
-    - Swoop Racing
-    - Turrets
-    - Pazaak
+TODO
+
+#### Graphics
+
+- Danglymeshes
+
+#### Mini-games
+
+- Swoop Racing
+- Man the Turrets
+- Pazaak
