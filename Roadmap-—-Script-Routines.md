@@ -1,7 +1,7 @@
 Statuses:
-- + — implemented
-- / — partially implemented
-- - — not implemented
+- `+` — implemented
+- `/` — partially implemented
+- `-` — not implemented
 
 |Routine|KotOR Calls|TSL Calls|Status|
 |-|-|-|-|
