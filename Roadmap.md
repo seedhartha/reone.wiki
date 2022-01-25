@@ -19,7 +19,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Saved Games
 - Actions
 - Effects
-- Script Routines
+- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines)
 
 #### Graphics
 
