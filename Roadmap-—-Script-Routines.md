@@ -1,4 +1,4 @@
-|Routine|KotoR Calls|TSL Calls|Status|
+|Routine|KotOR Calls|TSL Calls|Status|
 |-|-|-|-|
 |GetIsObjectValid|23964|N/A|N/A|
 |GetHasSpell|20956|N/A|N/A|
