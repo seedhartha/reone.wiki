@@ -1,3 +1,8 @@
+Statuses:
+- + — implemented
+- / — partially implemented
+- - — not implemented
+
 |Routine|KotOR Calls|TSL Calls|Status|
 |-|-|-|-|
 |GetIsObjectValid|23964|11196|?|
