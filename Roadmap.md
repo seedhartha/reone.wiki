@@ -13,6 +13,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Item Properties
 - Feats
 - Force Powers
+- Grenades
+- Mines
 - Merchants
 - Workbenches
 - Lab Stations
