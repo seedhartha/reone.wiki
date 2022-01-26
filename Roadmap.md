@@ -27,8 +27,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Feedback
 - Map Exploration
 - Listening
-- Actions
-- Effects
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions)
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects)
 - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines)
 
 #### Graphics
