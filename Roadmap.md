@@ -38,5 +38,5 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 ### Post-1.0
 
-- Multiplayer
-- Real-time combat
+- Multiplayer (?)
+- Real-time combat (?)
