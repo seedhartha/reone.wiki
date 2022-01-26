@@ -10,6 +10,8 @@ See [Kanban board](https://github.com/seedhartha/reone/projects/3).
 
 Goal is to make KotOR and TSL completable with identical or better experience compared to the vanilla engine.
 
+#### Gameplay
+
 - Encounters
 - Item Properties
 - Feats
