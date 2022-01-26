@@ -4,6 +4,6 @@ Statuses:
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
 
-|Action|KotOR Instances|TSL Instances|Status|
+|Action|KotOR Calls|TSL Calls|Status|
 |-|-|-|-|
 |||||
