@@ -35,3 +35,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Swoop Racing
 - Man the Turrets
 - Pazaak
+
+### Post-1.0
+
+- Multiplayer
+- Real-time combat
