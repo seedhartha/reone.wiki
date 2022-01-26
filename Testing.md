@@ -1,4 +1,4 @@
-Best way to test reone is to test it against a vanilla engine:
+Best way to test reone is to test it against the vanilla engine:
 
 - Use [scripts/extract.py](https://raw.githubusercontent.com/seedhartha/reone/master/scripts/extract.py) to extract game resources and convert them to human-readable format (only need to do once)
 - Pick a module to test
