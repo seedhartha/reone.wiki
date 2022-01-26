@@ -25,6 +25,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Lab Stations
 - Feedback
 - Map Exploration
+- Listening
 - Actions
 - Effects
 - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines)
