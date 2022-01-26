@@ -18,13 +18,13 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Force Powers
 - Grenades
 - Mines
+- Journal
+- Saved Games
 - Merchants
 - Workbenches
 - Lab Stations
-- Journal
 - Feedback
 - Map Exploration
-- Saved Games
 - Actions
 - Effects
 - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines)
