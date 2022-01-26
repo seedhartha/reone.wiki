@@ -36,7 +36,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Man the Turrets
 - Pazaak
 
-### Post-1.0
+### Future
 
 - Multiplayer (?)
 - Real-time combat (?)
