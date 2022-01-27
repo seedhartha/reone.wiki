@@ -156,8 +156,8 @@ Statuses:
 |GetSkillRank|195|146|:green_square:|
 |SoundObjectPlay|186|245|:green_square:|
 |FloatToInt|182|116|:green_square:|
-|EffectDamage|179|267|:green_square:|
-|EffectDeath|179|67|:green_square:|
+|EffectDamage|179|267|:yellow_square:|
+|EffectDeath|179|67|:yellow_square:|
 |PlaySound|176|17|:green_square:|
 |RevealMap|173|38|:red_square:|
 |ActionJumpToObject|165|492|:yellow_square:|
