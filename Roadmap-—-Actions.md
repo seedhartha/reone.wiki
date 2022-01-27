@@ -6,12 +6,12 @@ Statuses:
 
 |Action|KotOR Calls|TSL Calls|Status|
 |-|-|-|-|
-|PlayAnimation|7340|4127||
-|DoCommand|5297|3148||
-|UseTalentOnObject|2779|1162||
-|Wait|1521|584||
-|StartConversation|1175|1050||
-|MoveToObject|1167|1147||
+|PlayAnimation|7340|4127|:green_square:|
+|DoCommand|5297|3148|:green_square:|
+|UseTalentOnObject|2779|1162|:red_square:|
+|Wait|1521|584|:green_square:|
+|StartConversation|1175|1050|:yellow_square:|
+|MoveToObject|1167|1147|:green_square:|
 |Attack|994|550||
 |PauseConversation|982|106||
 |ForceMoveToObject|975|682||
