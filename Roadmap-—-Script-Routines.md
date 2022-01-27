@@ -226,7 +226,7 @@ Statuses:
 |SetEncounterActive|39|58|:red_square:|
 |GetCurrentForcePoints|38|80|:red_square:|
 |GetNumStackedItems|38|72|:red_square:|
-|ActionTakeItem|38|46|:green_square:|
+|ActionTakeItem|38|46|:yellow_square:|
 |RemoveEffect|37|248|:red_square:|
 |FindSubString|37|235|:green_square:|
 |GetLastPazaakResult|37|25|:red_square:|
@@ -394,7 +394,7 @@ Statuses:
 |CancelPostDialogCharacterSwitch|3|1|:red_square:|
 |ActionInteractObject|3|0|:yellow_square:|
 |RemoveFromParty|3|0|:red_square:|
-|ActionBarkString|2|30|:green_square:|
+|ActionBarkString|2|30|:yellow_square:|
 |DisableVideoEffect|2|23|:red_square:|
 |EffectModifyAttacks|2|13|:yellow_square:|
 |SWMG_GetHitPoints|2|13|:red_square:|
@@ -487,7 +487,7 @@ Statuses:
 |GetSpellAcquired|0|94|:red_square:|
 |HasLineOfSight|0|78|:red_square:|
 |SetCreatureAILevel|0|78|:red_square:|
-|ActionFollowOwner|0|78|:red_square:|
+|ActionFollowOwner|0|78|:yellow_square:|
 |GetHealTarget|0|77|:red_square:|
 |GetSpellBaseForcePointCost|0|77|:red_square:|
 |GetCombatActionsPending|0|55|:red_square:|
