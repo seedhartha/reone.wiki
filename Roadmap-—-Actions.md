@@ -12,11 +12,11 @@ Statuses:
 |Wait|1521|584|:green_square:|
 |StartConversation|1175|1050|:yellow_square:|
 |MoveToObject|1167|1147|:green_square:|
-|Attack|994|550||
-|PauseConversation|982|106||
-|ForceMoveToObject|975|682||
-|ResumeConversation|961|106||
-|MoveAwayFromObject|441|156||
+|Attack|994|550|:yellow_square:|
+|PauseConversation|982|106|:green_square:|
+|ForceMoveToObject|975|682|:yellow_square:|
+|ResumeConversation|961|106|:green_square:|
+|MoveAwayFromObject|441|156|:red_square:|
 |EquipMostDamagingMelee|238|79||
 |EquipMostDamagingRanged|232|82||
 |FollowLeader|218|233||
