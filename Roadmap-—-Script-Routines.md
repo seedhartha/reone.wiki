@@ -3,8 +3,8 @@ Statuses:
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
 
-|Routine|KotOR Calls|TSL Calls|Status|
-|-|-|-|-|
+|№|Routine|KotOR Calls|TSL Calls|Status|
+|-|-|-|-|-|
 |1|GetIsObjectValid|23964|11196|:green_square:|
 |2|GetHasSpell|20956|11678|:red_square:|
 |3|GetBaseItemType|12595|2853|:green_square:|
