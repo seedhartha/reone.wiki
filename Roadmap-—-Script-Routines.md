@@ -112,7 +112,7 @@ Statuses:
 |105|GetFirstEffect|465|406|:green_square:|
 |106|GetNextEffect|465|406|:green_square:|
 |107|GetName|460|157|:green_square:|
-|108|GetEffectType|453|482|:red_square:|
+|108|GetEffectType|453|482|:green_square:|
 |109|GetPlayerRestrictMode|448|185|:yellow_square:|
 |110|FloatToString|444|243|:yellow_square:|
 |111|ActionMoveAwayFromObject|441|156|:yellow_square:|
