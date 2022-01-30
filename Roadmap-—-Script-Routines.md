@@ -468,7 +468,7 @@ Statuses:
 |461|DoSinglePlayerAutoSave|1|0|:red_square:|
 |462|MusicBackgroundGetBattleTrack|1|0|:red_square:|
 |463|SWMG_GetEnemyCount|1|0|:red_square:|
-|464|GetCheatCode|1|0|:red_square:|
+|464|GetCheatCode|1|0|:green_square:|
 |465|SetMusicVolume|1|0|:red_square:|
 |466|GetScriptParameter|0|1763|:red_square:|
 |467|GetPartyLeader|0|488|:red_square:|
