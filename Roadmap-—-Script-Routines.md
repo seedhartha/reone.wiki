@@ -564,7 +564,7 @@ Statuses:
 |557|EffectMindTrick|0|2|:red_square:|
 |558|DisableHealthRegen|0|2|:red_square:|
 |559|SetDisableTransit|0|2|:red_square:|
-|560|AngleToVector|0|1|:red_square:|
+|560|AngleToVector|0|1|:green_square:|
 |561|GetLastClosedBy|0|1|:red_square:|
 |562|GetLastWeaponUsed|0|1|:red_square:|
 |563|GetItemHasItemProperty|0|1|:red_square:|
