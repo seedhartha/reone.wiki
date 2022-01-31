@@ -2,16 +2,17 @@ Name | Description | Default
 --- | --- | ---
 game | path to game directory | N/A
 dev | enable developer mode | 0
-width | window width | 800
-height | window height | 600
+width | window width | 1024
+height | window height | 768
 fullscreen | enable fullscreen | 0
-vsync | enable V-Sync | 1
-fxaa | enable FXAA | 0
+vsync | enable V-Sync | 0
+fxaa | enable FXAA | 1
+sharpen | enable image sharpening | 1
 grass | enable grass | 1
-ssr | enable screen-space reflections | 0
-ssao | enable screen-space ambient occlusion | 0
+ssr | enable screen-space reflections | 1
+ssao | enable screen-space ambient occlusion | 1
 texquality | texture quality | 0
-shadowres | shadow map resolution, 2^(10+N) | 0
+shadowres | shadow map resolution, 2^(10+N) | 1
 drawdist | object draw distance in meters | 64
 musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
