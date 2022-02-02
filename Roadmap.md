@@ -17,7 +17,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Feats
 - Force Powers
 - Grenades
-- Mines
+- Traps (mines)
 - Stealth
 - Journal
 - Saved Games
