@@ -504,7 +504,7 @@ Statuses:
 |497|SetForfeitConditions|0|23|:red_square:|
 |498|GrantSpell|0|22|:red_square:|
 |499|RemoveHeartbeat|0|19|:red_square:|
-|500|GetIsXBox|0|18|:red_square:|
+|500|GetIsXBox|0|18|:green_square:|
 |501|SpawnMine|0|14|:red_square:|
 |502|RemoveEffectByID|0|13|:red_square:|
 |503|SetInfluence|0|10|:red_square:|
