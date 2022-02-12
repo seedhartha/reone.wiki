@@ -21,7 +21,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 - Stealth
 - Journal
 - Saved Games
-- Merchants
+- Stores
 - Workbenches
 - Lab Stations
 - Feedback
