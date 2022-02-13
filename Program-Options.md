@@ -31,7 +31,7 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - First person camera can be toggled using the V key
 - Game speed can be changed using "+" and "-" keys
 
-### Texture Qualities
+### Texture Quality
 
 - 0 - High
 - 1 - Medium
