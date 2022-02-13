@@ -6,13 +6,14 @@ width | window width | 1024
 height | window height | 768
 fullscreen | enable fullscreen | 0
 vsync | enable V-Sync | 0
+grass | enable grass | 1
+ssao | enable screen-space ambient occlusion | 1
+ssr | enable screen-space reflections | 1
 fxaa | enable FXAA | 1
 sharpen | enable image sharpening | 1
-grass | enable grass | 1
-ssr | enable screen-space reflections | 1
-ssao | enable screen-space ambient occlusion | 1
 texquality | texture quality | 0
 shadowres | shadow map resolution, 2^(10+N) | 1
+anisofilter | anisotropic filtering | 2
 drawdist | object draw distance in meters | 64
 musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
@@ -35,6 +36,14 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 0 - High
 - 1 - Medium
 - 2 - Low
+
+### Anisotropic Filtering
+
+- 0 - Off
+- 1 - 2x
+- 2 - 4x
+- 3 - 8x
+- 4 - 16x
 
 ### Log Levels
 
