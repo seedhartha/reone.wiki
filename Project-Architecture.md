@@ -45,9 +45,7 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection
 
-`IocContainer` builds the dependency graph. Each module services are initialized and provided by respective `*Module` classes.
-
-Service Locator- like `Services` is used in _game_ library to avoid passing large number of dependencies throughout class hierarchies.
+`Services` class is split into multiple `*Module` classes. Together they initialize and tear down _services_, aka pieces of logic. 
 
 ## Threading Model
 
