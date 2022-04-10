@@ -44,7 +44,9 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection
 
-`Services` class is split into multiple `*Module` classes. Together they initialize and tear down _services_, aka pieces of logic. 
+_Services_ are encapsulated pieces of logic. We inject them into entities and each other via constructors and setter methods.
+
+`reone::Services` class builds and tears down the dependency graph, where each module services are grouped into `*Module` classes.
 
 ## Threading Model
 
