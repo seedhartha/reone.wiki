@@ -6,7 +6,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ### Libraries
 
-- _game_ contains game logic
+- _game_ contains the game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
 - _movie_ contains the movie playback subsystem
