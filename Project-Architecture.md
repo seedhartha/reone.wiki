@@ -44,6 +44,8 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection
 
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
+
 _Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
 
 `Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
