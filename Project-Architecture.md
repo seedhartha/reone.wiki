@@ -46,7 +46,7 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 _Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
 
-`reone::Services` class builds and tears down the dependency graph, where each module services are managed by their respective `*Module` classes.
+`Services` class, together with `*Module` classes (one per each engine module), build and teardown the dependency graph.
 
 ## Threading Model
 
