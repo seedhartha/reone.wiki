@@ -70,5 +70,4 @@ From source:
 |-|-|-|
 |BUILD_TOOLS|Build reone-tools executable|OFF
 |BUILD_LAUNCHER|Build reone-launcher executable|OFF
-|BUILD_TESTS|Build unit tests|OFF
 |ENABLE_VIDEO|Enable video playback|ON
