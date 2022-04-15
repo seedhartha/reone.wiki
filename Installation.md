@@ -22,10 +22,6 @@ Dependencies:
 1. Install dependencies: `./vcpkg install boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-property-tree boost-regex boost-system boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
-1. Enable Clang-Format support
-    1. Open `reone.sln` in Visual Studio
-    1. In Solution Explorer click "Solution 'reone' -> Add -> Existing Item..."
-    1. Pick `.clang-format` from root directory
 
 ## Linux
 
