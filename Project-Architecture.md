@@ -4,6 +4,12 @@
 
 Source code is organized into modules, each module being on a different abstraction level. Higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
 
+### Executables
+
+- _reone_ is the engine
+- _reone-tools_ is used to run [tools](https://github.com/seedhartha/reone/wiki/Tooling)
+- _reone-launcher_ is used to configure and launch the engine
+
 ### Libraries
 
 - _game_ contains the game logic
@@ -32,6 +38,18 @@ NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `
 
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
+## Dependency Injection
+
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
+
+_Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
+
+`Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
+
+## Thread Model
+
+reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
+
 ## Design Patterns
 
 _types.h_ files contain constants, enums and typedefs that do not belong to a particular class.
@@ -41,15 +59,3 @@ _*util.(h|cpp)_ files contain utility functions.
 File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
-
-## Dependency Injection
-
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
-
-_Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
-
-`Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
-
-## Threading Model
-
-reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
