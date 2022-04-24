@@ -46,6 +46,10 @@ _Services_ are encapsulated pieces of logic. We inject them into each other and 
 
 `Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
 
+## Memory Model
+
+Given unsafe nature of C++, memory management must be handled with great care. It is preferrable to pre-allocate memory using smart pointers, as opposed to doing it every frame and using raw pointers.
+
 ## Thread Model
 
 reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
