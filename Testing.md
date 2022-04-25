@@ -1,4 +1,9 @@
-Best way to test reone is to test it against vanilla engine:
+## Unit Tests
+
+- Run CMake with `-D BUILD_TESTS=ON`
+- Run unit tests using `ctest -C RelWithDebInfo -VV`
+
+## Functional Tests
 
 - Use [scripts/extract.py](https://raw.githubusercontent.com/seedhartha/reone/master/scripts/extract.py) to extract game resources and convert them to human-readable format (only needs to be done once)
 - Pick a module to test
