@@ -70,5 +70,5 @@ From source:
 |-|-|-|
 |BUILD_TOOLS|Build tools executable|OFF
 |BUILD_LAUNCHER|Build launcher executable|OFF
-|BUILD_TESTS|Build unit tests|OFF
+|BUILD_TESTS|Build tests|OFF
 |ENABLE_VIDEO|Enable video playback|ON
