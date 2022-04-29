@@ -11,6 +11,7 @@ Dependencies:
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
 * [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher only)
+* [TinyXML-2](https://github.com/leethomason/tinyxml2) (tools only)
 
 **Note**: RelWithDebInfo configuration is **much** faster than Debug, regardless of OS.
 
