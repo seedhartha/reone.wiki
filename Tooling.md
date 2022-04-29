@@ -14,6 +14,7 @@ reone-tools contains multiple tools to extract, convert and create game resource
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
 |`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
 |`--to-json FILE_PATH`|Convert 2DA, GFF, TLK, LIP or SSF to JSON|
+|`--to-xml FILE_PATH`|Convert GFF to XML|
 |`--to-2da FILE_PATH`|Convert JSON to 2DA|
 |`--to-gff FILE_PATH`|Convert JSON to GFF|
 |`--to-tlk FILE_PATH`|Convert JSON to TLK|
