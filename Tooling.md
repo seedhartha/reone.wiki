@@ -16,7 +16,7 @@ reone-tools contains multiple tools to extract, convert and create game resource
 |`--to-json FILE_PATH`|Convert 2DA, GFF, TLK, LIP or SSF to JSON|
 |`--to-xml FILE_PATH`|Convert GFF to XML|
 |`--to-2da FILE_PATH`|Convert JSON to 2DA|
-|`--to-gff FILE_PATH`|Convert JSON to GFF|
+|`--to-gff FILE_PATH`|Convert JSON or XML to GFF|
 |`--to-tlk FILE_PATH`|Convert JSON to TLK|
 |`--to-lip FILE_PATH`|Convert JSON to LIP|
 |`--to-ssf FILE_PATH`|Convert JSON to SSF|
