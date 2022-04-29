@@ -13,6 +13,7 @@ reone-tools contains multiple tools to extract, convert and create game resource
 |-|-|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
 |`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
+|`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
 |`--to-xml FILE_PATH`|Convert 2DA, GFF, TLK, LIP or SSF to XML|
 |`--to-2da FILE_PATH`|Convert XML to 2DA|
 |`--to-gff FILE_PATH`|Convert XML to GFF|
@@ -20,7 +21,6 @@ reone-tools contains multiple tools to extract, convert and create game resource
 |`--to-lip FILE_PATH`|Convert XML to LIP|
 |`--to-ssf FILE_PATH`|Convert XML to SSF|
 |`--to-tga FILE_PATH`|Convert TPC to TGA/TXI|
-|`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
 |`--to-rim DIR`|Create RIM from directory|
 |`--to-erf DIR`|Create ERF from directory|
 |`--to-mod DIR`|Create MOD from directory|
