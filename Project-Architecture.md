@@ -24,13 +24,11 @@ Source code is organized into modules, each module being on a different abstract
 
 ## Main Game Loop
 
-`Game` class is a facade for the game logic. It contains the main game loop.
-
-Main game loop implements "handle input, update, render" pattern. Every frame, input handling, updates and rendering are delegated to instances of `GUI`, `Module` and `SceneGraph`.
+`Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern.
 
 ## Scene Management
 
-`Area` populates `SceneGraph` by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
+Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
 
 ## Scripting
 
