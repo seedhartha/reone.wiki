@@ -46,7 +46,7 @@ Scripts access game logic via engine routines, which are registered per game in 
 
 ## Resource Management
 
-`ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` class scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
+`ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
 
 `Resources` does not cache. Caching is done by higher-level services, e.g. `TwoDas` and `Gffs`.
 
