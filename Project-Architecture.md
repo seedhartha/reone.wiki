@@ -44,6 +44,12 @@ NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `
 
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
+## Resource Management
+
+`ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` class scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
+
+`Resources` does not cache. Caching is done by higher-level services, e.g. `TwoDas` and `Gffs`.
+
 ## Dependency Injection
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
