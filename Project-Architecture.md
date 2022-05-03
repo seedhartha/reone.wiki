@@ -46,7 +46,7 @@ _Services_ are encapsulated pieces of logic. We inject them into each other and 
 
 ## Memory Model
 
-Pre-allocation is preferable to allocating memory every frame. Smart pointers, aka RAII, are preferable to raw pointers. 
+Smart pointers, aka RAII, are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
 
 ## Thread Model
 
