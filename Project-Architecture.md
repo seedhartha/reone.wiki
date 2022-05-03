@@ -26,6 +26,10 @@ Source code is organized into modules, each module being on a different abstract
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
+- `Game` owns all `Object` and `GUI` objects
+- `SceneGraph` owns all `SceneNode` objects
+- `GUI` owns all `Control` objects
+
 ## Main Game Loop
 
 `Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. All game objects and GUI classes also implement this pattern.
