@@ -46,7 +46,7 @@ _Services_ are encapsulated pieces of logic. We inject them into each other and 
 
 ## Memory Model
 
-Given unsafe nature of C++, memory management must be handled with great care. It is preferrable to pre-allocate memory using smart pointers, as opposed to doing it every frame and using raw pointers.
+Pre-allocation is preferable to allocating memory every frame. Smart pointers, aka RAII, are preferable to raw pointers. 
 
 ## Thread Model
 
