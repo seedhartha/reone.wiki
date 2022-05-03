@@ -26,6 +26,10 @@ Source code is organized into modules, each module being on a different abstract
 
 `Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. All game objects and GUI classes also implement this pattern.
 
+## Game Objects
+
+Game objects are finite-state machines. Every frame, they execute object-specific game logic and react to outside events. A game object is responsible for constructing and managing its model and walkmesh scene nodes.
+
 ## Scene Management
 
 Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
