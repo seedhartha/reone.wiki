@@ -24,7 +24,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ## Main Game Loop
 
-`Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern.
+`Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. All game object and GUI classes also implement this pattern.
 
 ## Scene Management
 
