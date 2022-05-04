@@ -29,7 +29,7 @@ Source code is organized into modules, each module being on a different abstract
 - `Game` owns all `Object` and `GUI` objects
 - `SceneGraph` owns all `SceneNode` objects
 - `GUI` owns all `Control` objects
-- `Object`, `SceneNode` and `Control` have unlimited number of children
+- `Object`, `SceneNode` and `Control` are tree-like structures
 - `Object` and `GUI` use `SceneGraph` to construct `SceneNode` objects
 
 ## Main Game Loop
