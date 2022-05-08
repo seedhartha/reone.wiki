@@ -4,9 +4,13 @@ Requirements:
 
 Dependencies:
 * [Boost](https://www.boost.org/) ≥ 1.65
-  * Boost.Filesystem
+  * Boost.Algorithm
+  * Boost.Core
   * Boost.Endian
+  * Boost.Filesystem
+  * Boost.Format
   * Boost.Program_options
+  * Boost.Regex
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
 * [GLEW](http://glew.sourceforge.net/)
