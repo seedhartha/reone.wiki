@@ -9,6 +9,7 @@ Dependencies:
   * Boost.Endian
   * Boost.Filesystem
   * Boost.Format
+  * Boost.Iostreams
   * Boost.Program_options
   * Boost.Regex (tools only)
   * Boost.Test (tests only)
@@ -28,7 +29,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-system boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
+1. Install dependencies: `./vcpkg install boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
 
@@ -58,7 +59,7 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_system-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel`
 1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
