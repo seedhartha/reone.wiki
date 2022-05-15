@@ -26,6 +26,7 @@ reone-tools contains multiple tools to extract, convert and create game resource
 |`--to-mod DIR`|Create MOD from directory|
 |`--to-pcode FILE_PATH`|Disassemble NCS to PCODE|
 |`--to-ncs FILE_PATH`|Assemble NCS from PCODE|
+|`--to-nss FILE_PATH`|Decompile NCS to NSS (experimental)|
 
 **Note**: substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
 
