@@ -30,8 +30,7 @@ Dependencies:
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
 1. Install dependencies: `./vcpkg install boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
-1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate project files: `cmake .. -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake`
+1. Generate project files: `cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
 
@@ -40,7 +39,6 @@ Dependencies:
 1. Install Clang or GCC
 1. Install CMake
 1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-gtk3-dev`
-1. Create a *build* directory inside the project directory and *cd* into it
 1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### Fedora
@@ -48,8 +46,7 @@ Dependencies:
 1. Install Clang or GCC
 1. Install CMake
 1. Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel libatomic`
-1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### openSUSE
 
@@ -60,8 +57,7 @@ From source:
 1. Install Clang or GCC
 1. Install CMake
 1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel`
-1. Create a *build* directory inside the project directory and *cd* into it
-1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
+1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
 **Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
 
@@ -71,8 +67,7 @@ From source:
 1. Install CMake
 1. Install Xcode Command Line Tools and Homebrew
 1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
-1. Create a *build* directory inside the project directory and cd into it
-1. Generate Makefiles: `cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ## CMake Options
 
