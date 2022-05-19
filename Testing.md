@@ -9,4 +9,4 @@
 - Pick a module to test
 - Play through the module in vanilla engine using saved games or cheat codes, and/or examine converted resources to determine expected behavior
 - Launch reone in developer mode and warp to the module from the main menu
-- Use console commands, e.g. `info`, `exec`, `listglobals`, `listlocals`
+- ~~Use console commands, e.g. `info`, `exec`, `listglobals`, `listlocals`~~
