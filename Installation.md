@@ -77,4 +77,4 @@ From source:
 |BUILD_LAUNCHER|Build launcher executable|OFF
 |BUILD_TESTS|Build tests|OFF
 |ENABLE_VIDEO|Enable video playback|ON
-|ENABLE_ASAN|Enable address sanitizer (MSVC)|
+|ENABLE_ASAN|Enable address sanitizer (MSVC)|OFF|
