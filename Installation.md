@@ -11,7 +11,7 @@ Dependencies:
   * Boost.Format
   * Boost.Iostreams
   * Boost.Program_options
-  * Boost.Regex (tools only)
+  * Boost.Regex
   * Boost.Test (tests only)
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
@@ -77,3 +77,4 @@ From source:
 |BUILD_LAUNCHER|Build launcher executable|OFF
 |BUILD_TESTS|Build tests|OFF
 |ENABLE_VIDEO|Enable video playback|ON
+|ENABLE_ASAN|Enable address sanitizer (MSVC)|
