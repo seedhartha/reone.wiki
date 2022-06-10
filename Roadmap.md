@@ -60,7 +60,9 @@ Legend:
 
 #### Graphics subsystem
 
-- Model loading
+- Texture loading (TPC, TGA, TXI) :green_square:
+- Model loading (MDL, MDX) :green_square:
+- Walkmesh loading (WOK, DWK, PWK) :green_square:
 - Physically based rendering :green_square:
 - Screen-space reflections :green_square:
 - Emitters :yellow_square:
