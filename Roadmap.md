@@ -74,8 +74,8 @@ Legend:
 
 ### Graphics / Scene Management
 
-- Textures (TPC, TGA, TXI) :green_square:
-- Models, animations (MDL, MDX) :green_square:
+- Textures (TPC, TGA, TXI) :green_square: :gem:
+- Models, animations (MDL, MDX) :green_square: :gem:
 - Walkmeshes (WOK, DWK, PWK) :green_square:
 - Lip animations :green_square:
 - Emitters :yellow_square:
@@ -90,7 +90,7 @@ Legend:
 ### Supporting Subsystems
 
 - GUI controls :yellow_square:
-- Script execution (NCS) :green_square:
+- Script execution (NCS) :green_square: :gem:
 - Movie playback (BIK) :green_square:
 - Audio playback (WAV, MP3) :green_square:
-- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
+- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :gem:
