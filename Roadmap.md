@@ -56,6 +56,13 @@ Legend:
 
 ### GUI Screens
 
+- Main menu :yellow_square:
+- Loading screen :red_square:
+- Character creation :red_square:
+- Character sheet :red_square:
+- Inventory :red_square:
+- Equipment :red_square:
+- Map :red_square:
 - Feedback :red_square:
 - Journal :red_square:
 - Workbench :red_square:
