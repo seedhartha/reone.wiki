@@ -65,22 +65,22 @@ Legend:
 
 #### Movie Subsystem
 
-- Movie playback :green_square:
+- Movie playback (BIK) :green_square:
 
 #### Graphics Subsystem
 
 - Texture loading (TPC, TGA, TXI) :green_square:
 - Model loading (MDL, MDX) :green_square:
 - Walkmesh loading (WOK, DWK, PWK) :green_square:
-- Physically based rendering :green_square:
-- Screen-space reflections :green_square:
+- Animations :green_square:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
+- Physically based rendering :green_square:
+- Screen-space reflections :green_square:
 
 #### Audio Subsystem
 
-- Sound playback :green_square:
-- Music playback :green_square:
+- Audio playback (WAV, MP3) :green_square:
 
 #### Resource Management Subsystem
 
