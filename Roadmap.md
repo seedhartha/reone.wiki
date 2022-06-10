@@ -26,7 +26,16 @@ Legend:
 - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
-- Module/area loading :yellow_square:
+- Object loading
+  - Module :yellow_square:
+  - Area :yellow_square:
+  - Creatures :yellow_square:
+  - Items :yellow_square:
+  - Placeables :yellow_square:
+  - Doors :yellow_square:
+  - Triggers :yellow_square:
+  - Waypoints :yellow_square:
+  - Sounds :yellow_square:
 - Character/creature movement :yellow_square:
 - Combat :red_square:
 - Encounters :red_square:
