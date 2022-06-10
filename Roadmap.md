@@ -32,11 +32,11 @@ Legend:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
 - Saving games :red_square: :b:
-- Skills :red_square: :a:
+- Skills :red_square: :b:
 - Conversations :yellow_square: :a:
-- Feats :red_square: :a:
+- Feats :red_square: :b:
 - Force powers :red_square:
-- Combat :red_square: :a:
+- Combat :red_square: :b:
 - Grenades :red_square:
 - Traps (mines) :red_square:
 - Stealth :red_square:
