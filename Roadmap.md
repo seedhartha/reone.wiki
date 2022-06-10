@@ -30,42 +30,42 @@ Legend:
 - Party management :red_square: :a:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :a:
-- Saving games :red_square: :a:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
+- Saving games :red_square: :b:
 - Skills :red_square: :a:
 - Conversations :yellow_square: :a:
 - Feats :red_square: :a:
-- Force powers :red_square: :a:
+- Force powers :red_square:
 - Combat :red_square: :a:
-- Grenades :red_square: :b:
-- Traps (mines) :red_square: :b:
+- Grenades :red_square:
+- Traps (mines) :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
 - Listening patterns :red_square:
 - Game objects (loading, rendering, behavior)
-  - Modules :yellow_square: :a:
-  - Areas :yellow_square: :a:
-  - Creatures :yellow_square: :a:
-  - Placeables :yellow_square: :a:
-  - Doors :yellow_square: :a:
-  - Items :yellow_square: :a:
-  - Triggers :yellow_square: :a:
-  - Waypoints :yellow_square: :a:
-  - Sounds :yellow_square: :b:
-  - Encounters :yellow_square: :b:
+  - Modules :yellow_square:
+  - Areas :yellow_square:
+  - Creatures :yellow_square:
+  - Placeables :yellow_square:
+  - Doors :yellow_square:
+  - Items :yellow_square:
+  - Triggers :yellow_square:
+  - Waypoints :yellow_square:
+  - Sounds :yellow_square:
+  - Encounters :yellow_square:
   - Stores :yellow_square:
 - GUI screens
-  - Main menu :yellow_square: :a:
+  - Main menu :yellow_square:
   - Loading screen :red_square:
-  - Character creation :red_square: :a:
-  - Equipment :red_square: :a:
-  - Inventory :red_square: :a:
-  - Character sheet :red_square: :a:
-  - Abilities :red_square: :a:
-  - Level up :red_square: :a:
+  - Character creation :red_square:
+  - Equipment :red_square:
+  - Inventory :red_square:
+  - Character sheet :red_square:
+  - Abilities :red_square:
+  - Level up :red_square:
   - Messages/feedback :red_square:
-  - Journal :red_square: :b:
-  - Map :red_square: :b:
+  - Journal :red_square:
+  - Map :red_square:
   - Options :red_square:
   - Workbench :red_square:
   - Lab station :red_square:
