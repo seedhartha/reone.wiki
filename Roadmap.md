@@ -97,7 +97,7 @@ Legend:
 
 ### Supporting subsystems
 
-- GUI :yellow_square:
+- GUI controls :yellow_square:
 - Script execution (NCS) :green_square:
 - Movie playback (BIK) :green_square:
 - Audio playback (WAV, MP3) :green_square:
