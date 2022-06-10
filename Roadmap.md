@@ -30,11 +30,11 @@ Legend:
   - Placeables :yellow_square:
   - Doors :yellow_square:
   - Items :yellow_square:
-  - Triggers
-  - Waypoints
-  - Sounds
-  - Encounters
-  - Stores
+  - Triggers :yellow_square:
+  - Waypoints :yellow_square:
+  - Sounds :yellow_square:
+  - Encounters :yellow_square:
+  - Stores :yellow_square:
 - Scripting
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
   - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
