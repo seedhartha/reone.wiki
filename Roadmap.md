@@ -23,7 +23,7 @@ Legend:
 
 #### Game Logic
 
-- Area loading
+- Area loading :yellow_square:
 - Game objects
   - Modules :yellow_square:
   - Areas :yellow_square:
