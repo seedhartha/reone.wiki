@@ -51,30 +51,26 @@ Legend:
 - Listening patterns :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
+- GUI Screens
+  - Main menu :yellow_square:
+  - Loading screen :red_square:
+  - Character creation :red_square:
+  - Character sheet :red_square:
+  - Inventory :red_square:
+  - Equipment :red_square:
+  - Map :red_square:
+  - Feedback :red_square:
+  - Journal :red_square:
+  - Workbench :red_square:
+  - Lab station :red_square:
+- Mini-games
+  - Swoop racing :red_square:
+  - Man the turrets :red_square:
+  - Pazaak :red_square:
 - Multiplayer :blue_square:
 - Real-time combat :blue_square:
 
-### GUI Screens
-
-- Main menu :yellow_square:
-- Loading screen :red_square:
-- Character creation :red_square:
-- Character sheet :red_square:
-- Inventory :red_square:
-- Equipment :red_square:
-- Map :red_square:
-- Feedback :red_square:
-- Journal :red_square:
-- Workbench :red_square:
-- Lab station :red_square:
-
-### Mini-games
-
-- Swoop racing :red_square:
-- Man the turrets :red_square:
-- Pazaak :red_square:
-
-### Graphics / scene management
+### Graphics / Scene Management
 
 - Textures (TPC, TGA, TXI) :green_square:
 - Models, animations (MDL, MDX) :green_square:
