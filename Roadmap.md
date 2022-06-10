@@ -27,9 +27,12 @@ Legend:
 
 - Module loading/rendering :yellow_square: :a:
 - Character/creature movement :yellow_square: :a:
+- Items :yellow_square: :a:
+- Triggers :yellow_square: :a:
 - Conversations :yellow_square: :a:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
+- Area sounds :yellow_square:
 - Party management :red_square: :b:
 - Saving games :red_square: :b:
 - Skills :red_square: :b:
@@ -37,23 +40,13 @@ Legend:
 - Force powers :red_square: :b:
 - Combat :red_square: :b:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
+- Encounters :yellow_square:
 - Grenades :red_square:
 - Traps (mines) :red_square:
+- Stores :yellow_square:
 - Stealth :red_square:
 - Map exploration :red_square:
 - Listening patterns :red_square:
-- Game objects (loading, behavior)
-  - Modules :yellow_square:
-  - Areas :yellow_square:
-  - Creatures :yellow_square:
-  - Placeables :yellow_square:
-  - Doors :yellow_square:
-  - Items :yellow_square:
-  - Triggers :yellow_square:
-  - Waypoints :yellow_square:
-  - Sounds :yellow_square:
-  - Encounters :yellow_square:
-  - Stores :yellow_square:
 - GUI screens
   - Main menu :yellow_square:
   - Loading screen :red_square:
