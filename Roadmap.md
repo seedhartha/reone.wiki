@@ -87,7 +87,7 @@ Legend:
   - Order-independent transparency :green_square:
   - Anti-aliasing (FXAA) :green_square:
 
-### Supporting subsystems
+### Supporting Subsystems
 
 - GUI controls :yellow_square:
 - Script execution (NCS) :green_square:
