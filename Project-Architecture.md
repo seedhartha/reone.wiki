@@ -12,6 +12,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ### Libraries
 
+- _toolslib_ contains tools implementation and supporting code
 - _game_ contains the game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
