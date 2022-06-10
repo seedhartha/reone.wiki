@@ -16,7 +16,7 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
-- :star: — core function of highest priority
+- :gem: — core function of highest priority
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
@@ -24,10 +24,10 @@ Legend:
 
 ### Game Logic
 
-- Module/area loading :star: :yellow_square:
-- Conversations :star: :yellow_square:
-- Character/creature movement :star: :yellow_square:
-- Combat :star: :red_square:
+- Module/area loading :yellow_square: :gem:
+- Conversations :yellow_square: :gem:
+- Character/creature movement :yellow_square: :gem:
+- Combat :red_square:
 - Saving games :red_square:
 - Feats :red_square:
 - Force powers :red_square:
