@@ -27,10 +27,10 @@ Legend:
 - Module/area loading :yellow_square: :gem:
 - Conversations :yellow_square: :gem:
 - Character/creature movement :yellow_square: :gem:
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square: :gem:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions)  :red_square: :gem:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :gem:
 - Combat :red_square: :gem:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square:
 - Saving games :red_square:
 - Feats :red_square:
 - Force powers :red_square:
