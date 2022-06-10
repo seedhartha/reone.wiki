@@ -45,7 +45,7 @@ Legend:
   - Movement :yellow_square:
   - Combat :red_square:
   - Feats :red_square:
-  - Force Powers :red_square:
+  - Force powers :red_square:
   - Grenades :red_square:
 - Placeables
   - Loading :yellow_square:
@@ -79,44 +79,23 @@ Legend:
 - Man the turrets :red_square:
 - Pazaak :red_square:
 
-#### GUI Subsystem
+#### Supporting subsystems
 
-- GUI loading :green_square:
-
-#### Scene Management Subsystem
-
--
-
-#### Scripting Subsystem
-
-- Compiled script loading (NCS) :green_square:
-- Compiled script execution :green_square:
-
-#### Movie Subsystem
-
-- Movie playback (BIK) :green_square:
-
-#### Graphics Subsystem
-
-- Texture loading (TPC, TGA, TXI) :green_square:
-- Model loading (MDL, MDX) :green_square:
-- Walkmesh loading (WOK, DWK, PWK) :green_square:
-- Animations :green_square:
-- Lip animations :green_square:
-- Emitters :yellow_square:
-- Danglymeshes :red_square:
-- Physically based rendering :green_square:
-- Screen-space reflections :green_square:
-- Order-independent transparency :green_square:
-- Anti-aliasing (FXAA) :green_square:
-- Cursors :yellow_square:
-
-#### Audio Subsystem
-
-- Audio playback (WAV, MP3) :green_square:
-
-#### Resource Management Subsystem
-
-- Indexing game directory :green_square:
-- Loading resources from files and archives (KEY, BIF, ERF, RIM, MOD) :green_square:
-- Loading generic file formats (2DA, GFF) :green_square:
+- Graphics / scene management
+  - Texture loading (TPC, TGA, TXI) :green_square:
+  - Model loading (MDL, MDX) :green_square:
+  - Walkmesh loading (WOK, DWK, PWK) :green_square:
+  - Animations :green_square:
+  - Lip animations :green_square:
+  - Emitters :yellow_square:
+  - Danglymeshes :red_square:
+  - Physically based rendering :green_square:
+  - Screen-space reflections :green_square:
+  - Order-independent transparency :green_square:
+  - Anti-aliasing (FXAA) :green_square:
+  - Cursors :yellow_square:
+- GUI :yellow_square:
+- Scripting :green_square:
+- Movies (BIK) :green_square:
+- Audio (WAV, MP3) :green_square:
+- Resources (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
