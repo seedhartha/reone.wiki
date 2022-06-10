@@ -10,8 +10,8 @@ Statuses:
 |2|Heal|376|219|:red_square:|
 |3|Resurrection|321|18|:red_square:|
 |4|Beam|255|220|:red_square:|
-|5|Damage|179|267|:yellow_square:|
-|6|Death|179|67|:yellow_square:|
+|5|Damage|179|267|:red_square:|
+|6|Death|179|67|:red_square:|
 |7|LinkEffects|98|226|:red_square:|
 |8|Choke|52|25|:red_square:|
 |9|AbilityIncrease|40|55|:red_square:|
