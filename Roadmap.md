@@ -16,8 +16,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
-- :a: — core function, highest priority
-- :b: — , high priority
+- :a: — core feature, highest priority
+- :b: — major feature, high priority
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
@@ -31,9 +31,9 @@ Legend:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
-- Party management :red_square:
-- Combat :red_square:
-- Saving games :red_square:
+- Party management :red_square: :b:
+- Combat :red_square: :b:
+- Saving games :red_square: :b:
 - Feats :red_square:
 - Force powers :red_square:
 - Grenades :red_square:
@@ -42,25 +42,25 @@ Legend:
 - Stealth :red_square:
 - Map exploration :red_square:
 - Game objects (loading, rendering, behavior)
-  - Modules :yellow_square: :gem:
-  - Areas :yellow_square: :gem:
-  - Creatures :yellow_square: :gem:
-  - Placeables :yellow_square: :gem:
-  - Doors :yellow_square: :gem:
-  - Items :yellow_square: :gem:
-  - Triggers :yellow_square: :gem:
-  - Waypoints :yellow_square: :gem:
-  - Sounds :yellow_square: :gem:
+  - Modules :yellow_square: :a:
+  - Areas :yellow_square: :a:
+  - Creatures :yellow_square: :a:
+  - Placeables :yellow_square: :a:
+  - Doors :yellow_square: :a:
+  - Items :yellow_square: :b:
+  - Triggers :yellow_square: :b:
+  - Waypoints :yellow_square: :b:
+  - Sounds :yellow_square:
   - Encounters :yellow_square:
   - Stores :yellow_square:
 - GUI screens
-  - Main menu :yellow_square: :gem:
+  - Main menu :yellow_square: :a:
   - Loading screen :red_square:
-  - Character creation :red_square: :gem:
-  - Equipment :red_square: :gem:
-  - Inventory :red_square: :gem:
-  - Character sheet :red_square: :gem:
-  - Abilities :red_square: :gem:
+  - Character creation :red_square:
+  - Equipment :red_square:
+  - Inventory :red_square:
+  - Character sheet :red_square:
+  - Abilities :red_square:
   - Level up :red_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
@@ -77,11 +77,11 @@ Legend:
 
 ### Graphics / Scene Management
 
-- Textures (TPC, TGA, TXI) :green_square: :gem:
-- Models, animations (MDL, MDX) :green_square: :gem:
-- Walkmeshes (WOK, DWK, PWK) :green_square: :gem:
-- Lip animations :green_square: :gem:
-- Emitters :yellow_square: :gem:
+- Textures (TPC, TGA, TXI) :green_square: :a:
+- Models, animations (MDL, MDX) :green_square: :a:
+- Walkmeshes (WOK, DWK, PWK) :green_square: :a:
+- Lip animations :green_square: :b:
+- Emitters :yellow_square: :b:
 - Danglymeshes :red_square:
 - Cursors :yellow_square:
 - Advanced
@@ -92,8 +92,8 @@ Legend:
 
 ### Supporting Subsystems
 
-- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :gem:
-- Audio playback (WAV, MP3) :green_square: :gem:
-- Script execution (NCS) :green_square: :gem:
-- GUI controls :yellow_square: :gem:
+- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :a:
+- Audio playback (WAV, MP3) :green_square: :a:
+- Script execution (NCS) :green_square: :a:
+- GUI controls :yellow_square: :a:
 - Movie playback (BIK) :green_square:
