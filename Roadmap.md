@@ -23,6 +23,7 @@ Legend:
 
 #### Game Logic
 
+- Module/area loading :yellow_square:
 - Conversations :yellow_square:
 - Combat :red_square:
 - Encounters :red_square:
