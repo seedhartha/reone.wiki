@@ -14,40 +14,47 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 ## Functionality
 
+Legend:
+
+- 🟩 — implemented
+- 🟨 — partially implemented
+- 🟥 — not implemented
+- 🟦 — questioned
+
 #### Game Logic
 
-- Conversations
-- Combat
-- Encounters
-- Item Properties
-- Feats
-- Force Powers
-- Grenades
-- Traps (mines)
-- Stealth
-- Journal
-- Saved Games
-- Stores
-- Workbenches
-- Lab Stations
-- Feedback
-- Map Exploration
-- Listening
-- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines)
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions)
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects)
+- Conversations 🟨
+- Combat 🟥
+- Encounters 🟥
+- Item Properties 🟥
+- Feats 🟥
+- Force Powers 🟥
+- Grenades 🟥
+- Traps (mines) 🟥
+- Stealth 🟥
+- Journal 🟥
+- Saved Games 🟥
+- Stores 🟥
+- Workbenches 🟥
+- Lab Stations 🟥
+- Feedback 🟥
+- Map Exploration 🟥
+- Listening 🟥
+- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) 🟨
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) 🟨
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) 🟨
 
 #### Mini-games
 
-- Swoop Racing
-- Man the Turrets
-- Pazaak
+- Swoop Racing 🟥
+- Man the Turrets 🟥
+- Pazaak 🟥
 
 #### Graphics
 
-- Danglymeshes
+- Danglymeshes 🟥
 
 ### Future
 
-- Multiplayer (?)
-- Real-Time Combat (?)
+- Multiplayer 🟦
+- Real-Time Combat 🟦
