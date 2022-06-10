@@ -16,7 +16,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
-- :gem: — core function of highest priority
+- :a: — core function, highest priority
+- :b: — , high priority
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
@@ -24,12 +25,13 @@ Legend:
 
 ### Game Logic
 
-- Module loading/rendering :yellow_square: :gem:
-- Character/creature movement :yellow_square: :gem:
-- Conversations :yellow_square: :gem:
-- [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :gem:
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :gem:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :gem:
+- Module loading/rendering :yellow_square: :a:
+- Character/creature movement :yellow_square: :a:
+- Conversations :yellow_square: :a:
+- [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
+- Party management :red_square:
 - Combat :red_square:
 - Saving games :red_square:
 - Feats :red_square:
