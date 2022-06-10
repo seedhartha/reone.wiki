@@ -52,12 +52,12 @@ Legend:
   - Encounters :yellow_square:
   - Stores :yellow_square:
 - GUI screens
-  - Main menu :yellow_square:
+  - Main menu :yellow_square: :gem:
   - Loading screen :red_square:
-  - Character creation :red_square:
-  - Equipment :red_square:
-  - Inventory :red_square:
-  - Character sheet :red_square:
+  - Character creation :red_square: :gem:
+  - Equipment :red_square: :gem:
+  - Inventory :red_square: :gem:
+  - Character sheet :red_square: :gem:
   - Abilities :red_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
@@ -76,9 +76,9 @@ Legend:
 
 - Textures (TPC, TGA, TXI) :green_square: :gem:
 - Models, animations (MDL, MDX) :green_square: :gem:
-- Walkmeshes (WOK, DWK, PWK) :green_square:
-- Lip animations :green_square:
-- Emitters :yellow_square:
+- Walkmeshes (WOK, DWK, PWK) :green_square: :gem:
+- Lip animations :green_square: :gem:
+- Emitters :yellow_square: :gem:
 - Danglymeshes :red_square:
 - Cursors :yellow_square:
 - Advanced
@@ -89,8 +89,8 @@ Legend:
 
 ### Supporting Subsystems
 
-- GUI controls :yellow_square:
+- GUI controls :yellow_square: :gem:
 - Script execution (NCS) :green_square: :gem:
-- Movie playback (BIK) :green_square:
-- Audio playback (WAV, MP3) :green_square:
+- Audio playback (WAV, MP3) :green_square: :gem:
 - Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :gem:
+- Movie playback (BIK) :green_square:
