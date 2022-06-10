@@ -16,10 +16,10 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
+- :star: — core function with highest priority
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
-- :star: — core function with highest priority
 - :grey_question: — to be confirmed
 
 ### Game Logic
