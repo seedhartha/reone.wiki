@@ -90,8 +90,8 @@ Legend:
 
 ### Supporting Subsystems
 
-- GUI controls :yellow_square: :gem:
-- Script execution (NCS) :green_square: :gem:
-- Audio playback (WAV, MP3) :green_square: :gem:
 - Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :gem:
+- Audio playback (WAV, MP3) :green_square: :gem:
+- Script execution (NCS) :green_square: :gem:
+- GUI controls :yellow_square: :gem:
 - Movie playback (BIK) :green_square:
