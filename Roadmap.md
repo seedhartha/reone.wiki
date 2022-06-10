@@ -79,7 +79,6 @@ Legend:
 ### Graphics / Scene Management
 
 - Textures (TPC, TGA, TXI) :green_square: :a:
-- Cursors :yellow_square: :a:
 - Models, animations (MDL, MDX) :green_square: :a:
 - Walkmeshes (WOK, DWK, PWK) :green_square: :a:
 - Lip animations :green_square: :a:
@@ -91,6 +90,7 @@ Legend:
   - Screen-space reflections :green_square:
   - Order-independent transparency :green_square:
   - Anti-aliasing (FXAA) :green_square:
+- Cursors :yellow_square:
 
 ### Supporting Subsystems
 
