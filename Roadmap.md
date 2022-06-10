@@ -23,34 +23,44 @@ Legend:
 
 #### Game Logic
 
-- Area loading :yellow_square:
 - Game objects
-  - Modules :yellow_square:
-  - Areas :yellow_square:
-  - Creatures :yellow_square:
+  - Modules
+    - Loading :yellow_square:
+  - Areas
+    - Loading :yellow_square:
+  - Creatures
+    - Loading :yellow_square:
     - Movement :yellow_square:
     - Combat :red_square:
     - Feats :red_square:
     - Force Powers :red_square:
     - Grenades :red_square:
-  - Placeables :yellow_square:
-  - Doors :yellow_square:
-  - Items :yellow_square:
+  - Placeables
+    - Loading :yellow_square:
+  - Doors
+    - Loading :yellow_square:
+  - Items
+    - Loading :yellow_square:
     - Item properties :red_square:
-  - Triggers :yellow_square:
+  - Triggers
+    - Loading :yellow_square:
     - Traps (mines) :red_square:
-  - Waypoints :yellow_square:
-  - Sounds :yellow_square:
-  - Encounters :yellow_square:
-  - Stores :yellow_square:
-- Stealth :red_square:
+  - Waypoints
+    - Loading :yellow_square:
+  - Sounds
+    - Loading :yellow_square:
+  - Encounters
+    - Loading :yellow_square:
+  - Stores
+    - Loading :yellow_square:
+- Feedback :red_square:
 - Journal :red_square:
 - Saved Games :red_square:
 - Workbenches :red_square:
 - Lab Stations :red_square:
-- Feedback :red_square:
-- Map Exploration :red_square:
 - Listening :red_square:
+- Stealth :red_square:
+- Map Exploration :red_square:
 - Scripting
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
   - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
