@@ -39,14 +39,14 @@ Legend:
 - Listening patterns :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
-- Game objects
-  - Modules :yellow_square:
-  - Areas :yellow_square:
-  - Creatures :yellow_square:
-  - Placeables :yellow_square:
-  - Doors :yellow_square:
-  - Items :yellow_square:
-  - Triggers :yellow_square:
+- Game objects (loading, behavior)
+  - Modules :yellow_square: :gem:
+  - Areas :yellow_square: :gem:
+  - Creatures :yellow_square: :gem:
+  - Placeables :yellow_square: :gem:
+  - Doors :yellow_square: :gem:
+  - Items :yellow_square: :gem:
+  - Triggers :yellow_square: :gem:
   - Waypoints :yellow_square:
   - Sounds :yellow_square:
   - Encounters :yellow_square:
