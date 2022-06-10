@@ -1,4 +1,4 @@
-**Due to ongoing rewrite of the game logic, much of the progress has been lost.**
+**Due to ongoing rewrite of the game logic, much of the progress has been undone. It was not lost however, as we can still port code from the [stable](https://github.com/seedhartha/reone/tree/stable) branch.**
 
 ## Milestones
 
