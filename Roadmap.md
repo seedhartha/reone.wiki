@@ -29,6 +29,7 @@ Legend:
 - Character/creature movement :yellow_square: :gem:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square: :gem:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :gem:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Combat :red_square:
 - Saving games :red_square:
 - Feats :red_square:
@@ -38,7 +39,6 @@ Legend:
 - Listening patterns :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Game objects
   - Modules :yellow_square:
   - Areas :yellow_square:
