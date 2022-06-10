@@ -30,6 +30,9 @@ Legend:
   - Creatures :yellow_square:
     - Movement :yellow_square:
     - Combat :red_square:
+    - Feats :red_square:
+    - Force Powers :red_square:
+    - Grenades :red_square:
   - Placeables :yellow_square:
   - Doors :yellow_square:
   - Items :yellow_square:
@@ -40,9 +43,6 @@ Legend:
   - Sounds :yellow_square:
   - Encounters :yellow_square:
   - Stores :yellow_square:
-- Feats :red_square:
-- Force Powers :red_square:
-- Grenades :red_square:
 - Stealth :red_square:
 - Journal :red_square:
 - Saved Games :red_square:
@@ -60,7 +60,7 @@ Legend:
   - Man the Turrets :red_square:
   - Pazaak :red_square:
 - Multiplayer :blue_square:
-- Real-Time Combat :blue_square:
+- Real-time combat :blue_square:
 
 #### GUI Subsystem
 
