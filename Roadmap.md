@@ -46,15 +46,19 @@ Legend:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 
-#### GUI
+#### GUI subsystem
 
 -
 
-#### Scene Management
+#### Scene management subsystem
 
 -
 
-#### Graphics
+#### Movie subsystem
+
+- Movie playback :green_square:
+
+#### Graphics subsystem
 
 - Model loading
 - Physically based rendering :green_square:
@@ -62,9 +66,10 @@ Legend:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
 
-#### Audio
+#### Audio subsystem
 
--
+- Sound playback :green_square:
+- Music playback :green_square:
 
 #### Mini-games
 
