@@ -7,7 +7,7 @@ Source code is organized into modules, each module being on a different abstract
 ### Executables
 
 - _reone_ is the engine
-- _reone-tools_ is used to run [tools](https://github.com/seedhartha/reone/wiki/Tooling)
+- _reone-tools_ is the unified [tools](https://github.com/seedhartha/reone/wiki/Tooling) executable
 - _reone-launcher_ is used to configure and launch the engine
 
 ### Libraries
