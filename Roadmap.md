@@ -47,8 +47,8 @@ Legend:
   - Doors :yellow_square: :gem:
   - Items :yellow_square: :gem:
   - Triggers :yellow_square: :gem:
-  - Waypoints :yellow_square:
-  - Sounds :yellow_square:
+  - Waypoints :yellow_square: :gem:
+  - Sounds :yellow_square: :gem:
   - Encounters :yellow_square:
   - Stores :yellow_square:
 - GUI screens
