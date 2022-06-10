@@ -24,7 +24,7 @@ Legend:
 
 ### Game Logic
 
-- Module/area loading :yellow_square: :gem:
+- Module loading/rendering :yellow_square: :gem:
 - Character/creature movement :yellow_square: :gem:
 - Conversations :yellow_square: :gem:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :gem:
