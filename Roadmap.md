@@ -79,6 +79,7 @@ Legend:
 - Danglymeshes :red_square:
 - Physically based rendering :green_square:
 - Screen-space reflections :green_square:
+- Order-independent transparency :green_square:
 
 #### Audio Subsystem
 
