@@ -3,7 +3,7 @@
 - Run CMake with `-D BUILD_TESTS=ON`
 - Run unit tests using `ctest -VV`
 
-## Functional Tests
+## Functional Testing
 
 - Use [scripts/extract.py](https://raw.githubusercontent.com/seedhartha/reone/master/scripts/extract.py) to extract game resources and convert them to human-readable format (only needs to be done once)
 - Pick a module to test
