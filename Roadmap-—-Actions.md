@@ -1,4 +1,4 @@
-Statuses:
+Legend:
 
 - :green_square: — implemented
 - :yellow_square: — partially implemented
