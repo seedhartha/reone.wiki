@@ -1,7 +1,7 @@
 ## Unit Tests
 
 - Run CMake with `-D BUILD_TESTS=ON`
-- Run unit tests using `ctest -VV`
+- Run unit tests using `ctest -VV -C RelWithDebInfo`
 
 ## Functional Testing
 
