@@ -98,4 +98,4 @@ Legend:
 - Audio playback (WAV, MP3) :green_square: :a:
 - Script execution (NCS) :green_square: :a:
 - GUI controls :yellow_square: :a:
-- Movie playback (BIK) :green_square: :b:
+- Movie playback (BIK) :green_square:
