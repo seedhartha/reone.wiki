@@ -19,7 +19,7 @@ Legend:
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
-- :blue_square: — not confirmed
+- :grey_question: — not confirmed
 
 ### Game Logic
 
@@ -69,8 +69,8 @@ Legend:
   - Swoop racing :red_square:
   - Man the turrets :red_square:
   - Pazaak :red_square:
-- Multiplayer :blue_square:
-- Real-time combat :blue_square:
+- Multiplayer :grey_question:
+- Real-time combat :grey_question:
 
 ### Graphics / Scene Management
 
