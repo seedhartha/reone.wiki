@@ -21,7 +21,7 @@ Legend:
 - :red_square: — not implemented
 - :blue_square: — not confirmed
 
-#### Game Logic
+### Game Logic
 
 - Scripting
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
@@ -34,7 +34,7 @@ Legend:
 - Multiplayer :blue_square:
 - Real-time combat :blue_square:
 
-#### Game Objects
+### Game Objects
 
 - Modules
   - Loading :yellow_square:
@@ -66,20 +66,20 @@ Legend:
 - Stores
   - Loading :yellow_square:
 
-#### GUI Screens
+### GUI Screens
 
 - Feedback :red_square:
 - Journal :red_square:
 - Workbench :red_square:
 - Lab station :red_square:
 
-#### Mini-games
+### Mini-games
 
 - Swoop racing :red_square:
 - Man the turrets :red_square:
 - Pazaak :red_square:
 
-#### Supporting subsystems
+### Supporting subsystems
 
 - Graphics / scene management
   - Texture loading (TPC, TGA, TXI) :green_square:
