@@ -81,8 +81,8 @@ Legend:
 - Textures (TPC, TGA, TXI) :green_square: :a:
 - Models, animations (MDL, MDX) :green_square: :a:
 - Walkmeshes (WOK, DWK, PWK) :green_square: :a:
-- Lip animations :green_square: :a:
-- Emitters :yellow_square: :a:
+- Lip animations :green_square: :b:
+- Emitters :yellow_square:
 - Danglymeshes :red_square:
 - Advanced
   - Physically based rendering :green_square:
