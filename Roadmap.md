@@ -27,8 +27,8 @@ Legend:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Object loading
-  - Module :yellow_square:
-  - Area :yellow_square:
+  - Modules :yellow_square:
+  - Areas :yellow_square:
   - Creatures :yellow_square:
   - Items :yellow_square:
   - Placeables :yellow_square:
