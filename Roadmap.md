@@ -16,45 +16,45 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
-- 🟩 — implemented
-- 🟨 — partially implemented
-- 🟥 — not implemented
-- 🟦 — questioned
+- :green_square: — implemented
+- :yellow_square: — partially implemented
+- :red_square: — not implemented
+- :blue_square: — not confirmed
 
 #### Game Logic
 
-- Conversations 🟨
-- Combat 🟥
-- Encounters 🟥
-- Item Properties 🟥
-- Feats 🟥
-- Force Powers 🟥
-- Grenades 🟥
-- Traps (mines) 🟥
-- Stealth 🟥
-- Journal 🟥
-- Saved Games 🟥
-- Stores 🟥
-- Workbenches 🟥
-- Lab Stations 🟥
-- Feedback 🟥
-- Map Exploration 🟥
-- Listening 🟥
-- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) 🟨
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) 🟨
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) 🟨
+- Conversations :yellow_square:
+- Combat :red_square:
+- Encounters :red_square:
+- Item Properties :red_square:
+- Feats :red_square:
+- Force Powers :red_square:
+- Grenades :red_square:
+- Traps (mines) :red_square:
+- Stealth :red_square:
+- Journal :red_square:
+- Saved Games :red_square:
+- Stores :red_square:
+- Workbenches :red_square:
+- Lab Stations :red_square:
+- Feedback :red_square:
+- Map Exploration :red_square:
+- Listening :red_square:
+- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 
 #### Mini-games
 
-- Swoop Racing 🟥
-- Man the Turrets 🟥
-- Pazaak 🟥
+- Swoop Racing :red_square:
+- Man the Turrets :red_square:
+- Pazaak :red_square:
 
 #### Graphics
 
-- Danglymeshes 🟥
+- Danglymeshes :red_square:
 
 ### Future
 
-- Multiplayer 🟦
-- Real-Time Combat 🟦
+- Multiplayer :blue_square:
+- Real-Time Combat :blue_square:
