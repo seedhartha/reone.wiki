@@ -55,12 +55,14 @@ Legend:
   - Main menu :yellow_square:
   - Loading screen :red_square:
   - Character creation :red_square:
-  - Character sheet :red_square:
-  - Inventory :red_square:
   - Equipment :red_square:
-  - Map :red_square:
-  - Feedback :red_square:
+  - Inventory :red_square:
+  - Character sheet :red_square:
+  - Abilities :red_square:
+  - Messages/feedback :red_square:
   - Journal :red_square:
+  - Map :red_square:
+  - Options :red_square:
   - Workbench :red_square:
   - Lab station :red_square:
 - Mini-games
