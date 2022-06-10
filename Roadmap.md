@@ -1,3 +1,5 @@
+**Due to ongoing rewrite of the game logic, much of the progress has been lost.**
+
 ## Milestones
 
 ### Release 0.20
@@ -12,6 +14,8 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 #### Gameplay
 
+- Conversations
+- Combat
 - Encounters
 - Item Properties
 - Feats
