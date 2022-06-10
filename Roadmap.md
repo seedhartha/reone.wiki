@@ -28,7 +28,6 @@ Legend:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Module/area loading :yellow_square:
 - Character/creature movement :yellow_square:
-- Conversations :yellow_square:
 - Combat :red_square:
 - Encounters :red_square:
 - Item Properties :red_square:
@@ -49,6 +48,8 @@ Legend:
   - Swoop Racing :red_square:
   - Man the Turrets :red_square:
   - Pazaak :red_square:
+- Multiplayer :blue_square:
+- Real-Time Combat :blue_square:
 
 #### GUI Subsystem
 
@@ -84,9 +85,4 @@ Legend:
 
 #### Resource Management Subsystem
 
--
-
-### Future
-
-- Multiplayer :blue_square:
-- Real-Time Combat :blue_square:
+- 
