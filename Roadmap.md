@@ -19,7 +19,7 @@ Legend:
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
-- :gem: — core function with highest priority
+- :star: — core function with highest priority
 - :grey_question: — to be confirmed
 
 ### Game Logic
