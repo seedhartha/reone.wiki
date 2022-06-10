@@ -74,6 +74,7 @@ Legend:
 - Model loading (MDL, MDX) :green_square:
 - Walkmesh loading (WOK, DWK, PWK) :green_square:
 - Animations :green_square:
+- Lip animations :green_square:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
 - Physically based rendering :green_square:
@@ -85,4 +86,6 @@ Legend:
 
 #### Resource Management Subsystem
 
-- 
+- Indexing game directory :green_square:
+- Loading resources from files and archives (KEY, BIF, ERF, RIM, MOD) :green_square:
+- Loading generic file formats (2DA, GFF) :green_square:
