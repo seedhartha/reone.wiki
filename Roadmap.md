@@ -32,7 +32,7 @@ Legend:
 - Conversations :yellow_square: :a:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :red_square: :a:
-- Area sounds :yellow_square:
+- Area sounds :yellow_square: :b:
 - Party management :red_square: :b:
 - Saving games :red_square: :b:
 - Skills :red_square: :b:
