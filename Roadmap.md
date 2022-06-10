@@ -23,54 +23,61 @@ Legend:
 
 #### Game Logic
 
-- Game objects
-  - Modules
-    - Loading :yellow_square:
-  - Areas
-    - Loading :yellow_square:
-  - Creatures
-    - Loading :yellow_square:
-    - Movement :yellow_square:
-    - Combat :red_square:
-    - Feats :red_square:
-    - Force Powers :red_square:
-    - Grenades :red_square:
-  - Placeables
-    - Loading :yellow_square:
-  - Doors
-    - Loading :yellow_square:
-  - Items
-    - Loading :yellow_square:
-    - Item properties :red_square:
-  - Triggers
-    - Loading :yellow_square:
-    - Traps (mines) :red_square:
-  - Waypoints
-    - Loading :yellow_square:
-  - Sounds
-    - Loading :yellow_square:
-  - Encounters
-    - Loading :yellow_square:
-  - Stores
-    - Loading :yellow_square:
-- Feedback :red_square:
-- Journal :red_square:
-- Saved Games :red_square:
-- Workbenches :red_square:
-- Lab Stations :red_square:
-- Listening :red_square:
-- Stealth :red_square:
-- Map Exploration :red_square:
 - Scripting
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
   - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
   - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
-- Mini-games
-  - Swoop Racing :red_square:
-  - Man the Turrets :red_square:
-  - Pazaak :red_square:
+- Listening :red_square:
+- Stealth :red_square:
+- Map exploration :red_square:
+- Saving games :red_square:
 - Multiplayer :blue_square:
 - Real-time combat :blue_square:
+
+#### Game Objects
+
+- Modules
+  - Loading :yellow_square:
+- Areas
+  - Loading :yellow_square:
+- Creatures
+  - Loading :yellow_square:
+  - Movement :yellow_square:
+  - Combat :red_square:
+  - Feats :red_square:
+  - Force Powers :red_square:
+  - Grenades :red_square:
+- Placeables
+  - Loading :yellow_square:
+- Doors
+  - Loading :yellow_square:
+- Items
+  - Loading :yellow_square:
+  - Item properties :red_square:
+- Triggers
+  - Loading :yellow_square:
+  - Traps (mines) :red_square:
+- Waypoints
+  - Loading :yellow_square:
+- Sounds
+  - Loading :yellow_square:
+- Encounters
+  - Loading :yellow_square:
+- Stores
+  - Loading :yellow_square:
+
+#### GUI Screens
+
+- Feedback :red_square:
+- Journal :red_square:
+- Workbench :red_square:
+- Lab station :red_square:
+
+#### Mini-games
+
+- Swoop racing :red_square:
+- Man the turrets :red_square:
+- Pazaak :red_square:
 
 #### GUI Subsystem
 
