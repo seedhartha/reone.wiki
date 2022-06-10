@@ -23,6 +23,9 @@ Legend:
 
 #### Game Logic
 
+- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Module/area loading :yellow_square:
 - Character/creature movement :yellow_square:
 - Conversations :yellow_square:
@@ -42,9 +45,6 @@ Legend:
 - Feedback :red_square:
 - Map Exploration :red_square:
 - Listening :red_square:
-- [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 - Mini-games
   - Swoop Racing :red_square:
   - Man the Turrets :red_square:
