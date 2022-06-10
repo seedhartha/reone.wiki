@@ -79,23 +79,27 @@ Legend:
 - Man the turrets :red_square:
 - Pazaak :red_square:
 
-### Supporting subsystems
 
-- Graphics / scene management
-  - Texture loading (TPC, TGA, TXI) :green_square:
-  - Model loading (MDL, MDX) :green_square:
-  - Walkmesh loading (WOK, DWK, PWK) :green_square:
-  - Animations :green_square:
-  - Lip animations :green_square:
-  - Emitters :yellow_square:
-  - Danglymeshes :red_square:
+### Graphics / scene management
+
+- Textures (TPC, TGA, TXI) :green_square:
+- Cursors :yellow_square:
+- Models (MDL, MDX) :green_square:
+- Walkmeshes (WOK, DWK, PWK) :green_square:
+- Animations :green_square:
+- Lip animations :green_square:
+- Emitters :yellow_square:
+- Danglymeshes :red_square:
+- Advanced
   - Physically based rendering :green_square:
   - Screen-space reflections :green_square:
   - Order-independent transparency :green_square:
   - Anti-aliasing (FXAA) :green_square:
-  - Cursors :yellow_square:
+
+### Supporting subsystems
+
 - GUI :yellow_square:
-- Scripting (NCS) :green_square:
-- Movies (BIK) :green_square:
-- Audio (WAV, MP3) :green_square:
+- Script execution (NCS) :green_square:
+- Movie playback (BIK) :green_square:
+- Audio playback (WAV, MP3) :green_square:
 - Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
