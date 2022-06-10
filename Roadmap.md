@@ -39,7 +39,7 @@ Legend:
 - Listening patterns :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
-- Game objects (loading, behavior)
+- Game objects (loading, rendering, behavior)
   - Modules :yellow_square: :gem:
   - Areas :yellow_square: :gem:
   - Creatures :yellow_square: :gem:
