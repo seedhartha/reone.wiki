@@ -95,7 +95,7 @@ Legend:
   - Anti-aliasing (FXAA) :green_square:
   - Cursors :yellow_square:
 - GUI :yellow_square:
-- Scripting :green_square:
+- Scripting (NCS) :green_square:
 - Movies (BIK) :green_square:
 - Audio (WAV, MP3) :green_square:
-- Resources (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
+- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
