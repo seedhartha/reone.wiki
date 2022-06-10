@@ -23,28 +23,29 @@ Legend:
 
 #### Game Logic
 
-- Object loading
+- Area loading
+- Game objects
   - Modules :yellow_square:
   - Areas :yellow_square:
   - Creatures :yellow_square:
-  - Items :yellow_square:
+    - Movement :yellow_square:
+    - Combat :red_square:
   - Placeables :yellow_square:
   - Doors :yellow_square:
+  - Items :yellow_square:
+    - Item properties :red_square:
   - Triggers :yellow_square:
+    - Traps (mines) :red_square:
   - Waypoints :yellow_square:
   - Sounds :yellow_square:
-- Character/creature movement :yellow_square:
-- Combat :red_square:
-- Encounters :red_square:
-- Item Properties :red_square:
+  - Encounters :yellow_square:
+  - Stores :yellow_square:
 - Feats :red_square:
 - Force Powers :red_square:
 - Grenades :red_square:
-- Traps (mines) :red_square:
 - Stealth :red_square:
 - Journal :red_square:
 - Saved Games :red_square:
-- Stores :red_square:
 - Workbenches :red_square:
 - Lab Stations :red_square:
 - Feedback :red_square:
