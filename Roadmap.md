@@ -46,19 +46,24 @@ Legend:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 
-#### GUI subsystem
+#### GUI Subsystem
+
+- GUI loading :green_square:
+
+#### Scene Management Subsystem
 
 -
 
-#### Scene management subsystem
+#### Scripting Subsystem
 
--
+- Compiled script loading (NCS) :green_square:
+- Compiled script execution :green_square:
 
-#### Movie subsystem
+#### Movie Subsystem
 
 - Movie playback :green_square:
 
-#### Graphics subsystem
+#### Graphics Subsystem
 
 - Texture loading (TPC, TGA, TXI) :green_square:
 - Model loading (MDL, MDX) :green_square:
@@ -68,7 +73,7 @@ Legend:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
 
-#### Audio subsystem
+#### Audio Subsystem
 
 - Sound playback :green_square:
 - Music playback :green_square:
