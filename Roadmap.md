@@ -92,6 +92,7 @@ Legend:
 - Screen-space reflections :green_square:
 - Order-independent transparency :green_square:
 - Anti-aliasing (FXAA) :green_square:
+- Cursors :yellow_square:
 
 #### Audio Subsystem
 
