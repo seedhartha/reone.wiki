@@ -58,7 +58,8 @@ Legend:
   - Equipment :red_square: :gem:
   - Inventory :red_square: :gem:
   - Character sheet :red_square: :gem:
-  - Abilities :red_square:
+  - Abilities :red_square: :gem:
+  - Level up :red_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
   - Map :red_square:
