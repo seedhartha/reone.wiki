@@ -83,13 +83,13 @@ Legend:
 ### Graphics / scene management
 
 - Textures (TPC, TGA, TXI) :green_square:
-- Cursors :yellow_square:
 - Models (MDL, MDX) :green_square:
 - Walkmeshes (WOK, DWK, PWK) :green_square:
 - Animations :green_square:
 - Lip animations :green_square:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
+- Cursors :yellow_square:
 - Advanced
   - Physically based rendering :green_square:
   - Screen-space reflections :green_square:
