@@ -23,6 +23,33 @@ Legend:
 
 ### Game Logic
 
+- Game objects
+  - Modules
+  - Areas
+  - Creatures
+    - Movement :yellow_square:
+    - Combat :red_square:
+    - Feats :red_square:
+    - Force powers :red_square:
+    - Grenades :red_square:
+  - Placeables
+    - Loading :yellow_square:
+  - Doors
+    - Loading :yellow_square:
+  - Items
+    - Loading :yellow_square:
+    - Properties :red_square:
+  - Triggers
+    - Loading :yellow_square:
+    - Traps (mines) :red_square:
+  - Waypoints
+    - Loading :yellow_square:
+  - Sounds
+    - Loading :yellow_square:
+  - Encounters
+    - Loading :yellow_square:
+  - Stores
+    - Loading :yellow_square:
 - Scripting
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
   - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
@@ -33,38 +60,6 @@ Legend:
 - Map exploration :red_square:
 - Multiplayer :blue_square:
 - Real-time combat :blue_square:
-
-### Game Objects
-
-- Modules
-  - Loading :yellow_square:
-- Areas
-  - Loading :yellow_square:
-- Creatures
-  - Loading :yellow_square:
-  - Movement :yellow_square:
-  - Combat :red_square:
-  - Feats :red_square:
-  - Force powers :red_square:
-  - Grenades :red_square:
-- Placeables
-  - Loading :yellow_square:
-- Doors
-  - Loading :yellow_square:
-- Items
-  - Loading :yellow_square:
-  - Item properties :red_square:
-- Triggers
-  - Loading :yellow_square:
-  - Traps (mines) :red_square:
-- Waypoints
-  - Loading :yellow_square:
-- Sounds
-  - Loading :yellow_square:
-- Encounters
-  - Loading :yellow_square:
-- Stores
-  - Loading :yellow_square:
 
 ### GUI Screens
 
