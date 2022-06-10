@@ -27,10 +27,10 @@ Legend:
   - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
   - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
   - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
+- Saving games :red_square:
 - Listening patterns :red_square:
 - Stealth :red_square:
 - Map exploration :red_square:
-- Saving games :red_square:
 - Multiplayer :blue_square:
 - Real-time combat :blue_square:
 
