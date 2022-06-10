@@ -45,6 +45,10 @@ Legend:
 - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
+- Mini-games
+  - Swoop Racing :red_square:
+  - Man the Turrets :red_square:
+  - Pazaak :red_square:
 
 #### GUI Subsystem
 
@@ -78,11 +82,9 @@ Legend:
 - Sound playback :green_square:
 - Music playback :green_square:
 
-#### Mini-games
+#### Resource Management Subsystem
 
-- Swoop Racing :red_square:
-- Man the Turrets :red_square:
-- Pazaak :red_square:
+-
 
 ### Future
 
