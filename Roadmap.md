@@ -47,7 +47,7 @@ Legend:
   - Sounds :yellow_square:
   - Encounters :yellow_square:
   - Stores :yellow_square:
-- GUI Screens
+- GUI screens
   - Main menu :yellow_square:
   - Loading screen :red_square:
   - Character creation :red_square:
