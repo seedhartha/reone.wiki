@@ -33,7 +33,7 @@ Legend:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
 - Conversations :yellow_square: :a:
 - Combat :red_square: :b:
-- Saving games :red_square: :b:
+- Saving games :red_square: :a:
 - Feats :red_square:
 - Force powers :red_square:
 - Grenades :red_square:
@@ -47,10 +47,10 @@ Legend:
   - Creatures :yellow_square: :a:
   - Placeables :yellow_square: :a:
   - Doors :yellow_square: :a:
-  - Items :yellow_square: :b:
-  - Triggers :yellow_square: :b:
-  - Waypoints :yellow_square: :b:
-  - Sounds :yellow_square:
+  - Items :yellow_square: :a:
+  - Triggers :yellow_square: :a:
+  - Waypoints :yellow_square: :a:
+  - Sounds :yellow_square: :b:
   - Encounters :yellow_square:
   - Stores :yellow_square:
 - GUI screens
