@@ -62,10 +62,9 @@ Legend:
   - Options :red_square:
   - Workbench :red_square:
   - Lab station :red_square:
-- Scripting
-  - [Script Routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
-  - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
-  - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square: :gem:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
+- [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - Mini-games
   - Swoop racing :red_square:
   - Man the turrets :red_square:
