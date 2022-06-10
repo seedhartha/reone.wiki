@@ -46,15 +46,31 @@ Legend:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :yellow_square:
 
+#### GUI
+
+-
+
+#### Scene Management
+
+-
+
+#### Graphics
+
+- Model loading
+- Physically based rendering :green_square:
+- Screen-space reflections :green_square:
+- Emitters :yellow_square:
+- Danglymeshes :red_square:
+
+#### Audio
+
+-
+
 #### Mini-games
 
 - Swoop Racing :red_square:
 - Man the Turrets :red_square:
 - Pazaak :red_square:
-
-#### Graphics
-
-- Danglymeshes :red_square:
 
 ### Future
 
