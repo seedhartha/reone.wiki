@@ -42,7 +42,7 @@ _Services_ are encapsulated pieces of logic. We inject them into each other and 
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/main-game-loop.jpg)
 
-`Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. All game objects and GUI classes also implement this pattern.
+`Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. `Game` delegates input handling, updates and rendering to various controllers, game objects and GUI classes.
 
 ## Game Objects
 
