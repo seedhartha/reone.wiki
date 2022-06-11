@@ -82,7 +82,7 @@ Legend:
 - Danglymeshes :red_square:
 - Advanced
   - Physically based rendering :green_square:
-  - Cascade shadow maps :green_square:
+  - Cascaded shadow maps :green_square:
   - Screen-space ambient occlusion :green_square:
   - Screen-space reflections :green_square:
   - Order-independent transparency :green_square:
