@@ -28,7 +28,7 @@ Source code is organized into modules, each module being on a different abstract
 Legend:
 
 - &#9670; – composition relation
-- &#9826; – aggregation relation
+- &#9671; – aggregation relation
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
