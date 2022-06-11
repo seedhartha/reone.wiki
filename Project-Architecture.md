@@ -27,8 +27,8 @@ Source code is organized into modules, each module being on a different abstract
 
 Legend:
 
-- &#9670; – composition relation
-- &#9671; – aggregation relation
+- &#9670; – parent owns the child, aka composition relation
+- &#9671; – parent has a reference to the child, aka aggregation relation
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
