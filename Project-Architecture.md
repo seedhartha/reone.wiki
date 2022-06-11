@@ -1,6 +1,6 @@
 ## Legend
 
-Class diagrams:
+### Class diagrams
 
 - &#9670; – object owns another object, aka composition relation
 - &#9671; – object has a reference to another object, aka aggregation relation
