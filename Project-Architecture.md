@@ -2,12 +2,12 @@
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
-Source code is organized into modules, each module being on a different abstraction level. Higher-level modules must only depend on their lower-level counterparts. Circular dependencies must be avoided.
+Source code is organized into modules, each module being on a different abstraction layer. More abstract modules must only depend on their less abstract counterparts. Circular dependencies must be avoided.
 
 ### Executables
 
 - _reone_ is the engine
-- _reone-tools_ is the unified [tools](https://github.com/seedhartha/reone/wiki/Tooling) executable
+- _reone-tools_ is used to run [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 - _reone-launcher_ is used to configure and launch the engine
 
 ### Libraries
