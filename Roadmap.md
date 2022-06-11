@@ -27,6 +27,7 @@ Legend:
 
 - Module loading/rendering :yellow_square: :a:
 - Character/creature movement :yellow_square: :a:
+- Pathfinding :yellow_square: :a:
 - Items :yellow_square: :a:
 - Triggers :yellow_square: :a:
 - Conversations :yellow_square: :a:
@@ -74,6 +75,7 @@ Legend:
 - Textures (TPC, TGA, TXI) :green_square: :a:
 - Models, animations (MDL, MDX) :green_square: :a:
 - Walkmeshes (WOK, DWK, PWK) :green_square: :a:
+- Collision detection :green_square: :a:
 - Lip animations :green_square: :b:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
