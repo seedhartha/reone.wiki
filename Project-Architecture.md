@@ -76,7 +76,7 @@ Scripts access game logic via engine routines, which are registered per game in 
 
 Smart pointers, aka RAII, are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
 
-### Object Ownership
+### Object Lifetime
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
