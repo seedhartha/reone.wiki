@@ -40,7 +40,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ## Game Objects
 
-Game objects are finite-state machines. Every frame, they execute object-specific game logic and react to outside events. A game object is responsible for constructing and managing its model and walkmesh scene nodes.
+Game objects are finite-state machines. Every frame, they execute object-specific game logic and react to outside events. A game object is responsible for initializing and updating its model and walkmesh scene nodes.
 
 ## Scene Management
 
