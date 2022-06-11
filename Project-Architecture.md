@@ -25,11 +25,6 @@ Source code is organized into modules, each module being on a different abstract
 
 ## Object Ownership
 
-Legend:
-
-- &#9670; – parent owns the child, aka composition relation
-- &#9671; – parent has a reference to the child, aka aggregation relation
-
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
 ## Main Game Loop
@@ -58,11 +53,6 @@ Scripts access game logic via engine routines, which are registered per game in 
 
 ## Dependency Injection
 
-Legend:
-
-- &#9670; – parent owns the child, aka composition relation
-- &#9671; – parent has a reference to the child, aka aggregation relation
-
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
 
 _Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
@@ -86,3 +76,10 @@ _*util.(h|cpp)_ files contain utility functions.
 File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
+
+## Legend
+
+Class diagram:
+
+- &#9670; – class owns another class, aka composition relation
+- &#9671; – class has a reference to another class, aka aggregation relation
