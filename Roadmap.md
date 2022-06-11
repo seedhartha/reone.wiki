@@ -27,6 +27,7 @@ Legend:
 
 - Module loading/rendering :yellow_square: :a:
 - Character/creature movement :yellow_square: :a:
+- Object selection :yellow_square: :a:
 - Pathfinding :yellow_square: :a:
 - Items :yellow_square: :a:
 - Triggers :yellow_square: :a:
