@@ -74,7 +74,7 @@ Scripts access game logic via engine routines, which are registered per game in 
 
 ## Memory Model
 
-Smart pointers, aka RAII, are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
+Smart pointers, aka RAII, are preferable to raw pointers, aka `new`/`delete`. Pre-allocation is preferable to allocating memory every frame.
 
 ### Object Lifetime
 
