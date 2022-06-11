@@ -1,9 +1,13 @@
 ## Legend
 
-### Class diagrams
+### Class Diagrams
 
 - &#9670; – object owns another object, aka composition relation
 - &#9671; – object has a reference to another object, aka aggregation relation
+
+### Sequence Diagrams
+
+- &#9679; – process start
 
 ## Modules
 
@@ -63,6 +67,8 @@ NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
 
 ## Resource Management
+
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/resources.jpg)
 
 `ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
 
