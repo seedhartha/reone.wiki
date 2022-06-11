@@ -48,13 +48,13 @@ Legend:
 - Map exploration :red_square:
 - Listening patterns :red_square:
 - GUI screens
-  - Main menu :yellow_square:
+  - Main menu :yellow_square: :a:
   - Loading screen :red_square:
-  - Character creation :red_square:
-  - Equipment :red_square:
-  - Inventory :red_square:
-  - Character sheet :red_square:
-  - Abilities :red_square:
+  - Character creation :red_square: :b:
+  - Equipment :red_square: :a:
+  - Inventory :red_square: :b:
+  - Character sheet :red_square: :b:
+  - Abilities :red_square: :b:
   - Level up :red_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
