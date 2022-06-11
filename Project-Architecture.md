@@ -38,13 +38,13 @@ Source code is organized into modules, each module being on a different abstract
 
 Game objects are finite-state machines. Every frame, they execute object-specific game logic and react to outside events. A game object is responsible for initializing and updating its model and walkmesh scene nodes.
 
+## Scene Graph
+
+Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
+
 ## Object Ownership
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
-
-## Scene Management
-
-Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
 
 ## Scripting
 
