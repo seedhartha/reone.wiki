@@ -1,3 +1,10 @@
+## Legend
+
+Class diagrams:
+
+- &#9670; – class owns another class, aka composition relation
+- &#9671; – class has a reference to another class, aka aggregation relation
+
 ## Modules
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
@@ -76,10 +83,3 @@ _*util.(h|cpp)_ files contain utility functions.
 File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
-
-## Legend
-
-Class diagram:
-
-- &#9670; – class owns another class, aka composition relation
-- &#9671; – class has a reference to another class, aka aggregation relation
