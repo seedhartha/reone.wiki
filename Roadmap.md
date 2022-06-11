@@ -50,9 +50,8 @@ Legend:
 - Listening patterns :red_square:
 - GUI screens
   - Main menu :yellow_square: :a:
-  - Loading screen :red_square:
-  - Character creation :red_square: :b:
   - Equipment :red_square: :a:
+  - Character creation :red_square: :b:
   - Inventory :red_square: :b:
   - Character sheet :red_square: :b:
   - Abilities :red_square: :b:
@@ -63,6 +62,7 @@ Legend:
   - Options :red_square:
   - Workbench :red_square:
   - Lab station :red_square:
+  - Loading screen :red_square:
 - Mini-games
   - Swoop racing :red_square:
   - Man the turrets :red_square:
