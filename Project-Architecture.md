@@ -56,10 +56,6 @@ Game objects are finite-state machines. Every frame, they execute object-specifi
 
 Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, i.e. meshes, lights and emitters, are extracted from root scene nodes, culled, sorted and rendered by the `SceneGraph`.
 
-## Object Ownership
-
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
-
 ## Scripting
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/scripting.jpg)
@@ -75,6 +71,10 @@ Scripts access game logic via engine routines, which are registered per game in 
 `ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
 
 `Resources` does not cache. Caching is done by higher-level services, e.g. `TwoDas` and `Gffs`.
+
+## Object Ownership
+
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
 ## Memory Model
 
