@@ -12,7 +12,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ### Libraries
 
-- _toolslib_ contains tools implementation and supporting code
+- _toolslib_ contains tools implementations and supporting code
 - _game_ contains the game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
@@ -25,13 +25,12 @@ Source code is organized into modules, each module being on a different abstract
 
 ## Object Ownership
 
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
+Legend:
 
-- `Game` owns all `Object` and `GUI` objects
-- `SceneGraph` owns all `SceneNode` objects
-- `GUI` owns all `Control` objects
-- `Object`, `SceneNode` and `Control` are tree-like structures
-- `Object` and `GUI` use `SceneGraph` to construct `SceneNode` objects
+- &#9670; – composition relation
+- &#9826; – aggregation relation
+
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/objects.jpg)
 
 ## Main Game Loop
 
