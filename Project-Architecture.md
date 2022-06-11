@@ -7,7 +7,7 @@
 
 ### Sequence Diagrams
 
-1. &#11044; – start of process
+1. &#11044; – start here
 
 ## Modules
 
