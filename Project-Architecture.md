@@ -30,6 +30,14 @@ Source code is organized into modules, each module being on a different abstract
 - _resource_ contains the resource management subsystem
 - _common_ contains common utility classes and functions
 
+## Dependency Injection
+
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
+
+_Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
+
+`Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
+
 ## Main Game Loop
 
 `Game` class is a facade for the game logic. It contains the main game loop, which implements "handle input, update, render" pattern. All game objects and GUI classes also implement this pattern.
@@ -57,14 +65,6 @@ Scripts access game logic via engine routines, which are registered per game in 
 `ResourceLayout` populates `Resources` by `IResourceProvider` objects. `Resources` scans `IResourceProvider` objects by ResRef and resource type, and returns raw data.
 
 `Resources` does not cache. Caching is done by higher-level services, e.g. `TwoDas` and `Gffs`.
-
-## Dependency Injection
-
-![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
-
-_Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
-
-`Services` class, together with `*Module` classes (one per engine module), build and teardown the dependency graph. References to services are then packaged into `ServicesView` and `*Services` structs.
 
 ## Memory Model
 
