@@ -58,6 +58,11 @@ Scripts access game logic via engine routines, which are registered per game in 
 
 ## Dependency Injection
 
+Legend:
+
+- &#9670; – parent owns the child, aka composition relation
+- &#9671; – parent has a reference to the child, aka aggregation relation
+
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/di.jpg)
 
 _Services_ are encapsulated pieces of logic. We inject them into each other and into entities via constructors and setter methods.
