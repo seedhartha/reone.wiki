@@ -51,14 +51,14 @@ Use C++-style comments for code folding and implementation notes.
 ```cpp
 // Test methods
 
-void testSquare() {
-    // Arrange
+void should_square_a_number() {
+    // given
     int x = 2;
 
-    // Act
+    // when
     int xx = square(x);
 
-    // Assert
+    // then
     assert(x == 4);
 }
 
