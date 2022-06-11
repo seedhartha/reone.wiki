@@ -2,12 +2,12 @@
 
 ### Class Diagrams
 
-- &#9670; – object owns another object, aka composition relation
-- &#9671; – object has a reference to another object, aka aggregation relation
+&#9670; – object owns another object, aka composition relation
+&#9671; – object has a reference to another object, aka aggregation relation
 
 ### Sequence Diagrams
 
-- &#9679; – process start
+&#9679; – process start
 
 ## Modules
 
