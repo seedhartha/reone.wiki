@@ -2,8 +2,8 @@
 
 Class diagrams:
 
-- &#9670; – class owns another class, aka composition relation
-- &#9671; – class has a reference to another class, aka aggregation relation
+- &#9670; – object owns another object, aka composition relation
+- &#9671; – object has a reference to another object, aka aggregation relation
 
 ## Modules
 
