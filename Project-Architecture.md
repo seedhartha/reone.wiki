@@ -62,6 +62,8 @@ Game objects populate scene graph by root scene nodes. Every frame, leaf nodes, 
 
 ## Scripting
 
+![](https://github.com/seedhartha/reone/raw/master/doc/diagram/scripting.jpg)
+
 NCS scripts are loaded by `NcsReader` into `ScriptProgram` and are executed by `ScriptExecution`.
 
 Scripts access game logic via engine routines, which are registered per game in the `Routines` class. These routines mirror functions found in _nwscript.nss_ files.
