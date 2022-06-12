@@ -27,10 +27,7 @@ Legend:
 
 - Basic module loading/rendering :green_square: :a:
 - Basic character movement :green_square: :a:
-- Object targeting :green_square: :a:
-  - Height adjustment :red_square:
-  - Title/health bars :red_square:
-  - Target actions :red_square:
+- Object targeting :yellow_square: :a:
 - Pathfinding :yellow_square: :a:
 - Items :yellow_square: :a:
 - Triggers :yellow_square: :a:
