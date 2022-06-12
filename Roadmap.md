@@ -37,6 +37,7 @@ Legend:
 - Area sounds :yellow_square: :b:
 - Party management :red_square: :b:
 - Saving games :red_square: :b:
+- Perception :red_square: :b:
 - Skills :red_square: :b:
 - Feats :red_square: :b:
 - Force powers :red_square: :b:
