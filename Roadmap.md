@@ -44,8 +44,8 @@ Legend:
 - Force powers :red_square: :b:
 - Combat :red_square: :b:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
+- Grenades :red_square: :b:
 - Encounters :yellow_square:
-- Grenades :red_square:
 - Traps (mines) :red_square:
 - Stores :yellow_square:
 - Stealth :red_square:
