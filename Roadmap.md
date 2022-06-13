@@ -75,13 +75,13 @@ Legend:
 
 ### Graphics / Scene Management
 
-- Textures (TPC, TGA, TXI) :green_square: :a:
-- Models, animations (MDL, MDX) :green_square: :a:
-- Walkmeshes (WOK, DWK, PWK) :green_square: :a:
-- Collision detection :green_square: :a:
-- 3D picking :green_square: :a:
-- Emitters :yellow_square: :a:
-- Lip animations :green_square: :a:
+- Textures (TPC, TGA, TXI) :green_square:
+- Models, animations (MDL, MDX) :green_square:
+- Walkmeshes (WOK, DWK, PWK) :green_square:
+- Collision detection :green_square:
+- 3D picking :green_square:
+- Emitters :yellow_square:
+- Lip animations :green_square:
 - Danglymeshes :red_square:
 - Grass :green_square:
 - Fog :green_square:
@@ -95,8 +95,8 @@ Legend:
 
 ### Supporting Subsystems
 
-- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square: :a:
-- Audio playback (WAV, MP3) :green_square: :a:
-- Script execution (NCS) :green_square: :a:
-- GUI controls :yellow_square: :a:
+- Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
+- Audio playback (WAV, MP3) :green_square:
+- Script execution (NCS) :green_square:
+- GUI controls :yellow_square:
 - Movie playback (BIK) :green_square:
