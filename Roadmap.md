@@ -81,7 +81,7 @@ Legend:
 - Collision detection :green_square: :a:
 - 3D picking :green_square: :a:
 - Emitters :yellow_square: :a:
-- Lip animations :green_square: :b:
+- Lip animations :green_square: :a:
 - Danglymeshes :red_square:
 - Grass :green_square:
 - Fog :green_square:
