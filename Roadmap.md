@@ -54,11 +54,11 @@ Legend:
 - GUI screens
   - Main menu :yellow_square: :a:
   - Equipment :red_square: :a:
+  - Inventory :red_square: :a:
+  - Character sheet :red_square: :a:
+  - Abilities :red_square: :a:
   - Character creation :red_square: :b:
-  - Inventory :red_square: :b:
-  - Character sheet :red_square: :b:
-  - Abilities :red_square: :b:
-  - Level up :red_square:
+  - Level up :red_square: :b:
   - Messages/feedback :red_square:
   - Journal :red_square:
   - Map :red_square:
