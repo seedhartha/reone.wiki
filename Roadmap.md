@@ -83,7 +83,7 @@ Legend:
 - Emitters :yellow_square: :b:
 - Danglymeshes :red_square:
 - Grass :green_square:
-- Fog :yellow_square:
+- Fog :green_square:
 - Advanced
   - Physically based rendering :green_square:
   - Cascaded shadow maps :green_square:
