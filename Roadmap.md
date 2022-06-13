@@ -29,6 +29,7 @@ Legend:
 - Basic character movement :green_square: :a:
 - Object targeting :yellow_square: :a:
 - Pathfinding :yellow_square: :a:
+- Cursors :green_square: :a:
 - Items :yellow_square: :a:
 - Triggers :yellow_square: :a:
 - Conversations :yellow_square: :a:
@@ -88,7 +89,6 @@ Legend:
   - Screen-space reflections :green_square:
   - Order-independent transparency :green_square:
   - Anti-aliasing (FXAA) :green_square:
-- Cursors :yellow_square:
 
 ### Supporting Subsystems
 
