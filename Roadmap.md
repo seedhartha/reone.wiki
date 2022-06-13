@@ -79,8 +79,8 @@ Legend:
 - Models, animations (MDL, MDX) :green_square: :a:
 - Walkmeshes (WOK, DWK, PWK) :green_square: :a:
 - Collision detection :green_square: :a:
-- Lip animations :green_square: :b:
-- Emitters :yellow_square: :b:
+- Emitters :yellow_square: :a:
+- Lip animations :green_square: :a:
 - Danglymeshes :red_square:
 - Grass :green_square:
 - Fog :green_square:
