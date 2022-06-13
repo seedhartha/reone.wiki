@@ -98,5 +98,5 @@ Legend:
 - Resource management (KEY, BIF, ERF, RIM, MOD, 2DA, GFF) :green_square:
 - Audio playback (WAV, MP3) :green_square:
 - Script execution (NCS) :green_square:
-- GUI controls :yellow_square:
 - Movie playback (BIK) :green_square:
+- GUI controls :yellow_square:
