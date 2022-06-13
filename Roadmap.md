@@ -82,7 +82,7 @@ Legend:
 - Lip animations :green_square: :b:
 - Emitters :yellow_square:
 - Danglymeshes :red_square:
-- Grass :yellow_square:
+- Grass :green_square:
 - Fog :yellow_square:
 - Advanced
   - Physically based rendering :green_square:
