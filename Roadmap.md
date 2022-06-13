@@ -78,13 +78,13 @@ Legend:
 - Textures (TPC, TGA, TXI) :green_square:
 - Models, animations (MDL, MDX) :green_square:
 - Walkmeshes (WOK, DWK, PWK) :green_square:
+- Lip animations :green_square:
 - Collision detection :green_square:
 - 3D picking :green_square:
-- Emitters :yellow_square:
-- Lip animations :green_square:
-- Danglymeshes :red_square:
 - Grass :green_square:
 - Fog :green_square:
+- Emitters :yellow_square:
+- Danglymeshes :red_square:
 - Advanced
   - Physically based rendering :green_square:
   - Cascaded shadow maps :green_square:
