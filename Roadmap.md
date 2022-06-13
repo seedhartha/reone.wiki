@@ -80,7 +80,7 @@ Legend:
 - Walkmeshes (WOK, DWK, PWK) :green_square: :a:
 - Collision detection :green_square: :a:
 - Lip animations :green_square: :b:
-- Emitters :yellow_square:
+- Emitters :yellow_square: :b:
 - Danglymeshes :red_square:
 - Grass :green_square:
 - Fog :yellow_square:
