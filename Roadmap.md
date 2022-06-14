@@ -16,8 +16,6 @@ Goal is to make KotOR and TSL completable with identical or better experience co
 
 Legend:
 
-- :a: — core feature, highest priority
-- :b: — major feature, high priority
 - :green_square: — implemented
 - :yellow_square: — partially implemented
 - :red_square: — not implemented
@@ -25,26 +23,26 @@ Legend:
 
 ### Game Logic
 
-- Basic module loading/rendering :green_square: :a:
-- Basic character movement :green_square: :a:
-- Object targeting :green_square: :a:
-- Pathfinding :green_square: :a:
-- Cursors :green_square: :a:
-- Items :yellow_square: :a:
-- Triggers :yellow_square: :a:
-- Conversations :yellow_square: :a:
-- [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square: :a:
-- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square: :a:
-- Area sounds :yellow_square: :b:
-- Party management :red_square: :b:
-- Saving games :red_square: :b:
-- Perception :red_square: :b:
-- Skills :red_square: :b:
-- Feats :red_square: :b:
-- Force powers :red_square: :b:
-- Combat :red_square: :b:
-- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square: :b:
-- Grenades :red_square: :b:
+- Basic module loading/rendering :green_square:
+- Basic character movement :green_square:
+- Object targeting :green_square:
+- Pathfinding :green_square:
+- Cursors :green_square:
+- Items :yellow_square:
+- Triggers :yellow_square:
+- Conversations :yellow_square:
+- [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
+- [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
+- Area sounds :yellow_square:
+- Party management :red_square:
+- Saving games :red_square:
+- Perception :red_square:
+- Skills :red_square:
+- Feats :red_square:
+- Force powers :red_square:
+- Combat :red_square:
+- [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square:
+- Grenades :red_square:
 - Traps (mines) :red_square:
 - Encounters :yellow_square:
 - Stores :yellow_square:
@@ -52,13 +50,13 @@ Legend:
 - Map exploration :red_square:
 - Listening patterns :red_square:
 - GUI screens
-  - Main menu :yellow_square: :a:
-  - Equipment :red_square: :a:
-  - Inventory :red_square: :a:
-  - Character sheet :red_square: :a:
-  - Abilities :red_square: :a:
-  - Character creation :red_square: :b:
-  - Level up :red_square: :b:
+  - Main menu :yellow_square:
+  - Equipment :red_square:
+  - Inventory :red_square:
+  - Character sheet :red_square:
+  - Abilities :red_square:
+  - Character creation :red_square:
+  - Level up :red_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
   - Map :red_square:
