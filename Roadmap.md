@@ -34,6 +34,7 @@ Legend:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - Area sounds :yellow_square:
+- Containers :red_square:
 - Party management :red_square:
 - Saving games :red_square:
 - Perception :red_square:
@@ -51,7 +52,6 @@ Legend:
 - Listening patterns :red_square:
 - GUI screens
   - Main menu :yellow_square:
-  - Container :red_square:
   - Equipment :red_square:
   - Inventory :red_square:
   - Character sheet :red_square:
