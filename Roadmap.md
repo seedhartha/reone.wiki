@@ -51,6 +51,7 @@ Legend:
 - Listening patterns :red_square:
 - GUI screens
   - Main menu :yellow_square:
+  - Container :red_square:
   - Equipment :red_square:
   - Inventory :red_square:
   - Character sheet :red_square:
