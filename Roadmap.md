@@ -28,7 +28,7 @@ Legend:
 - Object targeting :green_square:
 - Pathfinding :green_square:
 - Cursors :green_square:
-- Items :yellow_square:
+- Items :green_square:
 - Triggers :yellow_square:
 - Conversations :yellow_square:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
