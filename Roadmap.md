@@ -34,7 +34,7 @@ Legend:
 - Stunt animations :red_square:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
-- Area sounds :yellow_square:
+- Area sounds :red_square:
 - Containers :red_square:
 - Party management :red_square:
 - Saving games :red_square:
