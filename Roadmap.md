@@ -31,6 +31,7 @@ Legend:
 - Items :yellow_square:
 - Triggers :yellow_square:
 - Conversations :yellow_square:
+- Stunt animations :red_square:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
 - Area sounds :yellow_square:
