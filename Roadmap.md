@@ -29,7 +29,7 @@ Legend:
 - Pathfinding :green_square:
 - Cursors :green_square:
 - Items :green_square:
-- Triggers :yellow_square:
+- Triggers :green_square:
 - Conversations :yellow_square:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
