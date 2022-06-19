@@ -67,6 +67,7 @@ From source:
 1. Install CMake
 1. Install Xcode Command Line Tools and Homebrew
 1. Install dependencies: `brew install boost bjam sdl2 glew openal-soft mad ffmpeg wxwidgets gcc`
+1. In case of OpenAL not being found, run: `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/Cellar/openal-soft/YOUR_OPENAL_VERSION/lib/pkgconfig`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ## CMake Options
