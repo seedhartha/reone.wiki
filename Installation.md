@@ -67,8 +67,12 @@ From source:
 1. Install Homebrew
 1. Install CMake
 1. Install dependencies: `brew install boost sdl2 glew openal-soft mad ffmpeg wxwidgets`
-1. In case of OpenAL not being found, run: `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/Cellar/openal-soft/YOUR_OPENAL_VERSION/lib/pkgconfig`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+1. In case of OpenAL not being found, run: `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/Cellar/openal-soft/YOUR_OPENAL_VERSION/lib/pkgconfig`
+1. In case of linking errors, run:
+  1. `export LDFLAGS="$LDFLAGS -L/usr/local/Cellar/sdl2/YOUR_SDL2_VERSION/lib"`
+  1. `export LDFLAGS="$LDFLAGS -L/usr/local/Cellar/openal-soft/YOUR_OPENAL_VERSION/lib"`
+  1. `export LDFLAGS="$LDFLAGS -L/usr/local/Cellar/ffmpeg/YOUR_FFMPEG_VERSION/lib"`
 
 ## CMake Options
 
