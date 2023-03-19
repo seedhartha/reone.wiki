@@ -47,10 +47,11 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 
 ### Log Levels
 
-- 0 - Error
-- 1 - Warning
-- 2 - Info
-- 3 - Debug
+- 0 - None
+- 1 - Error
+- 2 - Warning
+- 3 - Info
+- 4 - Debug
 
 ### Log Channels
 
