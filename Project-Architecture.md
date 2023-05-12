@@ -15,15 +15,15 @@
 
 Source code is organized into modules, each module being on a different abstraction layer. More abstract modules must only depend on their less abstract counterparts. Circular dependencies must be avoided.
 
-### Executables
+### Applications
 
-- _reone_ is the engine
-- _reone-tools_ is used to run [tools](https://github.com/seedhartha/reone/wiki/Tooling)
-- _reone-launcher_ is used to configure and launch the engine
+- _engine_
+- _launcher_ configures and launches the engine
+- _tools_ launches [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
 ### Libraries
 
-- _toolslib_ contains tools implementations and supporting code
+- _tools_ contains tools implementations and supporting code
 - _game_ contains the game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
@@ -32,7 +32,7 @@ Source code is organized into modules, each module being on a different abstract
 - _graphics_ contains the graphics subsystem
 - _audio_ contains the audio subsystem
 - _resource_ contains the resource management subsystem
-- _common_ contains common utility classes and functions
+- _system_ contains common utility classes and functions
 
 ## Dependency Injection
 
