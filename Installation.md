@@ -78,8 +78,8 @@ From source:
 
 |Name|Description|Default Value|
 |-|-|-|
-|BUILD_TOOLS|Build tools executable|OFF
-|BUILD_LAUNCHER|Build launcher executable|OFF
-|BUILD_TESTS|Build tests|OFF
+|BUILD_TOOLS|Build tools executable|ON
+|BUILD_LAUNCHER|Build launcher executable|ON
+|BUILD_TESTS|Build tests|ON
 |ENABLE_VIDEO|Enable video playback|ON
 |ENABLE_ASAN|Enable address sanitizer (MSVC)|OFF|
