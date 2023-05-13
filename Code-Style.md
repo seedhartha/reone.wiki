@@ -4,8 +4,6 @@ Add a copyright notice to the beginning of each file.
 
 In header files, use `#pragma once` instead of include guards.
 
-In header files, prefer forward declarations to includes.
-
 Do `using namespace` in source files, never in header files.
 
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
@@ -14,7 +12,7 @@ Use references instead of pointers when object ownership is unchanged, and objec
 
 Use raw pointers when object ownership is unchanged, and object is nullable.
 
-Use smart pointers when object ownsership is changed.
+Use smart pointers when object ownership is changed.
 
 ## Naming
 
