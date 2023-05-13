@@ -1,13 +1,13 @@
-reone-tools contains multiple tools to extract, convert and create game resources. We also provide Python scripts to automate resource extraction and processing.
+toolkit application contains multiple tools to extract, convert and create game resources. We also provide Python scripts to automate resource extraction and processing.
 
 ## Usage
 
-### reone-tools
+### toolkit
 
-1. Add reone-tools directory to the system path
-    1. PowerShell: `$env:PATH+="TOOLS_DIR"`
-    1. Unix shell: `export PATH=$PATH:TOOLS_DIR`
-1. `reone-tools [arguments]`
+1. Add toolkit directory to the system path
+    1. PowerShell: `$env:PATH+="TOOLKIT_DIR"`
+    1. Unix shell: `export PATH=$PATH:TOOLKIT_DIR`
+1. `toolkit [arguments]`
 
 |Arguments|Description|
 |-|-|
