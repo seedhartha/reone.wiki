@@ -19,7 +19,7 @@ Source code is organized into modules, each module being on a different abstract
 
 - _engine_
 - _launcher_ configures and launches the engine
-- _tools_ launches [tools](https://github.com/seedhartha/reone/wiki/Tooling)
+- _toolkit_ launches [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
 ### Libraries
 
