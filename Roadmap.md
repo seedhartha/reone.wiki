@@ -24,21 +24,21 @@ Legend:
 - Object targeting :green_square:
 - Pathfinding :green_square:
 - Cursors :green_square:
-- Items :green_square:
-- Triggers :green_square:
+- Items :yellow_square:
+- Triggers :yellow_square:
 - Conversations :yellow_square:
 - [Script routines](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Script-Routines) :yellow_square:
 - [Actions](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Actions) :yellow_square:
-- Stunt animations :red_square:
-- Area sounds :red_square:
-- Containers :red_square:
-- Party management :red_square:
-- Saving games :red_square:
-- Perception :red_square:
-- Skills :red_square:
-- Feats :red_square:
+- Stunt animations :green_square:
+- Area sounds :yellow_square:
+- Containers :yellow_square:
+- Party management :yellow_square:
+- Saving games :yellow_square:
+- Perception :yellow_square:
+- Skills :yellow_square:
+- Feats :yellow_square:
 - Force powers :red_square:
-- Combat :red_square:
+- Combat :yellow_square:
 - [Effects](https://github.com/seedhartha/reone/wiki/Roadmap-%E2%80%94-Effects) :red_square:
 - Grenades :red_square:
 - Traps (mines) :red_square:
@@ -49,15 +49,15 @@ Legend:
 - Listening patterns :red_square:
 - GUI screens
   - Main menu :yellow_square:
-  - Equipment :red_square:
-  - Inventory :red_square:
-  - Character sheet :red_square:
-  - Abilities :red_square:
-  - Character creation :red_square:
-  - Level up :red_square:
+  - Equipment :yellow_square:
+  - Inventory :yellow_square:
+  - Character sheet :yellow_square:
+  - Abilities :yellow_square:
+  - Character creation :yellow_square:
+  - Level up :yellow_square:
   - Messages/feedback :red_square:
   - Journal :red_square:
-  - Map :red_square:
+  - Map :yellow_square:
   - Options :red_square:
   - Workbench :red_square:
   - Lab station :red_square:
