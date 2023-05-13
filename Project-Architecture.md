@@ -17,7 +17,7 @@ Source code is organized into modules, each module being on a different abstract
 
 ### Applications
 
-- _engine_
+- _reone_ is the engine
 - _launcher_ configures and launches the engine
 - _toolkit_ launches [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
