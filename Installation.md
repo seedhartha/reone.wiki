@@ -20,7 +20,8 @@ Dependencies:
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
 * [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher only)
-* [TinyXML-2](https://github.com/leethomason/tinyxml2) (tools only)
+* [TinyXML-2](https://github.com/leethomason/tinyxml2) (toolkit only)
+* [gMock](https://github.com/google/googletest) (tests only)
 
 **Note**: RelWithDebInfo configuration is **much** faster than Debug, regardless of OS.
 
@@ -29,7 +30,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets --triplet x64-windows`
+1. Install dependencies: `./vcpkg install boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest--triplet x64-windows`
 1. Generate project files: `cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
@@ -38,7 +39,7 @@ Dependencies:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-gtk3-dev`
+1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-gtk3-dev libgmock-dev`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### Fedora
