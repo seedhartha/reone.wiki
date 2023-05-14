@@ -46,7 +46,7 @@ Dependencies:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel libatomic`
+1. Install dependencies: `sudo dnf install boost-devel SDL2-devel glew-devel openal-soft-devel libmad-devel ffmpeg-devel wxGTK3-devel libatomic gmock-devel`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### openSUSE
@@ -57,7 +57,7 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
 **Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
@@ -67,7 +67,7 @@ From source:
 1. Install Xcode Command Line Tools
 1. Install Homebrew
 1. Install CMake
-1. Install dependencies: `brew install boost sdl2 glew openal-soft mad ffmpeg wxwidgets`
+1. Install dependencies: `brew install boost sdl2 glew openal-soft mad ffmpeg wxwidgets googletest`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 1. In case of OpenAL not being found, run: `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/Cellar/openal-soft/YOUR_OPENAL_VERSION/lib/pkgconfig`
 1. In case of linking errors, add libraries to library search path
