@@ -19,7 +19,7 @@ Dependencies:
 * [OpenAL](https://github.com/kcat/openal-soft)
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
-* [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher only)
+* [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher and toolkit)
 * [TinyXML-2](https://github.com/leethomason/tinyxml2) (toolkit only)
 * [gMock](https://github.com/google/googletest) (tests only)
 
@@ -39,7 +39,7 @@ Dependencies:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.0-gtk3-dev libgmock-dev`
+1. Install dependencies: `sudo apt install libboost-all-dev libsdl2-dev libglew-dev libopenal-dev libmad0-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libwxgtk3.2-dev libgmock-dev`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 ### Fedora
@@ -57,7 +57,7 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libboost_test-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_2-devel gmock`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
 **Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
