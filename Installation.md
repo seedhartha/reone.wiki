@@ -79,7 +79,7 @@ From source:
 
 |Name|Description|Default Value|
 |-|-|-|
-|BUILD_TOOLS|Build tools executable|ON
+|BUILD_TOOLKIT|Build toolkit executable|ON
 |BUILD_LAUNCHER|Build launcher executable|ON
 |BUILD_TESTS|Build tests|ON
 |ENABLE_VIDEO|Enable video playback|ON
