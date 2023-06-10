@@ -11,6 +11,7 @@ toolkit application contains multiple tools to extract, convert and create game 
 
 |Arguments|Description|
 |-|-|
+|`--help`|Print this list of program options|
 |`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
 |`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
 |`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
