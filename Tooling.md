@@ -1,41 +1,18 @@
-toolkit application contains multiple tools to extract, convert and create game resources. We also provide Python scripts to automate resource extraction and processing.
+toolkit is a GUI application that can be used to inspect, extract, convert and create game resources.
 
-## Usage
+## Features
 
-### toolkit
+Features:
 
-1. Add toolkit directory to the system path
-    1. PowerShell: `$env:PATH+="TOOLKIT_DIR"`
-    1. Unix shell: `export PATH=$PATH:TOOLKIT_DIR`
-1. `toolkit [arguments]`
-
-|Arguments|Description|
-|-|-|
-|`--help`|Print this list of program options|
-|`--game GAME_DIR --extract BIF_PATH --dest DEST_DIR`|Extract BIF to directory|
-|`--extract FILE_PATH --dest DEST_DIR`|Extract ERF/RIM to directory|
-|`--unwrap FILE_PATH`|Unwrap audio file to WAV/MP3|
-|`--to-xml FILE_PATH`|Convert 2DA, GFF, TLK, LIP or SSF to XML|
-|`--to-2da FILE_PATH`|Convert XML to 2DA|
-|`--to-gff FILE_PATH`|Convert XML to GFF|
-|`--to-tlk FILE_PATH`|Convert XML to TLK|
-|`--to-lip FILE_PATH`|Convert XML to LIP|
-|`--to-ssf FILE_PATH`|Convert XML to SSF|
-|`--to-tga FILE_PATH`|Convert TPC to TGA/TXI|
-|`--to-rim DIR`|Create RIM from directory|
-|`--to-erf DIR`|Create ERF from directory|
-|`--to-mod DIR`|Create MOD from directory|
-|`--to-pcode FILE_PATH`|Disassemble NCS to PCODE|
-|`--to-ncs FILE_PATH`|Assemble NCS from PCODE|
-|`--to-nss FILE_PATH`|Decompile NCS to NSS (experimental)|
-
-**Note**: substitute `*_DIR` variables with absolute directory paths, and `*_PATH` variables with absolute file paths.
-
-### Scripts
-
-Extract and convert game resources:
-
-`python extract.py`
+- Extract BIF/ERF/RIM archives
+- Unwrap WAV to WAV/MP3
+- Convert 2DA/GFF/TLK/LIP/SSF to XML
+- Convert XML to 2DA/GFF/TLK/LIP/SSF
+- Convert TPC to TGA/TXI
+- Create RIM/ERF/MOD archive from directory
+- Disassemble NCS to PCODE
+- Assemble NCS from PCODE
+- Decompile NCS to NSS (experimental)
 
 ## Other Tools
 
