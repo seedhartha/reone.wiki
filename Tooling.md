@@ -1,6 +1,6 @@
-toolkit is a GUI application that can be used to inspect, extract, convert and create game resources.
+## toolkit
 
-## Features
+toolkit is a GUI application that can be used to inspect, extract, convert and create game resources.
 
 Features:
 
