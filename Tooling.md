@@ -4,15 +4,15 @@ toolkit is a GUI application that can be used to inspect, extract, convert and c
 
 Features:
 
-- Extract BIF/ERF/RIM archives
+- Extract BIF/RIM/ERF archives
 - Unwrap WAV to WAV/MP3
 - Convert 2DA/GFF/TLK/LIP/SSF to XML
 - Convert XML to 2DA/GFF/TLK/LIP/SSF
 - Convert TPC to TGA/TXI
 - Create RIM/ERF/MOD archive from directory
-- Disassemble NCS to PCODE
+- Disassemble NCS
+- Decompile NCS (experimental)
 - Assemble NCS from PCODE
-- Decompile NCS to NSS (experimental)
 
 ## Other Tools
 
