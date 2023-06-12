@@ -8,4 +8,4 @@
 - Pick functionality or a module to test
 - Examine game data in toolkit application
 - Play using vanilla engine with saved games and cheat codes to determine expected behaviour
-- Play reone in developer mode with console commands to verify
+- Play reone in developer mode with console commands to verify behaviour
