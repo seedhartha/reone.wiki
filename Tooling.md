@@ -10,9 +10,9 @@ Features:
 - Convert XML to 2DA/GFF/TLK/LIP/SSF
 - Convert TPC to TGA/TXI
 - Create RIM/ERF/MOD archive from directory
-- Disassemble NCS
-- Decompile NCS (experimental)
+- Disassemble NCS to PCODE
 - Assemble NCS from PCODE
+- Decompile NCS (experimental)
 
 ## Other Tools
 
