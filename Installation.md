@@ -19,8 +19,8 @@ Dependencies:
 * [OpenAL](https://github.com/kcat/openal-soft)
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
-* [wxWidgets](https://www.wxwidgets.org/downloads/) (launcher and toolkit)
-* [TinyXML-2](https://github.com/leethomason/tinyxml2) (toolkit only)
+* [TinyXML-2](https://github.com/leethomason/tinyxml2)
+* [wxWidgets](https://www.wxwidgets.org/downloads/) ≥ 3.0 (launcher and toolkit)
 * [gMock](https://github.com/google/googletest) (tests only)
 
 **Note**: RelWithDebInfo configuration is **much** faster than Debug, regardless of OS.
