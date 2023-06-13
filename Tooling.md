@@ -4,6 +4,7 @@ toolkit is a GUI application that can be used to inspect, extract, convert and c
 
 Features:
 
+- Preview 3D models, images and audio files
 - Extract BIF/RIM/ERF archives
 - Unwrap WAV to WAV/MP3
 - Convert 2DA/GFF/TLK/LIP/SSF to XML
