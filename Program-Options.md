@@ -19,7 +19,7 @@ musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
-logsev | minimum log severity | 2 
+logsev | minimum log severity | 1 
 logch | log channel mask | 1
 
 ### Developer Mode
