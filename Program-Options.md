@@ -19,7 +19,7 @@ musicvol | music volume in percents | 85
 voicevol | voice volume in percents | 85
 soundvol | sound volume in percents | 85
 movievol | movie volume in percents | 85
-loglevel | log level | 2 
+loglevel | minimum log severity | 2 
 logch | log channel mask | 1
 logfile | log to file | 0
 
@@ -45,13 +45,13 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 3 - 8x
 - 4 - 16x
 
-### Log Levels
+### Log Severities
 
-- 0 - None
-- 1 - Error
+- 0 - Debug
+- 1 - Info
 - 2 - Warning
-- 3 - Info
-- 4 - Debug
+- 3 - Error
+- 4 - None
 
 ### Log Channels
 
