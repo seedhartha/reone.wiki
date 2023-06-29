@@ -12,7 +12,6 @@ Dependencies:
   * Boost.Iostreams
   * Boost.Program_options
   * Boost.Regex
-  * Boost.Test (tests only)
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
 * [GLEW](http://glew.sourceforge.net/)
@@ -20,8 +19,8 @@ Dependencies:
 * [MAD](https://www.underbit.com/products/mad/)
 * [FFmpeg](https://ffmpeg.org/download.html#releases)
 * [TinyXML-2](https://github.com/leethomason/tinyxml2)
-* [wxWidgets](https://www.wxwidgets.org/downloads/) ≥ 3.0 (launcher and toolkit)
-* [gMock](https://github.com/google/googletest) (tests only)
+* [wxWidgets](https://www.wxwidgets.org/downloads/) ≥ 3.0
+* [GoogleTest](https://github.com/google/googletest)
 
 **Note**: RelWithDebInfo configuration is **much** faster than Debug, regardless of OS.
 
@@ -30,7 +29,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex boost-test glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
+1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-core boost-endian boost-filesystem boost-format boost-iostreams boost-program-options boost-regex glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
 1. Generate project files: `cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
