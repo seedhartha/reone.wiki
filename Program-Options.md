@@ -45,7 +45,7 @@ Developer mode facilitates debugging of the engine. Enabling developer mode has 
 - 3 - 8x
 - 4 - 16x
 
-### Log Severities
+### Log Severity
 
 - 0 - Debug
 - 1 - Info
