@@ -10,6 +10,7 @@ Dependencies:
   * Boost.Filesystem
   * Boost.Format
   * Boost.Iostreams
+  * Boost.Log
   * Boost.Program_options
   * Boost.Regex
 * [SDL2](https://www.libsdl.org/download-2.0.php)
