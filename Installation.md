@@ -80,6 +80,7 @@ From source:
 
 |Name|Description|Default Value|
 |-|-|-|
+|BUILD_CODEGEN|Build codegen executable|ON
 |BUILD_TOOLKIT|Build toolkit executable|ON
 |BUILD_LAUNCHER|Build launcher executable|ON
 |BUILD_TESTS|Build tests|ON
