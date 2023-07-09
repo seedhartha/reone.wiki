@@ -10,7 +10,6 @@ Dependencies:
   * Boost.Format
   * Boost.Functional
   * Boost.Log
-  * Boost.Optional
   * Boost.Program_options
   * Boost.Regex
   * Boost.System
@@ -31,7 +30,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-endian boost-filesystem boost-format boost-functional boost-log boost-optional boost-program-options boost-regex boost-system glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
+1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-endian boost-filesystem boost-format boost-functional boost-log boost-program-options boost-regex boost-system glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
 1. Generate project files: `cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
