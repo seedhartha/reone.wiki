@@ -13,6 +13,7 @@ Dependencies:
   * Boost.Program_options
   * Boost.Regex
   * Boost.System
+  * Boost.Thread
 * [SDL2](https://www.libsdl.org/download-2.0.php)
 * [GLM](https://glm.g-truc.net/0.9.9/index.html)
 * [GLEW](http://glew.sourceforge.net/)
@@ -57,7 +58,7 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_program_options-devel libboost_regex-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_log-devel libboost_program_options-devel libboost_regex-devel libboost_system-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
 **Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
