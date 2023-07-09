@@ -30,7 +30,7 @@ Dependencies:
 1. Install Visual Studio 2019
 1. Install CMake
 1. Install [vcpkg](https://github.com/microsoft/vcpkg)
-1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-endian boost-filesystem boost-format boost-functional boost-log boost-program-options boost-system glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
+1. Install dependencies: `./vcpkg install --triplet x64-windows boost-algorithm boost-endian boost-filesystem boost-format boost-functional boost-log boost-program-options boost-system boost-thread glm sdl2 glew openal-soft libmad ffmpeg wxwidgets gtest`
 1. Generate project files: `cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]\scripts\buildsystems\vcpkg.cmake`
 
 ## Linux
@@ -57,7 +57,7 @@ From source:
 
 1. Install Clang or GCC
 1. Install CMake
-1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_log-devel libboost_program_options-devel libboost_system-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
+1. Install dependencies: `sudo zypper in boost-devel libboost_filesystem-devel libboost_log-devel libboost_program_options-devel libboost_system-devel libboost_thread-devel libSDL2-devel glew-devel openal-soft-devel libmad-devel wxWidgets-3_0-devel gmock`
 1. Generate Makefiles: `cmake -B build -S . -DCMAKE_BUILD_TYPE=RelWithDebInfo -DENABLE_VIDEO=OFF`
 
 **Note**: FFmpeg packages in openSUSE do not support Bink Video, hence video playback must be disabled. As a workaround, compile FFmpeg from source and specify absolute library paths in `CMakeLists.txt`.
