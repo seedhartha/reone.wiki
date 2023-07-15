@@ -23,7 +23,7 @@ Source code is organized into modules, each module containing a different engine
 - _resource_ contains the resource management subsystem
 - _system_ contains common utility classes and functions
 
-## Design Patterns
+## File and Class Names
 
 _types.h_ files contain enums, constants and aliases that do not belong to a particular class.
 
