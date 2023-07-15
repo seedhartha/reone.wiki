@@ -7,8 +7,8 @@ Source code is organized into modules, each module being on a different abstract
 ### Applications
 
 - _reone_ is the engine
-- _launcher_ configures and launches the engine
-- _toolkit_ launches [tools](https://github.com/seedhartha/reone/wiki/Tooling)
+- _launcher_ is a GUI application to configure and launch the engine
+- _toolkit_ is a GUI application to inspect game resources and launch [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
 ### Libraries
 
@@ -27,13 +27,9 @@ Source code is organized into modules, each module being on a different abstract
 
 Smart pointers are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
 
-## Thread Model
-
-reone is single-threaded by design, to avoid common multithreading pitfalls and simplify code.
-
 ## Design Patterns
 
-_types.h_ files contain constants, enums and typedefs that do not belong to a particular class.
+_types.h_ files contain enums, constants and aliases that do not belong to a particular class.
 
 _*util.(h|cpp)_ files contain utility functions.
 
