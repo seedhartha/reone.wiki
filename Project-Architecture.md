@@ -8,7 +8,7 @@ Source code is organized into modules, each module being on a different abstract
 
 - _reone_ is the engine
 - _launcher_ is a GUI application to configure and launch the engine
-- _toolkit_ is a GUI application to inspect game resources and launch [tools](https://github.com/seedhartha/reone/wiki/Tooling)
+- _toolkit_ is a GUI application to inspect game resources and invoke [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
 ### Libraries
 
