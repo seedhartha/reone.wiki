@@ -23,14 +23,6 @@ Source code is organized into modules, each module containing a different engine
 - _resource_ contains the resource management subsystem
 - _system_ contains common utility classes and functions
 
-## Thread Model
-
-Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, while IO operations and computations are executed by a thread pool.
-
-## Memory Model
-
-Smart pointers are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
-
 ## Design Patterns
 
 _types.h_ files contain enums, constants and aliases that do not belong to a particular class.
@@ -40,3 +32,11 @@ _*util.(h|cpp)_ files contain utility functions.
 File format handling is encapsulated in `*Reader` and `*Writer` classes. These classes are grouped into _format_ folders.
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
+
+## Thread Model
+
+Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, while IO operations and computations are executed by a thread pool.
+
+## Memory Model
+
+Smart pointers are preferable to raw pointers. Pre-allocation is preferable to allocating memory every frame.
