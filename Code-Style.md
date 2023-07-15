@@ -4,15 +4,11 @@ Add a copyright notice to the beginning of each file.
 
 In header files, use `#pragma once` instead of include guards.
 
-Use `using namespace` in source files, never in header files.
+Must avoid `using namespace` in header files, use it only for `reone` namespaces in source files.
 
-Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
+Arrange class members in the following order: constants, enums, classes/structs, variables, constructors/destructors, methods, getters, setters.
 
-Use references instead of pointers when object ownership is unchanged, and object is not nullable.
-
-Use raw pointers when object ownership is unchanged, and object is nullable.
-
-Use smart pointers when object ownership is changed.
+Pass variables by reference, `const` if applicable. Otherwise pass a smart pointer by value.
 
 ## Naming
 
@@ -67,8 +63,7 @@ void should_square_a_number() {
 
 Group and arrange includes in the following order:
 
-1. Standard library
-2. Boost
-3. Third-party libraries
-4. Project headers that are higher in the folder hierarchy
-5. Project headers that are lower in the folder hierarchy
+1. Companion header file if source file
+1. System libraries
+1. Third-party libraries
+1. Project libraries
