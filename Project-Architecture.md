@@ -2,11 +2,11 @@
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
-Source code is organized into modules, each module containing a different subsystem. Dependency must be from higher- to lower-level modules. Circular dependencies must be avoided.
+Source code is organized into modules, each module containing a different engine subsystem. Dependency must be from higher- to lower-level modules. Circular dependencies must be avoided.
 
 ### Applications
 
-- _reone_ is the engine
+- _reone_ is the engine executable
 - _launcher_ is a GUI application to configure and launch the engine
 - _toolkit_ is a GUI application to inspect game resources and invoke [tools](https://github.com/seedhartha/reone/wiki/Tooling)
 
