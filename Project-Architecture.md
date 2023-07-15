@@ -35,7 +35,7 @@ Plurals denote classes that provide a certain type of objects, e.g. `Resources` 
 
 ## Dependency Injection
 
-Services are abstracted pieces of logic. Each module initializes it's own services in a `*Module` class. `*Module` class provides `*Services` structure with service references that can be passed dowstream.
+Services are abstracted pieces of logic. Each module initializes it's own services in a `*Module` class. `*Module` class provides `*Services` structure with service references that can be used by higher-level modules.
 
 ## Memory Model
 
