@@ -2,7 +2,7 @@
 
 ![](https://github.com/seedhartha/reone/raw/master/doc/diagram/modules.jpg)
 
-Source code is organized into modules, each module being on a different abstraction layer. More abstract modules must only depend on the less abstract. Circular dependencies must be avoided.
+Source code is organized into modules, each module containing a different subsystem. Dependency must be from higher- to lower-level modules. Circular dependencies must be avoided.
 
 ### Applications
 
