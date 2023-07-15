@@ -4,7 +4,7 @@ Add a copyright notice to the beginning of each file.
 
 In header files, use `#pragma once` instead of include guards.
 
-Do `using namespace` in source files, never in header files.
+Use `using namespace` in source files, never in header files.
 
 Arrange class members in the following order: enums, classes/structs, variables, constructors/destructors, functions, getters, setters.
 
