@@ -33,9 +33,9 @@ File format handling is encapsulated in `*Reader` and `*Writer` classes. These c
 
 Plurals denote classes that provide a certain type of objects, e.g. `Resources` and `Models`.
 
-## Thread Model
+## Dependency Injection
 
-Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, while IO operations and computations are executed by a thread pool.
+Services are abstracted pieces of logic. Each module initializes it's own services in a `*Module` class. `*Module` class provides `*Services` structure with references that can be passed dowstream.
 
 ## Memory Model
 
@@ -43,3 +43,6 @@ Prefer allocating memory on initialization or on demand to allocating it every f
 
 Prefer stack allocation to dynamic allocation, unless the object is large or variable is late-initialized. Use smart pointers for dynamic allocation.
 
+## Thread Model
+
+Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, while IO operations and computations are executed by a thread pool.
