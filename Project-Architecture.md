@@ -49,7 +49,7 @@ Prefer stack allocation to dynamic allocation, unless the object is large or var
 
 ## Threads
 
-Engine is predominantly single-threaded at the moment. Desired state is the following:
+Engine is predominantly single-threaded at the moment. Desired state however is the following:
 
 - Rendering and audio playback should happen on the main thread
 - Game updates should happen on a dedicated thread
