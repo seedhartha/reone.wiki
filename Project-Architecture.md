@@ -49,4 +49,8 @@ Prefer stack allocation to dynamic allocation, unless the object is large or var
 
 ## Threads
 
-Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, game updates happen on a separate thread, and IO operations and other computations are executed by a thread pool.
+Engine is predominantly single-threaded, but the general idea is this:
+
+- Rendering and audio playback should happen on the main thread
+- Game updates should happen on a dedicated thread
+- IO and arbitrary computations should be executed by a thread pool
