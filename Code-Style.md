@@ -4,11 +4,15 @@ Add a copyright notice to the beginning of each file.
 
 In header files, use `#pragma once` instead of include guards.
 
+In header files, when another class is used only by reference or a raw pointer, forward declare it.
+
+Keep function definitions in header files, unless a separate translation unit is required or is practical.
+
 Must avoid `using namespace` in header files, use it only for `reone` namespaces in source files.
 
 Arrange class members in the following order: constants, enums, classes/structs, variables, constructors/destructors, methods, getters, setters.
 
-Pass variables by reference, `const` if applicable. Otherwise pass a smart pointer by value.
+When passing or returning a variable, do it by reference, preferably `const`, as long as variable is not of primitive type and reference suffices. Otherwise, pass or return value-type objects by value, entity-type objects wrapped in a smart pointer.
 
 ## Naming
 
