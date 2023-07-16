@@ -43,6 +43,6 @@ Prefer allocating memory on initialization or on demand to allocating it every f
 
 Prefer stack allocation to dynamic allocation, unless the object is large or variable is late-initialized. Use smart pointers for dynamic allocation.
 
-## Thread Model
+## Threads
 
-Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, while IO operations and computations are executed by a thread pool.
+Engine is currently single-threaded, but the final state should be such that rendering and audio playback happen on the main thread, game updates happen on a separate thread, and IO operations and other computations are executed by a thread pool.
