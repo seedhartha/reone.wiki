@@ -14,6 +14,7 @@ Features:
 - Disassemble NCS to PCODE
 - Assemble NCS from PCODE
 - Decompile NCS (experimental)
+- Compose LIP files from text and audio files
 
 ## Other Tools
 
