@@ -84,4 +84,4 @@ From source:
 |BUILD_LAUNCHER|Build launcher executable|ON
 |BUILD_TESTS|Build tests|ON
 |ENABLE_VIDEO|Enable video playback|ON
-|ENABLE_ASAN|Enable address sanitizer (MSVC)|OFF|
+|ENABLE_ASAN|Enable address sanitizer (MSVC, Clang)|OFF|
