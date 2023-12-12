@@ -16,11 +16,11 @@ Source code is organized into modules, each module containing a different engine
 - _game_ contains the game logic
 - _gui_ contains the GUI subsystem
 - _scene_ contains the scene management subsystem
+- _resource_ contains the resource management subsystem
 - _movie_ contains the movie playback subsystem
 - _script_ contains the scripting subsystem
 - _graphics_ contains the graphics subsystem
 - _audio_ contains the audio subsystem
-- _resource_ contains the resource management subsystem
 - _system_ contains common utility classes and functions
 
 ## Object Hierarchies
