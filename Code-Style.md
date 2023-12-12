@@ -12,7 +12,14 @@ Must avoid `using namespace` in header files, use it only for `reone` namespaces
 
 Arrange class members in the following order: constants, enums, classes/structs, variables, constructors/destructors, methods, getters, setters.
 
-When passing or returning a variable, do it by reference, preferably `const`, as long as variable is not of primitive type and reference suffices. Otherwise, pass or return value-type objects by value, entity-type objects wrapped in a smart pointer.
+When passing a variable as an argument to a function or returning a variable from a function:
+
+- Always pass and return primitive type variables, e.g. `int`, by value
+- When a function argument is to be used in a computation and never stored, pass it by reference, preferably constant
+- When a function argument is to be stored, pass it by value or a smart pointer
+- Never pass or return a raw pointer
+
+When initializing a variable, use brace syntax for direct construction, and assignment syntax for copy and move construction. 
 
 ## Naming
 
