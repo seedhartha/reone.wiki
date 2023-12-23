@@ -7,8 +7,8 @@ toolkit is a GUI application that can be used to preview, extract, edit and crea
 * Extract BIF, RIM and ERF archives
 * Create RIM, ERF or MOD archive from directory
 * Preview and export almost every resource type, including 3D models, images and audio files
-  * Export TPC as TGA / TXI
-  * Export encoded WAV as regular WAV / MP3
+    * Export TPC as TGA / TXI
+    * Export encoded WAV as regular WAV / MP3
 * Visually edit 2DA, GFF, TLK, LIP, SSF, NCS and plaintext files
 * Decompile NCS to NSS-like pseudocode
 * Compose LIP files from text and audio files
