@@ -1,20 +1,17 @@
 ## toolkit
 
-toolkit is a GUI application that can be used to inspect, extract, convert and create game resources.
+toolkit is a GUI application that can be used to preview, extract, edit and create KotOR and TSL resources.
 
-Features:
+## Features
 
-- Preview 3D models, images and audio files
-- Extract BIF/RIM/ERF archives
-- Unwrap WAV to WAV/MP3
-- Convert 2DA/GFF/TLK/LIP/SSF to XML
-- Convert XML to 2DA/GFF/TLK/LIP/SSF
-- Convert TPC to TGA/TXI
-- Create RIM/ERF/MOD archive from directory
-- Disassemble NCS to PCODE
-- Assemble NCS from PCODE
-- Decompile NCS (experimental)
-- Compose LIP files from text and audio files
+* Extract BIF, RIM and ERF archives
+* Create RIM, ERF or MOD archive from directory
+* Preview and export almost every resource type, including 3D models, images and audio files
+* Export TPC as TGA / TXI
+* Export encoded WAV as regular WAV / MP3
+* Visually edit 2DA, GFF, TLK, LIP, SSF, NCS and plaintext files
+* Decompile NCS to NSS-like pseudocode
+* Compose LIP files from text and audio files
 
 ## Other Tools
 
