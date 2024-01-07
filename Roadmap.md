@@ -80,8 +80,10 @@ Legend:
 - Grass :green_square:
 - Fog :green_square:
 - Emitters :yellow_square:
-- Danglymeshes :red_square:
+- Danglymeshes :green_square:
 - Advanced
+  - Physically-based rendering 🟨
+    - Image-based lighting 🟥 
   - Cascaded shadow maps :green_square:
   - Screen-space ambient occlusion :green_square:
   - Screen-space reflections :green_square:
