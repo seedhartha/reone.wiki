@@ -83,8 +83,8 @@ Legend:
 - Danglymeshes :green_square:
 - Lightsabers :green_square: 
 - Advanced
-  - Physically-based rendering 🟨
-    - Image-based lighting 🟥 
+  - Physically-based rendering 🟩 
+    - Image-based lighting 🟩 
   - Cascaded shadow maps :green_square:
   - Reflection probes :red_square: 
   - Screen-space ambient occlusion :green_square:
